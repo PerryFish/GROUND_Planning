@@ -1,3 +1,5 @@
+WARNING: This revision is deprecated. It builds and launches, but RViz observation showed that exploration may stall and robot motion is not reliable. Do not use this revision as a valid baseline. Wait for V1C emergency fix.
+
 # GROUND_Planning: ROS2 Humble Ground Robot Autonomous Exploration Baseline
 
 This repository archives the `Ground_Explore_v1` baseline for ground robot autonomous exploration in simulation.
