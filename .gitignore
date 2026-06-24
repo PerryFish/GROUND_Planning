@@ -1,0 +1,46 @@
+# ROS2 build outputs
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+build/
+install/
+log/
+
+# Runtime logs and large generated outputs
+test-log/latest/
+test-log/*/*.log
+!test-log/baseline_summary_only/
+!test-log/baseline_summary_only/**
+*.bag
+*.db3
+*.mcap
+*.tar.gz
+*.zip
+
+# Python/cache
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+
+# Gazebo/RViz temp
+*.autosave
+*.rviz.tmp
+
+# Credentials and local configs
+.env
+*.key
+*.pem
+*.token
+credentials*
+secrets*
+.github_token*
+.codex*
+.daseinai*
+api_key*
+
+# Backups
+backups/
+
+# Local redirected runtime home
+test-home/
