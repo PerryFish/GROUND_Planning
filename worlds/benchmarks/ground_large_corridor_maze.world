@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="ground_large_corridor_maze">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+    <physics type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_update_rate>250</real_time_update_rate>
+    </physics>
+    <plugin name="gazebo_ros_factory" filename="libgazebo_ros_factory.so"/>
+    <plugin name="gazebo_ros_init" filename="libgazebo_ros_init.so"/>
+    <model name="outer_north"><static>true</static><link name="link"><collision name="c"><pose>0 10 1 0 0 0</pose><geometry><box><size>22 0.3 2</size></box></geometry></collision><visual name="v"><pose>0 10 1 0 0 0</pose><geometry><box><size>22 0.3 2</size></box></geometry></visual></link></model>
+    <model name="outer_south"><static>true</static><link name="link"><collision name="c"><pose>0 -10 1 0 0 0</pose><geometry><box><size>22 0.3 2</size></box></geometry></collision><visual name="v"><pose>0 -10 1 0 0 0</pose><geometry><box><size>22 0.3 2</size></box></geometry></visual></link></model>
+    <model name="outer_east"><static>true</static><link name="link"><collision name="c"><pose>10 0 1 0 0 0</pose><geometry><box><size>0.3 20 2</size></box></geometry></collision><visual name="v"><pose>10 0 1 0 0 0</pose><geometry><box><size>0.3 20 2</size></box></geometry></visual></link></model>
+    <model name="outer_west"><static>true</static><link name="link"><collision name="c"><pose>-10 0 1 0 0 0</pose><geometry><box><size>0.3 20 2</size></box></geometry></collision><visual name="v"><pose>-10 0 1 0 0 0</pose><geometry><box><size>0.3 20 2</size></box></geometry></visual></link></model>
+    <model name="mid_corridor_a"><static>true</static><link name="link"><collision name="c"><pose>0 0 1 0 0 0</pose><geometry><box><size>0.3 16 2</size></box></geometry></collision><visual name="v"><pose>0 0 1 0 0 0</pose><geometry><box><size>0.3 16 2</size></box></geometry></visual></link></model>
+    <model name="mid_corridor_b"><static>true</static><link name="link"><collision name="c"><pose>-4 0 1 0 0 0</pose><geometry><box><size>0.3 10 2</size></box></geometry></collision><visual name="v"><pose>-4 0 1 0 0 0</pose><geometry><box><size>0.3 10 2</size></box></geometry></visual></link></model>
+    <model name="mid_corridor_c"><static>true</static><link name="link"><collision name="c"><pose>4 0 1 0 0 0</pose><geometry><box><size>0.3 10 2</size></box></geometry></collision><visual name="v"><pose>4 0 1 0 0 0</pose><geometry><box><size>0.3 10 2</size></box></geometry></visual></link></model>
+    <model name="maze_block_1"><static>true</static><link name="link"><collision name="c"><pose>-6 -5 1 0 0 0</pose><geometry><box><size>4 0.3 2</size></box></geometry></collision><visual name="v"><pose>-6 -5 1 0 0 0</pose><geometry><box><size>4 0.3 2</size></box></geometry></visual></link></model>
+    <model name="maze_block_2"><static>true</static><link name="link"><collision name="c"><pose>6 5 1 0 0 0</pose><geometry><box><size>4 0.3 2</size></box></geometry></collision><visual name="v"><pose>6 5 1 0 0 0</pose><geometry><box><size>4 0.3 2</size></box></geometry></visual></link></model>
+  </world>
+</sdf>

@@ -1,0 +1,23 @@
+# GROUND_EXPLORE_V2_REAL_RVIZ_VISUAL_BOOTSTRAP_FIX_SUMMARY
+
+workspace=/home/nuaa/ZHY/Ground_Explore_v2
+restore_commit=094be249c237d6f38bca9fc0c2d04800f68696bf
+v1_workspace_untouched=YES
+global_kill_used=NO
+dev_shm_global_clean_used=NO
+old_invalid_ros_domain_id=318
+new_default_ros_domain_id=118
+new_default_gazebo_master_uri=http://127.0.0.1:11520
+domain_too_high_guard_added=YES
+rviz_gui_env_check_added=YES
+minimal_rviz_config_created=YES
+rviz_start_added=YES
+rviz_owned_pid_recorded=YES
+wrapper_keeps_foreground_running=YES
+tb3_nav2_slam_started=YES
+rviz_started_by_script=YES
+explore_started=YES
+can_run_restore_visual_observation=YES
+user_run_command="cd /home/nuaa/ZHY/Ground_Explore_v2 && GROUND_EXPLORE_ROS_DOMAIN_ID=118 GROUND_EXPLORE_GAZEBO_MASTER_URI=http://127.0.0.1:11520 bash run_v2_restore_visual_nokill.sh"
+user_stop_command="cd /home/nuaa/ZHY/Ground_Explore_v2 && bash stop_v2_restore_visual_owned.sh"
+github_upload_allowed=NO

@@ -5,10 +5,13 @@ ros2_ws/log/
 build/
 install/
 log/
+logs/
 
 # Runtime logs and large generated outputs
 test-log/latest/
 test-log/*/*.log
+test-log/v2_*/
+runtime/
 !test-log/baseline_summary_only/
 !test-log/baseline_summary_only/**
 *.bag
@@ -26,6 +29,7 @@ __pycache__/
 # Gazebo/RViz temp
 *.autosave
 *.rviz.tmp
+*.world~
 
 # Credentials and local configs
 .env
@@ -44,3 +48,6 @@ backups/
 
 # Local redirected runtime home
 test-home/
+
+# Python tooling
+**/__pycache__/
