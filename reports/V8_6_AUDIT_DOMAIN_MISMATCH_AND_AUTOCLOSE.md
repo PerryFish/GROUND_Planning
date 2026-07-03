@@ -1,0 +1,19 @@
+# V8.6 Domain Mismatch And Autoclose Audit
+
+generated_at=2026-07-02T11:03:43+08:00
+root=/home/nuaa/ZHY/Ground_Explore_v4
+latest_run_dir=/home/nuaa/ZHY/Ground_Explore_v4/test-log/20260702_110343_domain_consistent_visual_nav2_explore_v8_6
+
+V8_6_AUDIT_DOMAIN_MISMATCH_SUMMARY
+root=/home/nuaa/ZHY/Ground_Explore_v4
+v8_5_gazebo_started=NO
+v8_5_main_spawn_service=UNKNOWN
+v8_5_stable_lock_failure_class=UNKNOWN
+v8_1_search_sources_old_env=YES
+v8_1_search_exports_domain=YES
+v8_1_search_log_ros_domain_id=UNKNOWN
+v8_5_safe_env_ros_domain_id=UNKNOWN
+domain_mismatch_confirmed=NO
+stable_lock_service_false_fail=NO
+v8_5_autoclose_after_failure=YES
+v8_6_required=YES

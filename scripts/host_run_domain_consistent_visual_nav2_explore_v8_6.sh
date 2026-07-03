@@ -1,0 +1,542 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+ROOT="/home/nuaa/ZHY/Ground_Explore_v4"
+MAIN_PID="$$"
+MAIN_PPID="${PPID:-0}"
+MAIN_PGID="$(ps -o pgid= -p "${MAIN_PID}" 2>/dev/null | tr -d ' ' || true)"
+echo "[V8.6] START $(date -Is)"
+echo "[V8.6] root=${ROOT}"
+echo "[V8.6] pid=${MAIN_PID}"
+echo "[V8.6] ppid=${MAIN_PPID}"
+echo "[V8.6] pgid=${MAIN_PGID:-UNKNOWN}"
+
+RUN_DIR="${ROOT}/test-log/$(date +%Y%m%d_%H%M%S)_domain_consistent_visual_nav2_explore_v8_6"
+LATEST="${ROOT}/test-log/latest"
+FINAL_SUMMARY="${RUN_DIR}/DOMAIN_CONSISTENT_VISUAL_NAV2_EXPLORE_V8_6_FINAL_SUMMARY.md"
+PKG="${ROOT}/latest_domain_consistent_visual_nav2_explore_v8_6_package.tar.gz"
+WORLD="/opt/ros/humble/share/nav2_bringup/worlds/world_only.model"
+mkdir -p "${RUN_DIR}/logs" "${RUN_DIR}/summaries" "${RUN_DIR}/snapshots" "${RUN_DIR}/ros-log"
+rm -f "${LATEST}"
+ln -s "${RUN_DIR}" "${LATEST}"
+touch "${RUN_DIR}/console_v8_6.log" "${RUN_DIR}/stage_status_v8_6.env" "${RUN_DIR}/STAGE_TIMELINE_V8_6.md"
+printf '%s\n%s\n' "${MAIN_PID}" "${MAIN_PPID}" >"${RUN_DIR}/v8_6_exclude_pids.txt"
+echo "${MAIN_PID}" >"${RUN_DIR}/v8_6_main.pid"
+exec > >(tee -a "${RUN_DIR}/console_v8_6.log") 2>&1
+
+echo "[V8.6] RUN_DIR=${RUN_DIR}"
+echo "[V8.6] FINAL_SUMMARY=${FINAL_SUMMARY}"
+echo "[V8.6] DEBUG_PACKAGE=${PKG}"
+
+START_EPOCH="$(date +%s)"
+FINALIZED=0
+INTERRUPTED=NO
+FAILED_LINE=NONE
+FAILED_RC=0
+CURRENT_STAGE=init
+GAZEBO_STARTED_ONCE=NO
+GAZEBO_RESTART_COUNT=0
+GZSERVER_PID=NONE
+GZCLIENT_PID=NONE
+RVIZ_STARTED=NO
+RVIZ_PID=NONE
+RVIZ_CONFIG=NONE
+SLAM_STARTED=NO
+NAV2_STARTED=NO
+NAV2_BASE_FRAME=NONE
+MAP_ODOM_READY=FAIL
+MAP_BASE_READY=FAIL
+MANUAL_GOAL_TEST=SKIP
+EXPLORE_LITE_TEST=SKIP
+SPAWN_SERVICE=FAIL
+DELETE_SERVICE=FAIL
+HEARTBEAT_STOP=NO
+SELF_SAFE_PRECLEAN=UNKNOWN
+PRE_CLEAN_KILLED_SELF=NO
+MAIN_PID_SURVIVED_PRECLEAN=UNKNOWN
+ENV_AUDIT_DONE=NO
+SOURCE_SAFE_ENV_SETUP=UNKNOWN
+ENV_PROBE_STATUS=UNKNOWN
+POST_PRECLEAN_GUARD_BEFORE_ENV=NO
+POST_PRECLEAN_GUARD_AFTER_ENV=NO
+POST_PRECLEAN_GUARD_BEFORE_GAZEBO=NO
+DOMAIN_CONTRACT=UNKNOWN
+STABLE_LOCK_SPAWN_SERVICE=UNKNOWN
+STABLE_LOCK_DELETE_SERVICE=UNKNOWN
+STABLE_LOCK_ROS_DOMAIN_ID=UNKNOWN
+DOMAIN_MISMATCH_DETECTED=NO
+NON_DESTRUCTIVE_FAILURE=NO
+FAILURE_CLASS_OVERRIDE=NONE
+declare -a CHILD_PIDS=()
+
+record_child() {
+  local pid="${1:-}"
+  [ -n "${pid}" ] || return 0
+  CHILD_PIDS+=("${pid}")
+}
+timestamp() { date -Is; }
+stage_write() {
+  CURRENT_STAGE="$1"
+  echo "last_stage=${CURRENT_STAGE}" >"${RUN_DIR}/stage_status_v8_6.env"
+  echo "last_status=$2" >>"${RUN_DIR}/stage_status_v8_6.env"
+  echo "last_update=$(timestamp)" >>"${RUN_DIR}/stage_status_v8_6.env"
+  echo "- $(timestamp) $1 $2 ${3:-}" >>"${RUN_DIR}/STAGE_TIMELINE_V8_6.md"
+}
+heartbeat() {
+  while [ "${HEARTBEAT_STOP}" != "YES" ]; do
+    echo "[V8.6][HEARTBEAT] stage=${CURRENT_STAGE} elapsed=$(($(date +%s)-START_EPOCH))"
+    sleep 5 || true
+  done
+}
+heartbeat &
+HEARTBEAT_PID="$!"
+record_child "${HEARTBEAT_PID}"
+
+getv() {
+  local f="$1" k="$2" d="${3:-UNKNOWN}" g
+  g="$(grep -h "^${k}=" "${f}" 2>/dev/null | tail -1 | cut -d= -f2- || true)"
+  [ -n "${g}" ] && echo "${g}" || echo "${d}"
+}
+jsonv() {
+  python3 - "$1" "$2" "${3:-UNKNOWN}" <<'PY'
+import json, sys
+try:
+    with open(sys.argv[1], encoding="utf-8") as f:
+        data = json.load(f)
+    cur = data
+    for part in sys.argv[2].split("."):
+        cur = cur[part]
+    if isinstance(cur, bool):
+        print("YES" if cur else "NO")
+    else:
+        print(cur)
+except Exception:
+    print(sys.argv[3])
+PY
+}
+topic_exists() { timeout 5 ros2 topic list 2>/dev/null | grep -Fxq "$1"; }
+service_exists() { timeout 5 ros2 service list 2>/dev/null | grep -Fxq "$1"; }
+action_exists() { timeout 5 ros2 action list 2>/dev/null | grep -Fxq "$1"; }
+lifecycle_active() { timeout 5 ros2 lifecycle get "$1" 2>/dev/null | grep -qi "active"; }
+cmd_vel_connected() {
+  timeout 5 ros2 topic info /cmd_vel 2>/dev/null | awk -F: '/Subscription count/ {if (($2+0) > 0) ok=1} END {exit !ok}'
+}
+run_stage() {
+  local name="$1"; shift
+  echo "[V8.6][STAGE_START] ${name}"
+  stage_write "${name}" STARTED
+  if "$@"; then
+    echo "[V8.6][STAGE_PASS] ${name}"
+    stage_write "${name}" PASS
+    return 0
+  else
+    local rc=$?
+    echo "[V8.6][STAGE_FAIL] ${name} rc=${rc}"
+    stage_write "${name}" FAIL "rc=${rc}"
+    return "${rc}"
+  fi
+}
+snapshot_ros() {
+  {
+    echo "# ROS Snapshot $1"
+    echo "generated_at=$(timestamp)"
+    echo "nodes"; timeout 8 ros2 node list || true
+    echo "topics"; timeout 8 ros2 topic list || true
+    echo "services"; timeout 8 ros2 service list || true
+    echo "actions"; timeout 8 ros2 action list || true
+  } >"${RUN_DIR}/snapshots/ros_snapshot_$1.txt"
+}
+make_slam_params() {
+  local src="${ROOT}/config/slam_toolbox_v5_dynamic.yaml"
+  [ -r "${src}" ] || src=""
+  if [ -n "${src}" ]; then cp "${src}" "${RUN_DIR}/slam_toolbox_v8_6_runtime.yaml"; else : >"${RUN_DIR}/slam_toolbox_v8_6_runtime.yaml"; fi
+  python3 - "${RUN_DIR}/slam_toolbox_v8_6_runtime.yaml" "${NAV2_BASE_FRAME:-base_link}" <<'PY' || true
+import re, sys
+path, base = sys.argv[1:3]
+try:
+    txt = open(path, encoding="utf-8").read()
+except Exception:
+    txt = ""
+if not txt.strip():
+    txt = "slam_toolbox:\n  ros__parameters:\n"
+for pat, val in {
+    r"use_sim_time:\s*(true|false|True|False)": "use_sim_time: true",
+    r"map_frame:\s*[A-Za-z0-9_/]+": "map_frame: map",
+    r"odom_frame:\s*[A-Za-z0-9_/]+": "odom_frame: odom",
+    r"base_frame:\s*[A-Za-z0-9_/]+": f"base_frame: {base}",
+    r"scan_topic:\s*[A-Za-z0-9_/]+": "scan_topic: /scan",
+    r"mode:\s*[A-Za-z0-9_/]+": "mode: mapping",
+}.items():
+    if re.search(pat, txt):
+        txt = re.sub(pat, val, txt)
+    else:
+        txt += f"    {val}\n"
+open(path, "w", encoding="utf-8").write(txt)
+PY
+}
+make_nav2_params() {
+  local base="$1" src="${ROOT}/config/nav2_v5_dynamic_params.yaml"
+  [ -r "${src}" ] || src="/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml"
+  cp "${src}" "${RUN_DIR}/nav2_v8_6_runtime_params.yaml" 2>/dev/null || true
+  python3 - "${RUN_DIR}/nav2_v8_6_runtime_params.yaml" "${base}" <<'PY' || true
+import re, sys
+path, base = sys.argv[1:3]
+try:
+    txt = open(path, encoding="utf-8").read()
+except Exception:
+    txt = ""
+if not txt.strip():
+    txt = f"bt_navigator:\n  ros__parameters:\n    use_sim_time: true\n    robot_base_frame: {base}\n"
+for pat, val in {
+    r"use_sim_time:\s*(true|false|True|False)": "use_sim_time: true",
+    r"robot_base_frame:\s*[A-Za-z0-9_/]+": f"robot_base_frame: {base}",
+    r"global_frame:\s*[A-Za-z0-9_/]+": "global_frame: map",
+    r"odom_topic:\s*[A-Za-z0-9_/]+": "odom_topic: /odom",
+    r"topic:\s*/scan": "topic: /scan",
+}.items():
+    txt = re.sub(pat, val, txt)
+open(path, "w", encoding="utf-8").write(txt)
+PY
+}
+start_gazebo() {
+  gzserver --verbose -s libgazebo_ros_init.so -s libgazebo_ros_factory.so "${WORLD}" >"${RUN_DIR}/logs/gzserver_v8_6.log" 2>&1 &
+  GZSERVER_PID="$!"
+  echo "${GZSERVER_PID}" >"${RUN_DIR}/gzserver_v8_6.pid"
+  record_child "${GZSERVER_PID}"
+  gzclient --verbose >"${RUN_DIR}/logs/gzclient_v8_6.log" 2>&1 &
+  GZCLIENT_PID="$!"
+  echo "${GZCLIENT_PID}" >"${RUN_DIR}/gzclient_v8_6.pid"
+  record_child "${GZCLIENT_PID}"
+  GAZEBO_STARTED_ONCE=YES
+  echo "[V8.6] Gazebo started once: gzserver_pid=${GZSERVER_PID} gzclient_pid=${GZCLIENT_PID}"
+  bash "${ROOT}/scripts/check_process_visible_start_v8_6.sh" --name gzserver --pattern gzserver --timeout-sec 20 --output-md "${RUN_DIR}/gzserver_start_check_v8_6.md"
+  bash "${ROOT}/scripts/check_process_visible_start_v8_6.sh" --name gzclient --pattern gzclient --timeout-sec 20 --expected-visible-window YES --output-md "${RUN_DIR}/gzclient_start_check_v8_6.md"
+  for _ in $(seq 1 30); do service_exists /spawn_entity && break; sleep 2; done
+  {
+    echo "# ROS services after Gazebo V8.6"
+    echo "generated_at=$(timestamp)"
+    echo "ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-UNKNOWN}"
+    timeout 8 ros2 service list || true
+  } >"${RUN_DIR}/ros_services_after_gazebo_v8_6.txt"
+  service_exists /spawn_entity && SPAWN_SERVICE=PASS || SPAWN_SERVICE=FAIL
+  service_exists /delete_entity && DELETE_SERVICE=PASS || DELETE_SERVICE=FAIL
+  [ "${SPAWN_SERVICE}" = "PASS" ] && [ "${DELETE_SERVICE}" = "PASS" ]
+}
+start_rviz() {
+  RVIZ_CONFIG="${ROOT}/rviz/ground_explore_v4_visual.rviz"
+  [ -r "${RVIZ_CONFIG}" ] || RVIZ_CONFIG="/opt/ros/humble/share/nav2_bringup/rviz/nav2_default_view.rviz"
+  rviz2 -d "${RVIZ_CONFIG}" >"${RUN_DIR}/logs/rviz_v8_6.log" 2>&1 &
+  RVIZ_PID="$!"
+  RVIZ_STARTED=YES
+  record_child "${RVIZ_PID}"
+  echo "${RVIZ_PID}" >"${RUN_DIR}/rviz_v8_6.pid"
+  bash "${ROOT}/scripts/check_process_visible_start_v8_6.sh" --name rviz2 --pattern rviz2 --timeout-sec 20 --expected-visible-window YES --output-md "${RUN_DIR}/rviz_start_check_v8_6.md"
+}
+start_slam() {
+  make_slam_params
+  ros2 launch nav2_bringup slam_launch.py use_sim_time:=True params_file:="${RUN_DIR}/slam_toolbox_v8_6_runtime.yaml" >"${RUN_DIR}/logs/slam_toolbox_v8_6.log" 2>&1 &
+  echo "$!" >"${RUN_DIR}/slam_toolbox_v8_6.pid"
+  record_child "$(cat "${RUN_DIR}/slam_toolbox_v8_6.pid" 2>/dev/null || true)"
+  SLAM_STARTED=YES
+  for _ in $(seq 1 30); do topic_exists /map && topic_exists /map_metadata && break; sleep 3; done
+  topic_exists /map && topic_exists /map_metadata
+}
+select_nav2_base_frame() {
+  for base in base_link base_footprint; do
+    if python3 "${ROOT}/scripts/check_tf_sanity_v8_6.py" --check "map:${base}" --check "odom:${base}" --duration-sec 15 --output-json "${RUN_DIR}/tf_map_${base}_sanity_v8_6.json" --output-md "${RUN_DIR}/tf_map_${base}_sanity_v8_6.md" >"${RUN_DIR}/logs/tf_map_${base}_sanity_v8_6.log" 2>&1; then
+      NAV2_BASE_FRAME="${base}"
+      MAP_BASE_READY=PASS
+      return 0
+    fi
+  done
+  return 10
+}
+start_nav2() {
+  make_nav2_params "${NAV2_BASE_FRAME}"
+  ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True autostart:=True params_file:="${RUN_DIR}/nav2_v8_6_runtime_params.yaml" >"${RUN_DIR}/logs/nav2_v8_6.log" 2>&1 &
+  echo "$!" >"${RUN_DIR}/nav2_v8_6.pid"
+  record_child "$(cat "${RUN_DIR}/nav2_v8_6.pid" 2>/dev/null || true)"
+  NAV2_STARTED=YES
+  for _ in $(seq 1 40); do
+    if lifecycle_active /controller_server && lifecycle_active /planner_server && lifecycle_active /bt_navigator && action_exists /navigate_to_pose && topic_exists /global_costmap/costmap && topic_exists /local_costmap/costmap; then
+      break
+    fi
+    sleep 3
+  done
+  snapshot_ros after_nav2
+  lifecycle_active /controller_server && lifecycle_active /planner_server && lifecycle_active /bt_navigator && action_exists /navigate_to_pose && topic_exists /global_costmap/costmap && topic_exists /local_costmap/costmap && cmd_vel_connected
+}
+write_summary() {
+  local final_status failure_class selected_pose physics stable_lock map_json manual_json explore_file costmap_count preclean_file env_file
+  preclean_file="${RUN_DIR}/self_safe_preclean_v8_6_summary.md"
+  env_file="${RUN_DIR}/source_safe_env_setup_v8_5.md"
+  SELF_SAFE_PRECLEAN="$(getv "${preclean_file}" self_safe_preclean "${SELF_SAFE_PRECLEAN}")"
+  PRE_CLEAN_KILLED_SELF="$(getv "${preclean_file}" preclean_killed_self NO)"
+  SOURCE_SAFE_ENV_SETUP="$(getv "${env_file}" source_safe_env_setup "${SOURCE_SAFE_ENV_SETUP}")"
+  ENV_PROBE_STATUS="$(getv "${env_file}" env_probe_status "${ENV_PROBE_STATUS}")"
+  kill -0 "${MAIN_PID}" >/dev/null 2>&1 && MAIN_PID_SURVIVED_PRECLEAN=YES || MAIN_PID_SURVIVED_PRECLEAN=NO
+  selected_pose="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" selected_pose NONE)"
+  physics="$(jsonv "${RUN_DIR}/selected_stable_pose_v8_6.json" physics_pass_mode UNKNOWN)"
+  stable_lock="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" stable_lock FAIL)"
+  STABLE_LOCK_SPAWN_SERVICE="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" stable_lock_spawn_service "${STABLE_LOCK_SPAWN_SERVICE}")"
+  STABLE_LOCK_DELETE_SERVICE="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" stable_lock_delete_service "${STABLE_LOCK_DELETE_SERVICE}")"
+  STABLE_LOCK_ROS_DOMAIN_ID="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" stable_lock_ros_domain_id "${STABLE_LOCK_ROS_DOMAIN_ID}")"
+  DOMAIN_CONTRACT="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" domain_contract "${DOMAIN_CONTRACT}")"
+  if [ "${ROS_DOMAIN_ID:-UNKNOWN}" != "${STABLE_LOCK_ROS_DOMAIN_ID}" ] && [ "${STABLE_LOCK_ROS_DOMAIN_ID}" != "UNKNOWN" ]; then DOMAIN_MISMATCH_DETECTED=YES; fi
+  map_json="${RUN_DIR}/tf_map_odom_sanity_v8_6.json"
+  manual_json="${RUN_DIR}/manual_goal_v8_6_result.json"
+  explore_file="${RUN_DIR}/explore_lite_v8_6_summary.md"
+  costmap_count="$(rg -i "Robot is out of bounds of the costmap|Sensor origin .*out of map bounds" "${RUN_DIR}/logs" "${RUN_DIR}/ros-log" 2>/dev/null | wc -l | tr -d ' ')"
+  final_status=PASS
+  failure_class=NONE
+  if [ "${FAILURE_CLASS_OVERRIDE}" != "NONE" ]; then final_status=FAIL; failure_class="${FAILURE_CLASS_OVERRIDE}"
+  elif [ "${INTERRUPTED}" = "YES" ]; then final_status=FAIL; failure_class=INTERRUPTED
+  elif [ "${FAILED_RC}" != "0" ]; then final_status=FAIL; failure_class=SCRIPT_ERROR
+  elif [ "${SELF_SAFE_PRECLEAN}" = "FAIL" ]; then final_status=FAIL; failure_class=PRECLEAN_RUNTIME_ERROR
+  elif [ "${POST_PRECLEAN_GUARD_BEFORE_ENV}" != "YES" ] && [ "${SELF_SAFE_PRECLEAN}" != "UNKNOWN" ]; then final_status=FAIL; failure_class=POST_PRECLEAN_EARLY_EXIT
+  elif [ "${POST_PRECLEAN_GUARD_BEFORE_ENV}" = "YES" ] && [ "${POST_PRECLEAN_GUARD_AFTER_ENV}" != "YES" ]; then final_status=FAIL; failure_class=SAFE_ENV_SOURCE_TERMINATED_PARENT
+  elif [ "${POST_PRECLEAN_GUARD_AFTER_ENV}" = "YES" ] && [ "${POST_PRECLEAN_GUARD_BEFORE_GAZEBO}" != "YES" ]; then final_status=FAIL; failure_class=POST_ENV_EARLY_EXIT_BEFORE_GAZEBO
+  elif [ "${GAZEBO_STARTED_ONCE}" != "YES" ]; then final_status=FAIL; failure_class=GAZEBO_NOT_STARTED
+  elif [ "${DOMAIN_CONTRACT}" = "FAIL" ]; then final_status=FAIL; failure_class=DOMAIN_CONTRACT_VIOLATION
+  elif [ "${stable_lock}" != "PASS" ]; then final_status=FAIL; failure_class="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" failure_class STABLE_LOCK_FAIL)"
+  elif [ "${RVIZ_STARTED}" != "YES" ]; then final_status=FAIL; failure_class=RVIZ_NOT_STARTED
+  elif [ "${SLAM_STARTED}" != "YES" ]; then final_status=FAIL; failure_class=SLAM_NOT_READY
+  elif [ "${MAP_ODOM_READY}" != "PASS" ]; then final_status=FAIL; failure_class=SLAM_MAP_ODOM_UNSTABLE
+  elif [ "${NAV2_STARTED}" != "YES" ]; then final_status=FAIL; failure_class=NAV2_LIFECYCLE_FAIL
+  elif [ "${MANUAL_GOAL_TEST}" != "PASS" ] && [ "${MANUAL_GOAL_TEST}" != "PARTIAL_MOTION_PASS" ]; then final_status=FAIL; failure_class=MANUAL_GOAL_FAILED
+  elif [ "${EXPLORE_LITE_TEST}" != "PASS" ]; then final_status=PARTIAL; failure_class=EXPLORE_NOT_CONFIRMED
+  fi
+  cat >"${FINAL_SUMMARY}" <<EOF
+# Domain Consistent Visual Nav2 Explore V8.6 Final Summary
+
+generated_at=$(timestamp)
+run_dir=${RUN_DIR}
+
+GROUND_EXPLORE_V4_V8_6_DOMAIN_CONSISTENT_VISUAL_NAV2_EXPLORE_SUMMARY
+root=${ROOT}
+log_dir=${RUN_DIR}
+debug_package=${PKG}
+run_started=YES
+silent_exit_prevented=YES
+self_safe_preclean=${SELF_SAFE_PRECLEAN}
+source_safe_env_setup=${SOURCE_SAFE_ENV_SETUP}
+domain_contract=${DOMAIN_CONTRACT}
+main_ros_domain_id=${ROS_DOMAIN_ID:-UNKNOWN}
+stable_lock_ros_domain_id=${STABLE_LOCK_ROS_DOMAIN_ID}
+domain_mismatch_detected=${DOMAIN_MISMATCH_DETECTED}
+v8_1_search_reused=NO
+old_env_sourced_in_stable_lock=NO
+failed_line=${FAILED_LINE}
+failed_rc=${FAILED_RC}
+last_stage=${CURRENT_STAGE}
+gazebo_started_once=${GAZEBO_STARTED_ONCE}
+gazebo_restart_count=${GAZEBO_RESTART_COUNT}
+gzserver_pid=${GZSERVER_PID}
+gzclient_pid=${GZCLIENT_PID}
+main_spawn_service=${SPAWN_SERVICE}
+main_delete_service=${DELETE_SERVICE}
+stable_lock_spawn_service=${STABLE_LOCK_SPAWN_SERVICE}
+stable_lock_delete_service=${STABLE_LOCK_DELETE_SERVICE}
+stable_lock=${stable_lock}
+selected_pose=${selected_pose}
+physics_pass_mode=${physics}
+rviz_started=${RVIZ_STARTED}
+rviz_pid=${RVIZ_PID}
+rviz_config=${RVIZ_CONFIG}
+slam_started=${SLAM_STARTED}
+map_topic=$(topic_exists /map && echo PASS || echo FAIL)
+map_odom_ready=${MAP_ODOM_READY}
+map_odom_z=$(jsonv "${map_json}" checks.map:odom.z UNKNOWN)
+map_odom_roll_deg=$(jsonv "${map_json}" checks.map:odom.roll_deg UNKNOWN)
+map_odom_pitch_deg=$(jsonv "${map_json}" checks.map:odom.pitch_deg UNKNOWN)
+nav2_base_frame=${NAV2_BASE_FRAME}
+nav2_started=${NAV2_STARTED}
+controller_server_active=$(lifecycle_active /controller_server && echo PASS || echo FAIL)
+planner_server_active=$(lifecycle_active /planner_server && echo PASS || echo FAIL)
+bt_navigator_active=$(lifecycle_active /bt_navigator && echo PASS || echo FAIL)
+navigate_to_pose_action=$(action_exists /navigate_to_pose && echo PASS || echo FAIL)
+global_costmap_topic=$(topic_exists /global_costmap/costmap && echo PASS || echo FAIL)
+local_costmap_topic=$(topic_exists /local_costmap/costmap && echo PASS || echo FAIL)
+costmap_out_of_bounds_count=${costmap_count}
+manual_goal_test=${MANUAL_GOAL_TEST}
+manual_goal_accepted=$(jsonv "${manual_json}" manual_goal_accepted FAIL)
+manual_path_seen=$(jsonv "${manual_json}" path_seen FAIL)
+manual_cmd_vel_nonzero_seen=$(jsonv "${manual_json}" cmd_vel_nonzero_seen FAIL)
+manual_odom_distance_m=$(jsonv "${manual_json}" odom_distance_m 0)
+explore_lite_test=${EXPLORE_LITE_TEST}
+explore_node_started=$(getv "${explore_file}" explore_node_started FAIL)
+frontier_or_goal_count=$(getv "${explore_file}" frontier_count 0)
+explore_goal_sent=$(getv "${explore_file}" explore_goal_sent FAIL)
+explore_path_count=$(getv "${explore_file}" path_count 0)
+explore_cmd_vel_nonzero_count=$(getv "${explore_file}" cmd_vel_nonzero_count 0)
+explore_odom_distance_m=$(getv "${explore_file}" odom_distance_explore_m 0)
+robot_flip_detected=$(getv "${explore_file}" robot_flip_detected NO)
+non_destructive_failure_mode=$([ "${NON_DESTRUCTIVE_FAILURE}" = "YES" ] && echo YES || echo NO)
+processes_left_running=$([ "${V8_6_STOP_AFTER_SUMMARY:-NO}" = "YES" ] && echo NO || echo YES)
+emergency_stop_command=cd /home/nuaa/ZHY/Ground_Explore_v4 && bash scripts/emergency_stop_ground_v8_6.sh
+interrupted=${INTERRUPTED}
+final_status=${final_status}
+failure_class=${failure_class}
+user_next_file=${FINAL_SUMMARY}
+fallback_upload=${PKG}
+EOF
+}
+finalize() {
+  [ "${FINALIZED:-0}" = "1" ] && return 0
+  FINALIZED=1
+  HEARTBEAT_STOP=YES
+  kill "${HEARTBEAT_PID}" >/dev/null 2>&1 || true
+  write_summary || true
+  GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" bash "${ROOT}/scripts/export_domain_consistent_visual_nav2_explore_v8_6_package.sh" "${RUN_DIR}" >"${RUN_DIR}/logs/export_v8_6_package.log" 2>&1 || true
+  echo "FINAL_SUMMARY=${FINAL_SUMMARY}"
+  echo "DEBUG_PACKAGE=${PKG}"
+  echo "EMERGENCY_STOP=cd /home/nuaa/ZHY/Ground_Explore_v4 && bash scripts/emergency_stop_ground_v8_6.sh"
+}
+run_internal_emergency() {
+  GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" bash "${ROOT}/scripts/emergency_stop_ground_v8_6.sh" --run-dir "${RUN_DIR}" --main-pid "${MAIN_PID}" --mode internal >"${RUN_DIR}/logs/internal_emergency_stop_v8_6.log" 2>&1 || true
+}
+on_err() {
+  local line="$1" rc="$2"
+  set +e
+  FAILED_LINE="${line}"
+  FAILED_RC="${rc}"
+  echo "[V8.6][ERROR] line=${line} rc=${rc} stage=${CURRENT_STAGE}"
+  stage_write "${CURRENT_STAGE}" FAIL "line=${line} rc=${rc}"
+  finalize
+  if [ "${V8_6_STOP_AFTER_SUMMARY:-NO}" = "YES" ]; then
+    run_internal_emergency
+  fi
+  exit "${rc}"
+}
+on_interrupt() {
+  set +e
+  INTERRUPTED=YES
+  FAILED_RC=130
+  echo "[V8.6][INTERRUPT] stage=${CURRENT_STAGE}"
+  finalize
+  run_internal_emergency
+  exit 130
+}
+on_exit() {
+  set +e
+  finalize
+  if [ "${V8_6_STOP_AFTER_SUMMARY:-NO}" = "YES" ]; then
+    run_internal_emergency
+  fi
+}
+trap 'on_err $LINENO $?' ERR
+trap 'on_interrupt' INT TERM
+trap 'on_exit' EXIT
+
+run_stage audit_domain_mismatch bash "${ROOT}/scripts/audit_domain_mismatch_v8_6.sh"
+ENV_AUDIT_DONE=YES
+run_stage self_safe_preclean bash "${ROOT}/scripts/self_safe_preclean_ground_v8_5.sh" --run-dir "${RUN_DIR}" --main-pid "${MAIN_PID}" --mode preclean
+cp "${RUN_DIR}/self_safe_preclean_v8_5_summary.md" "${RUN_DIR}/self_safe_preclean_v8_6_summary.md" 2>/dev/null || true
+SELF_SAFE_PRECLEAN="$(getv "${RUN_DIR}/self_safe_preclean_v8_6_summary.md" self_safe_preclean UNKNOWN)"
+kill -0 "${MAIN_PID}" >/dev/null 2>&1 && MAIN_PID_SURVIVED_PRECLEAN=YES || MAIN_PID_SURVIVED_PRECLEAN=NO
+
+run_stage env_setup bash "${ROOT}/scripts/source_safe_env_setup_v8_5.sh" --run-dir "${RUN_DIR}" --output-env "${RUN_DIR}/source_safe_env_v8_6.env"
+SOURCE_SAFE_ENV_SETUP="$(getv "${RUN_DIR}/source_safe_env_setup_v8_5.md" source_safe_env_setup UNKNOWN)"
+ENV_PROBE_STATUS="$(getv "${RUN_DIR}/source_safe_env_setup_v8_5.md" env_probe_status UNKNOWN)"
+echo "[V8.6][POST_PRECLEAN_GUARD] before_safe_env_source"
+POST_PRECLEAN_GUARD_BEFORE_ENV=YES
+stage_write safe_env_source STARTED
+if grep -Eq '(^|[;&|[:space:]])(exit|return|exec|trap)([[:space:]]|$)|BASH_ENV|SHELLOPTS|PROMPT_COMMAND|BASH_FUNC_' "${RUN_DIR}/source_safe_env_v8_6.env"; then
+  echo "[V8.6][ERROR] generated safe env contains forbidden shell content"
+  exit 2
+fi
+# shellcheck disable=SC1090
+source "${RUN_DIR}/source_safe_env_v8_6.env"
+export GROUND_EXPLORE_ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID:-158}"
+export ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID}"
+export ROS_LOCALHOST_ONLY=1
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export FASTDDS_BUILTIN_TRANSPORTS=UDPv4
+export TURTLEBOT3_MODEL=waffle
+DOMAIN_CONTRACT=PASS
+cat >"${RUN_DIR}/domain_contract_v8_6.env" <<EOF
+GROUND_EXPLORE_ROS_DOMAIN_ID=${GROUND_EXPLORE_ROS_DOMAIN_ID}
+ROS_DOMAIN_ID=${ROS_DOMAIN_ID}
+ROS_LOCALHOST_ONLY=${ROS_LOCALHOST_ONLY}
+RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION}
+FASTDDS_BUILTIN_TRANSPORTS=${FASTDDS_BUILTIN_TRANSPORTS}
+TURTLEBOT3_MODEL=${TURTLEBOT3_MODEL}
+EOF
+POST_PRECLEAN_GUARD_AFTER_ENV=YES
+echo "[V8.6][POST_PRECLEAN_GUARD] after_safe_env_source"
+stage_write safe_env_source PASS
+echo "[V8.6][POST_PRECLEAN_GUARD] before_start_gazebo"
+POST_PRECLEAN_GUARD_BEFORE_GAZEBO=YES
+
+if ! run_stage start_gazebo start_gazebo; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=GAZEBO_NOT_STARTED
+  finalize
+  exit 0
+fi
+run_stage start_robot_state_publisher env GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" GROUND_EXPLORE_ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID}" ROS_DOMAIN_ID="${ROS_DOMAIN_ID}" ROS_LOCALHOST_ONLY="${ROS_LOCALHOST_ONLY}" RMW_IMPLEMENTATION="${RMW_IMPLEMENTATION}" FASTDDS_BUILTIN_TRANSPORTS="${FASTDDS_BUILTIN_TRANSPORTS}" TURTLEBOT3_MODEL="${TURTLEBOT3_MODEL}" bash -c "ros2 launch '${ROOT}/launch/robot_state_publisher_tb3_waffle_v3.launch.py' >'${RUN_DIR}/logs/robot_state_publisher_v8_6.log' 2>&1 & echo \$! >'${RUN_DIR}/robot_state_publisher_v8_6.pid'"
+record_child "$(cat "${RUN_DIR}/robot_state_publisher_v8_6.pid" 2>/dev/null || true)"
+sleep 4
+if ! run_stage stable_lock env GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" GROUND_EXPLORE_ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID}" ROS_DOMAIN_ID="${ROS_DOMAIN_ID}" ROS_LOCALHOST_ONLY="${ROS_LOCALHOST_ONLY}" RMW_IMPLEMENTATION="${RMW_IMPLEMENTATION}" FASTDDS_BUILTIN_TRANSPORTS="${FASTDDS_BUILTIN_TRANSPORTS}" TURTLEBOT3_MODEL="${TURTLEBOT3_MODEL}" V8_6_MAIN_SPAWN_SERVICE="${SPAWN_SERVICE}" V8_6_MAIN_ROS_DOMAIN_ID="${ROS_DOMAIN_ID}" bash "${ROOT}/scripts/search_domain_consistent_stable_lock_pose_v8_6.sh"; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE="$(getv "${RUN_DIR}/stable_lock_pose_search_v8_6_summary.md" failure_class STABLE_LOCK_FAIL)"
+  echo "[V8.6] stable_lock failed non-destructively; holding visual processes ${V8_6_FAILURE_VISUAL_HOLD_SEC:-60}s"
+  sleep "${V8_6_FAILURE_VISUAL_HOLD_SEC:-60}" || true
+  finalize
+  exit 0
+fi
+
+if ! run_stage start_rviz start_rviz; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=RVIZ_NOT_STARTED
+  finalize
+  exit 0
+fi
+NAV2_BASE_FRAME="base_link"
+if ! run_stage start_slam start_slam; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=SLAM_NOT_READY
+  finalize
+  exit 0
+fi
+snapshot_ros after_slam
+if ! run_stage tf_map_odom env GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" GROUND_EXPLORE_ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID}" ROS_DOMAIN_ID="${ROS_DOMAIN_ID}" ROS_LOCALHOST_ONLY="${ROS_LOCALHOST_ONLY}" RMW_IMPLEMENTATION="${RMW_IMPLEMENTATION}" FASTDDS_BUILTIN_TRANSPORTS="${FASTDDS_BUILTIN_TRANSPORTS}" TURTLEBOT3_MODEL="${TURTLEBOT3_MODEL}" python3 "${ROOT}/scripts/check_tf_sanity_v8_6.py" --check map:odom --duration-sec 20 --output-json "${RUN_DIR}/tf_map_odom_sanity_v8_6.json" --output-md "${RUN_DIR}/tf_map_odom_sanity_v8_6.md"; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=SLAM_MAP_ODOM_UNSTABLE
+  finalize
+  exit 0
+fi
+MAP_ODOM_READY="$(jsonv "${RUN_DIR}/tf_map_odom_sanity_v8_6.json" overall_status FAIL)"
+if ! run_stage select_nav2_base_frame select_nav2_base_frame; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=NAV2_BASE_FRAME_TF_FAIL
+  finalize
+  exit 0
+fi
+if ! run_stage start_nav2 start_nav2; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=NAV2_LIFECYCLE_FAIL
+  finalize
+  exit 0
+fi
+if ! run_stage manual_goal env GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" GROUND_EXPLORE_ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID}" ROS_DOMAIN_ID="${ROS_DOMAIN_ID}" ROS_LOCALHOST_ONLY="${ROS_LOCALHOST_ONLY}" RMW_IMPLEMENTATION="${RMW_IMPLEMENTATION}" FASTDDS_BUILTIN_TRANSPORTS="${FASTDDS_BUILTIN_TRANSPORTS}" TURTLEBOT3_MODEL="${TURTLEBOT3_MODEL}" python3 "${ROOT}/scripts/send_short_nav2_goal_v8_6.py" --base-frame "${NAV2_BASE_FRAME}" --timeout-sec "${V8_6_MANUAL_GOAL_TIMEOUT_SEC:-90}" --output-json "${RUN_DIR}/manual_goal_v8_6_result.json" --output-md "${RUN_DIR}/manual_goal_v8_6_summary.md"; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=MANUAL_GOAL_FAILED
+  finalize
+  exit 0
+fi
+MANUAL_GOAL_TEST="$(jsonv "${RUN_DIR}/manual_goal_v8_6_result.json" manual_goal_test FAIL)"
+if ! run_stage explore_lite env GROUND_EXPLORE_RUN_DIR="${RUN_DIR}" NAV2_BASE_FRAME="${NAV2_BASE_FRAME}" GROUND_EXPLORE_ROS_DOMAIN_ID="${GROUND_EXPLORE_ROS_DOMAIN_ID}" ROS_DOMAIN_ID="${ROS_DOMAIN_ID}" ROS_LOCALHOST_ONLY="${ROS_LOCALHOST_ONLY}" RMW_IMPLEMENTATION="${RMW_IMPLEMENTATION}" FASTDDS_BUILTIN_TRANSPORTS="${FASTDDS_BUILTIN_TRANSPORTS}" TURTLEBOT3_MODEL="${TURTLEBOT3_MODEL}" bash "${ROOT}/scripts/run_explore_lite_nav2_v8_6.sh"; then
+  NON_DESTRUCTIVE_FAILURE=YES
+  FAILURE_CLASS_OVERRIDE=EXPLORE_NOT_CONFIRMED
+fi
+EXPLORE_LITE_TEST="$(getv "${RUN_DIR}/explore_lite_v8_6_summary.md" explore_lite_test FAIL)"
+
+echo "[V8.6] final visual hold ${V8_6_FINAL_VISUAL_HOLD_SEC:-60}s"
+stage_write final_visual_hold STARTED
+sleep "${V8_6_FINAL_VISUAL_HOLD_SEC:-60}" || true
+stage_write final_visual_hold PASS
+finalize
+if [ "${V8_6_STOP_AFTER_SUMMARY:-NO}" = "YES" ]; then
+  run_internal_emergency
+fi
