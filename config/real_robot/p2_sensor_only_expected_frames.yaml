@@ -1,0 +1,20 @@
+frames:
+  map: "map"
+  odom: "odom"
+  base_link: "base_link"
+  base_footprint: "base_footprint"
+  laser_candidates:
+    - "laser"
+    - "base_scan"
+    - "laser_frame"
+  imu_candidates:
+    - "imu_link"
+    - "imu"
+
+required_tf_for_p2:
+  - odom_to_base
+  - base_to_laser
+
+optional_tf_for_p2:
+  - map_to_odom
+  - base_to_imu

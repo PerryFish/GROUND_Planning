@@ -1,0 +1,22 @@
+# V8.17 Host Environment Warning Only
+
+generated_at=2026-07-06T09:56:49+08:00
+raw_log=/home/nuaa/ZHY/Ground_Explore_v4/test-log/v8_17_forced_host_sim_validation_20260706_095649/logs/v8_17_host_environment_warning_raw.log
+
+GROUND_EXPLORE_V4_V8_17_HOST_ENVIRONMENT_WARNING_ONLY
+root=/home/nuaa/ZHY/Ground_Explore_v4
+display_available=YES
+gzserver_available=YES
+gzclient_available=YES
+rviz2_available=YES
+ros_distro=humble
+ros_domain_id=96
+rmw_implementation=rmw_fastrtps_cpp
+ros_localhost_only=1
+network_interface_query=PASS
+operation_not_permitted_risk=NO
+codex_or_sandbox_hint=NO
+force_host_validation=YES
+environment_warning_only=YES
+environment_blocks_run=NO
+recommended_action=CONTINUE_FORCED_HOST_VALIDATION_OR_RUN_IN_NORMAL_TERMINAL

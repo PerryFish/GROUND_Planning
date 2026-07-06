@@ -1,0 +1,10 @@
+GROUND_EXPLORE_V4_V8_18_CTRLC_RVIZ_SHUTDOWN_FIX_AUDIT
+root=/home/nuaa/ZHY/Ground_Explore_v4
+v8_17_pipeline_tee_detected=YES
+v8_17_ctrlc_cleanup_missing=NO
+v8_14_keepalive_monitor_detected=YES
+v8_14_1_shutdown_safe_exists=NO
+emergency_stop_cleans_keepalive=YES
+current_recommended_entrypoint_is_v8_18=YES
+residual_keepalive_processes=NONE
+fix_required=NO

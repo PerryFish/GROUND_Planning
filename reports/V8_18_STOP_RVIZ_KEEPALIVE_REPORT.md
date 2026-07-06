@@ -1,0 +1,11 @@
+GROUND_EXPLORE_V4_V8_18_STOP_RVIZ_KEEPALIVE_REPORT
+root=/home/nuaa/ZHY/Ground_Explore_v4
+shutdown_flag_written=YES
+rviz_keepalive_stop_flag_written=YES
+keepalive_pids_found=2083211
+keepalive_pids_killed=2083211
+rviz2_pids_found=NONE
+rviz2_pids_killed=NONE
+kill_rviz=YES
+rviz_respawn_prevented=YES
+final_status=PASS

@@ -1,0 +1,40 @@
+robot:
+  name: "CHANGE_ME"
+  model: "CHANGE_ME"
+  base_frame: "base_link"
+  base_footprint_frame: "base_footprint"
+  odom_frame: "odom"
+  map_frame: "map"
+
+topics:
+  scan: "/scan"
+  odom: "/odom"
+  imu: "/imu"
+  cmd_vel_input: "/cmd_vel_nav"
+  cmd_vel_output: "/cmd_vel"
+  cmd_vel_mux_output: "/cmd_vel"
+  tf: "/tf"
+  tf_static: "/tf_static"
+  map: "/map"
+  map_updates: "/map_updates"
+
+drivers:
+  base_driver: "CHANGE_ME"
+  lidar_driver: "CHANGE_ME"
+  imu_driver: "CHANGE_ME_OR_OPTIONAL"
+  encoder_source: "CHANGE_ME"
+
+dry_run:
+  publish_cmd_vel: false
+  start_nav2: false
+  start_slam: false
+  start_rviz: false
+  read_only_graph_check: true
+
+active_control:
+  enabled_by_default: false
+  required_env: "REAL_ROBOT_ACTIVE_CONTROL_CONFIRMED=YES"
+  require_hardware_estop_verified: true
+  require_cmd_vel_mux: true
+  require_deadman_switch: true
+  require_collision_monitor: true

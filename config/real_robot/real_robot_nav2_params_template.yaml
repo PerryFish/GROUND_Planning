@@ -1,0 +1,125 @@
+# DO_NOT_USE_FOR_ACTIVE_CONTROL_WITHOUT_CALIBRATION
+# Real robot Nav2 template for P1 topic mapping and future dry-run validation.
+# Replace every CHANGE_ME value with measured robot data before active control.
+
+bt_navigator:
+  ros__parameters:
+    use_sim_time: false
+    global_frame: "map"
+    robot_base_frame: "base_link/base_footprint"
+    odom_topic: "/odom"
+
+controller_server:
+  ros__parameters:
+    use_sim_time: false
+    controller_frequency: 10.0
+    progress_checker_plugins: ["progress_checker"]
+    goal_checker_plugins: ["goal_checker"]
+    controller_plugins: ["FollowPath"]
+    progress_checker:
+      plugin: "nav2_controller::SimpleProgressChecker"
+      required_movement_radius: "CHANGE_ME"
+      movement_time_allowance: "CHANGE_ME"
+    goal_checker:
+      plugin: "nav2_controller::SimpleGoalChecker"
+      xy_goal_tolerance: "CHANGE_ME"
+      yaw_goal_tolerance: "CHANGE_ME"
+      stateful: true
+    FollowPath:
+      plugin: "dwb_core::DWBLocalPlanner"
+      debug_trajectory_details: true
+      min_vel_x: 0.0
+      min_vel_y: 0.0
+      max_vel_x: "CHANGE_ME"
+      max_vel_y: 0.0
+      max_vel_theta: "CHANGE_ME"
+      min_speed_xy: 0.0
+      max_speed_xy: "CHANGE_ME"
+      min_speed_theta: 0.0
+      acc_lim_x: "CHANGE_ME"
+      acc_lim_y: 0.0
+      acc_lim_theta: "CHANGE_ME"
+      decel_lim_x: "CHANGE_ME"
+      decel_lim_y: 0.0
+      decel_lim_theta: "CHANGE_ME"
+      vx_samples: 10
+      vy_samples: 1
+      vtheta_samples: 10
+      sim_time: "CHANGE_ME"
+      transform_tolerance: 0.2
+      critics: ["RotateToGoal", "Oscillation", "BaseObstacle", "GoalAlign", "PathAlign", "PathDist", "GoalDist"]
+
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      use_sim_time: false
+      global_frame: "odom"
+      robot_base_frame: "base_link/base_footprint"
+      update_frequency: 5.0
+      publish_frequency: 2.0
+      rolling_window: true
+      width: "CHANGE_ME"
+      height: "CHANGE_ME"
+      resolution: 0.05
+      robot_radius: "CHANGE_ME"
+      footprint: "CHANGE_ME"
+      plugins: ["obstacle_layer", "inflation_layer"]
+      obstacle_layer:
+        plugin: "nav2_costmap_2d::ObstacleLayer"
+        enabled: true
+        observation_sources: "scan"
+        scan:
+          topic: "/scan"
+          data_type: "LaserScan"
+          marking: true
+          clearing: true
+          obstacle_max_range: "CHANGE_ME"
+          raytrace_max_range: "CHANGE_ME"
+          obstacle_min_range: 0.0
+          raytrace_min_range: 0.0
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        inflation_radius: "CHANGE_ME"
+        cost_scaling_factor: "CHANGE_ME"
+
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      use_sim_time: false
+      global_frame: "map"
+      robot_base_frame: "base_link/base_footprint"
+      update_frequency: 1.0
+      publish_frequency: 1.0
+      resolution: 0.05
+      track_unknown_space: true
+      robot_radius: "CHANGE_ME"
+      footprint: "CHANGE_ME"
+      plugins: ["static_layer", "obstacle_layer", "inflation_layer"]
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        map_subscribe_transient_local: true
+      obstacle_layer:
+        plugin: "nav2_costmap_2d::ObstacleLayer"
+        enabled: true
+        observation_sources: "scan"
+        scan:
+          topic: "/scan"
+          data_type: "LaserScan"
+          marking: true
+          clearing: true
+          obstacle_max_range: "CHANGE_ME"
+          raytrace_max_range: "CHANGE_ME"
+          obstacle_min_range: 0.0
+          raytrace_min_range: 0.0
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        inflation_radius: "CHANGE_ME"
+        cost_scaling_factor: "CHANGE_ME"
+
+velocity_smoother:
+  ros__parameters:
+    use_sim_time: false
+    max_velocity: ["CHANGE_ME", 0.0, "CHANGE_ME"]
+    max_accel: ["CHANGE_ME", 0.0, "CHANGE_ME"]
+    odom_topic: "/odom"
+    velocity_timeout: 0.5
