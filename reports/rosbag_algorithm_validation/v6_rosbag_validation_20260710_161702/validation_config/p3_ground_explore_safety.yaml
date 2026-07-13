@@ -1,0 +1,8 @@
+p3_ground_explore_readonly:
+  ros__parameters:
+    source_mode: synthetic
+    publish_cmd_vel: false
+    start_nav2_full_stack: false
+    final_map_delivery_target: /bimodal/map_3d/pointcloud
+    derived_2d_map_for_nav: /map
+    derived_2d_map_is_final_delivery: false

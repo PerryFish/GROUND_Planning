@@ -1,0 +1,26 @@
+GROUND_EXPLORE_V4_V8_18_CTRLC_RVIZ_KEEPALIVE_SHUTDOWN_FIX_SUMMARY
+
+root=/home/nuaa/ZHY/Ground_Explore_v4
+algorithm_modified=NO
+real_robot_connected=NO
+real_cmd_vel_published=NO
+stable_entrypoint=/home/nuaa/ZHY/Ground_Explore_v4/scripts/host_run_persistent_interactive_rviz_return_home_v8_14.sh
+shutdown_safe_entrypoint=/home/nuaa/ZHY/Ground_Explore_v4/scripts/host_run_v8_18_forced_host_sim_validation_shutdown_safe.sh
+ctrl_c_trap_installed=YES
+exit_trap_installed=YES
+pipeline_tee_removed=YES
+stable_pid_tracked=YES
+shutdown_flag_written=YES
+rviz_keepalive_stop_flag_written=YES
+rviz_keepalive_stopped_on_ctrl_c=YES
+rviz_keepalive_stopped_on_exit=NOT_TESTED
+rviz_respawn_after_ctrl_c_prevented=YES
+emergency_stop_v8_18_created=YES
+v8_17_redirects_to_v8_18=YES
+gazebo_runtime_test_performed_by_codex=NO
+rviz_runtime_test_performed_by_codex=NO
+package_created=YES
+debug_package=/home/nuaa/ZHY/Ground_Explore_v4/latest_v8_18_ctrlc_rviz_shutdown_fix_package.tar.gz
+user_run_command=cd /home/nuaa/ZHY/Ground_Explore_v4 && FORCE_HOST_VALIDATION=YES bash scripts/host_run_v8_18_forced_host_sim_validation_shutdown_safe.sh
+emergency_stop_command=cd /home/nuaa/ZHY/Ground_Explore_v4 && bash scripts/emergency_stop_ground_v8_18.sh
+final_status=PARTIAL

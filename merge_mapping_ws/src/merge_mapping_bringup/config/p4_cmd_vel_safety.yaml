@@ -1,0 +1,6 @@
+p4_cmd_vel_safety:
+  ros__parameters:
+    real_cmd_vel_topic: /cmd_vel
+    shadow_cmd_vel_topic: /cmd_vel_nav_shadow
+    allow_shadow_cmd_vel: true
+    allow_real_cmd_vel: false

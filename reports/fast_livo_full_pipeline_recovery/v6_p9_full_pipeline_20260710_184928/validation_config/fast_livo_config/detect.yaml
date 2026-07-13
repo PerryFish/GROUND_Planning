@@ -1,0 +1,26 @@
+/**:
+  ros__parameters:
+    vio:
+      # 视觉检测功能总开关
+      visual_en: true
+      # 最小跟踪特征点数（少于该值判定为退化）
+      vg_min_tracked: 18
+      # 最小内点率（低于该值判定为退化）
+      vg_min_inlier_ratio: 0.3
+      # 最大平均匹配误差（高于该值判定为退化）
+      vg_max_mean_error: 120.0
+      # 最小图像对比度（低于该值判定为退化）
+      vg_min_contrast: 10.0
+      # 最小拉普拉斯方差（图像模糊度，低于该值判定为退化）
+      vg_min_lap_var: 60.0
+      # 最小亮度（低于该值判定为退化）
+      vg_min_brightness: 32.0
+      # 最大亮度（高于该值判定为退化）
+      vg_max_brightness: 220.0
+      # 退化时的视觉权重
+      vg_degraded_visual_weight: 0.1
+    debug:
+      log_weight: false   # 打印视觉权重调试信息
+      log_error: false   # 打印残差/迭代增量
+      log_time: true  # 不打印耗时表格
+      log_feat_voxel_eviction: false # 打印VIO特征体素LRU淘汰日志

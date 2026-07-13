@@ -1,0 +1,15 @@
+SIGINT role=rviz pid=246705 cmd=rviz2 -d /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13c/rviz/p13c_full_pipeline.rviz 
+CLEAN_EXIT role=rviz pid=246705
+STALE role=explore_goal_guard pid=253744
+SIGINT role=planner_server pid=247033 cmd=/opt/ros/humble/lib/nav2_planner/planner_server --ros-args -r __ns:=/p13c -r __node:=planner_server -r /p13c/compute_path_to_pose:=/compute_path_to_pose --params-file /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_153211_450752868_245711/config/p13c_nav2_params.yaml 
+CLEAN_EXIT role=planner_server pid=247033
+SIGINT role=bag_play pid=246558 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 bag play /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013 --clock --rate 0.5 --topics /aft_mapped_to_init /cloud_registered /tf /tf_static /path 
+CLEAN_EXIT role=bag_play pid=246558
+SIGINT role=bag_record pid=246417 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 bag record -o /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13c_smoke_evidence_20260712_153211_441900348 /map /p12/map /p12/projection_status /ground/odom /tf /tf_static /p13c/explore/raw_goal /p13c/explore/relocated_goal /p13c/explore/forwarded_goal /p13c/explore/rejected_goal /p13c/explore/path /p13c/planner_paths 
+CLEAN_EXIT role=bag_record pid=246417
+SIGINT role=raytrace_projector pid=246265 cmd=/usr/bin/python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/merge_mapping_ws/install/p12_canonical_map_tools/lib/p12_canonical_map_tools/p12_ground_raytrace_projector --ros-args -r __ns:=/p13c -r __node:=raytrace_projector -p use_sim_time:=true -p cloud_topic:=/cloud_registered -p odom_topic:=/ground/odom -p map_topic:=/map -p debug_map_topic:=/p12/map -p map_frame:=map -p resolution:=0.20 -p origin_x:=-28.8 -p origin_y:=-28.8 -p width_m:=54.0 -p height_m:=55.6 -p point_stride:=6 -p max_ray_range:=20.0 -p height_mode:=global -p obstacle_z_min:=0.10 -p obstacle_z_max:=1.80 -p minimum_observations:=2 -p metrics_csv:=/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_153211_450752868_245711/evidence/projector_metrics.csv 
+CLEAN_EXIT role=raytrace_projector pid=246265
+SIGINT role=planar_tf_bridge pid=246100 cmd=python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13c/tools/p13c_planar_tf_bridge.py --ros-args -r __ns:=/p13c -r __node:=ground_tf_bridge -p use_sim_time:=true 
+CLEAN_EXIT role=planar_tf_bridge pid=246100
+SIGINT role=cmd_vel_monitor pid=245947 cmd=python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_cmd_vel_monitor.py --csv /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_153211_450752868_245711/evidence/cmd_vel_monitor.csv --json /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_153211_450752868_245711/evidence/cmd_vel_monitor.json 
+CLEAN_EXIT role=cmd_vel_monitor pid=245947

@@ -1,0 +1,6 @@
+transform,parent,child,source,status
+canonical_map_to_odom,bimodal/map,ground/odom,ground_tf_bridge_node,WOULD_PUBLISH_AFTER_NATIVE_ODOM
+canonical_odom_to_base,ground/odom,ground/base_link,ground_tf_bridge_node,WOULD_PUBLISH_AFTER_NATIVE_ODOM
+compat_map_to_odom,map,odom,ground_tf_bridge_node,WOULD_PUBLISH_AFTER_NATIVE_ODOM
+compat_odom_to_base,odom,base_link,ground_tf_bridge_node,WOULD_PUBLISH_AFTER_NATIVE_ODOM
+bag_tf,ANY,ANY,rosbag,ABSENT

@@ -1,0 +1,19 @@
+
+Files:             rosbag2_v6_p10_adapter_outputs_v6_p10_20260710_212013_0.db3
+Bag size:          743.9 MiB
+Storage id:        sqlite3
+Duration:          92.663447380s
+Start:             Jul 10 2026 22:12:34.416265093 (1783692754.416265093)
+End:               Jul 10 2026 22:14:07.079712473 (1783692847.079712473)
+Messages:          16108
+Topic information: Topic: /bimodal/localization/pose | Type: geometry_msgs/msg/PoseStamped | Count: 1704 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/local_registered | Type: sensor_msgs/msg/PointCloud2 | Count: 1704 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/pointcloud | Type: sensor_msgs/msg/PointCloud2 | Count: 1 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 271 | Serialization Format: cdr
+                   Topic: /ground/map_2d | Type: nav_msgs/msg/OccupancyGrid | Count: 92 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 1749 | Serialization Format: cdr
+                   Topic: /ground/odom | Type: nav_msgs/msg/Odometry | Count: 1749 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 92 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 8745 | Serialization Format: cdr
+

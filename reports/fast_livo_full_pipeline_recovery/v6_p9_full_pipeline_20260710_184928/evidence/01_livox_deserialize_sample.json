@@ -1,0 +1,89 @@
+{
+  "samples": [
+    {
+      "bag_time_ns": 1782442992261208104,
+      "header_stamp_sec": 1782442992.1447356,
+      "frame_id": "livox_frame",
+      "timebase": 1782442992144735546,
+      "point_num": 19968,
+      "points_len": 19968,
+      "first_point": {
+        "offset_time": 0,
+        "x": -1.5779999494552612,
+        "y": -3.4639999866485596,
+        "z": -0.07500000298023224,
+        "reflectivity": 42,
+        "tag": 0,
+        "line": 0
+      }
+    },
+    {
+      "bag_time_ns": 1782442992358424276,
+      "header_stamp_sec": 1782442992.2482245,
+      "frame_id": "livox_frame",
+      "timebase": 1782442992248224471,
+      "point_num": 13248,
+      "points_len": 13248,
+      "first_point": {
+        "offset_time": 0,
+        "x": 0.04600000008940697,
+        "y": -1.3209999799728394,
+        "z": -0.023000000044703484,
+        "reflectivity": 8,
+        "tag": 2,
+        "line": 0
+      }
+    },
+    {
+      "bag_time_ns": 1782442992471279242,
+      "header_stamp_sec": 1782442992.3510373,
+      "frame_id": "livox_frame",
+      "timebase": 1782442992351037246,
+      "point_num": 26784,
+      "points_len": 26784,
+      "first_point": {
+        "offset_time": 0,
+        "x": -2.6449999809265137,
+        "y": -3.6559998989105225,
+        "z": 1.906999945640564,
+        "reflectivity": 41,
+        "tag": 0,
+        "line": 0
+      }
+    },
+    {
+      "bag_time_ns": 1782442992554599591,
+      "header_stamp_sec": 1782442992.444521,
+      "frame_id": "livox_frame",
+      "timebase": 1782442992444520941,
+      "point_num": 18528,
+      "points_len": 18528,
+      "first_point": {
+        "offset_time": 0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "reflectivity": 0,
+        "tag": 192,
+        "line": 0
+      }
+    },
+    {
+      "bag_time_ns": 1782442992655677619,
+      "header_stamp_sec": 1782442992.5449572,
+      "frame_id": "livox_frame",
+      "timebase": 1782442992544957221,
+      "point_num": 21408,
+      "points_len": 21408,
+      "first_point": {
+        "offset_time": 0,
+        "x": -0.16899999976158142,
+        "y": -2.109999895095825,
+        "z": -0.0949999988079071,
+        "reflectivity": 150,
+        "tag": 0,
+        "line": 0
+      }
+    }
+  ]
+}

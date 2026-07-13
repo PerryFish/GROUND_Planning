@@ -1,0 +1,20 @@
+# V8.16 Gazebo Failure Classification
+
+generated_at=2026-07-05T12:10:30+08:00
+log_dir=/home/nuaa/ZHY/Ground_Explore_v4/test-log/v8_16_env_diagnosis_static_20260705_120817
+
+GROUND_EXPLORE_V4_V8_16_GAZEBO_FAILURE_CLASSIFICATION
+gazebo_failure_detected=YES
+gzserver_operation_not_permitted=YES
+gzclient_operation_not_permitted=YES
+unable_get_local_interface_addresses=NO
+gzclient_core_dumped=NO
+gzserver_exited_early=NO
+spawn_service_missing=NO
+display_or_glx_issue=YES
+gazebo_false_gate=NO
+failure_class=RESTRICTED_EXECUTION_ENVIRONMENT
+algorithm_failure=NO
+recommended_action=RUN_IN_NORMAL_UBUNTU_TERMINAL
+v8_15_failure_reclassified=RESTRICTED_EXECUTION_ENVIRONMENT
+classified_log_count=3

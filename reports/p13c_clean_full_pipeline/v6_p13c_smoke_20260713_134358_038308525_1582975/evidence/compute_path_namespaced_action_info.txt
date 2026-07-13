@@ -1,0 +1,7 @@
+command_rc=0
+command_result=DATA_RECEIVED
+command=ros2 action info /p13c/compute_path_to_pose 
+Action: /p13c/compute_path_to_pose
+Action clients: 0
+Action servers: 1
+    /p13c/planner_server

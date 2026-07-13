@@ -1,0 +1,10 @@
+item,value,evidence
+guard_started,YES,pids/explore_guard.cmd and pid_manifest.csv
+guard_pid,218469,previous P13 pid_manifest.csv
+guard_action_name,/navigate_to_pose,pids/explore_guard.cmd
+explore_action_name,/navigate_to_pose,ACTION_NAME navigate_to_pose in explore.h
+action_type,nav2_msgs/action/NavigateToPose,explore.h and guard import
+planner_action,/compute_path_to_pose,guard command
+previous_raw_goal_count,0,explore_guard_results.json
+previous_forwarded_goal_count,0,explore_guard_results.json
+root_cause,costmap_topic default was costmap; live map was /map,explore_lite.log

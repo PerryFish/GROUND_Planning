@@ -1,0 +1,50 @@
+# System Deployability Diagnosis Summary V1
+
+GROUND_EXPLORE_SYSTEM_VIRTUAL_SENSOR_AND_REAL_ROBOT_DEPLOYABILITY_DIAGNOSIS_V1_SUMMARY
+
+ground_root=/home/nuaa/ZHY/Ground_Explore_v4
+merge_root=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping
+algorithm_modified=NO
+gazebo_runtime_test_performed=NO
+rviz_runtime_test_performed=NO
+real_robot_connected=NO
+real_cmd_vel_published=NO
+ground_report_target_writable=NO
+ground_report_target_blocker=READ_ONLY_FILESYSTEM_IN_CURRENT_SANDBOX
+
+virtual_sensor_localization_result=PASS
+virtual_sensor_mapping_result=PASS
+virtual_sensor_planning_result=PASS
+virtual_sensor_exploration_result=PARTIAL
+virtual_sensor_overall_result=PARTIAL
+
+clone_to_robot_board_feasible=CONDITIONAL
+sensor_only_deployable=CONDITIONAL
+slam_dry_run_deployable=CONDITIONAL
+nav2_dry_run_deployable=CONDITIONAL
+active_control_deployable_now=NO
+direct_real_robot_deployable_now=NO
+
+merge_mapping_p5_result=BLOCKED_BY_NO_REAL_DATA_SOURCE
+merge_mapping_ready_for_p6=NO
+
+minimum_required_topics=/scan,/odom,/tf,/tf_static,/map,/cmd_vel_nav,/cmd_vel_safe
+minimum_required_frames=map,odom,base_link_or_base_footprint,laser
+minimum_required_safety=hardware_estop,software_estop,cmd_vel_mux,deadman,velocity_limiter,collision_monitor
+
+main_blockers=main_ground_root_read_only_for_this_codex_run,explore_completion_not_fully_confirmed,missing_verified_real_scan_odom_tf,missing_real_robot_urdf_footprint_nav2_slam_profile,missing_cmd_vel_safety_chain,missing_real_sensor_only_slam_nav2_dry_run_evidence,merge_mapping_p5_blocked_by_no_real_fast_livo_or_rosbag
+fastest_deployment_route=PHASED_SENSOR_ONLY_TO_SLAM_DRY_RUN_TO_NAV2_DRY_RUN_TO_LOW_SPEED_MOTION
+recommended_next_stage=RUN_JETSON_QUICK_DEPLOY_READONLY_OR_CREATE_REAL_ROBOT_PROFILE
+summary_file=/home/nuaa/ZHY/Ground_Explore_v4/reports/system_deployability_diagnosis/SYSTEM_DEPLOYABILITY_DIAGNOSIS_SUMMARY_V1.md
+summary_file_actual=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/reports/system_deployability_diagnosis/SYSTEM_DEPLOYABILITY_DIAGNOSIS_SUMMARY_V1.md
+package=/home/nuaa/ZHY/Ground_Explore_v4/latest_system_deployability_diagnosis_v1_package.tar.gz
+package_actual=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/latest_system_deployability_diagnosis_v1_package.tar.gz
+final_status=PARTIAL
+
+## Human Summary
+
+Under virtual/simulation sensors, the historical V8.14/V8.17 evidence supports localization, mapping, Nav2 planning, RViz visualization, and return-home. Exploration is PARTIAL because there is evidence of frontier/path/cmd_vel/odom movement, but the final V8.14 summary still marks explore completion as not confirmed.
+
+For a real ROS vehicle, direct active deployment is NO. The project can be reused only after real sensor drivers, real TF/URDF/footprint, use_sim_time=false profiles, calibrated Nav2/SLAM params, and a verified command safety chain are added and tested in phases.
+
+P5 in merge mapping is not an algorithm failure. It is blocked by missing real FAST-LIVO topic streams or a usable rosbag, so P6 is not ready.

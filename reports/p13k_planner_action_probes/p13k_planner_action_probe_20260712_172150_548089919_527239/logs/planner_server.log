@@ -1,0 +1,60 @@
+[INFO] [1783848129.510022950] [p13c.planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783848129.512065580] [p13c.planner_server]: Creating
+[INFO] [1783848129.519595338] [p13c.global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783848129.521028385] [p13c.global_costmap.global_costmap]: Creating Costmap
+[INFO] [1783848133.382551786] [p13c.planner_server]: Configuring
+[INFO] [1783848133.382638952] [p13c.global_costmap.global_costmap]: Configuring
+[INFO] [1783848133.390420482] [p13c.global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1783848133.393862478] [p13c.global_costmap.global_costmap]: Subscribing to the map topic (/p13c/map) with transient local durability
+[INFO] [1783848133.395048278] [p13c.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1783848133.395091408] [p13c.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1783848133.395392953] [p13c.global_costmap.global_costmap]: Subscribed to Topics: 
+[INFO] [1783848133.395465180] [p13c.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1783848133.395484872] [p13c.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1783848133.395824716] [p13c.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1783848133.409115962] [p13c.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1783848133.409177841] [p13c.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1783848133.409514878] [p13c.planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1783848135.354819925] [p13c.planner_server]: Activating
+[INFO] [1783848135.354945954] [p13c.global_costmap.global_costmap]: Activating
+[INFO] [1783848135.354975084] [p13c.global_costmap.global_costmap]: Checking transform
+[INFO] [1783848135.355145874] [p13c.global_costmap.global_costmap]: start
+[WARN] [1783848135.355501753] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[INFO] [1783848135.405341464] [p13c.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1783848135.407177676] [p13c.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[WARN] [1783848135.555354776] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848135.755343639] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848135.955364306] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848136.155361650] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848136.355359446] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848136.555322936] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848136.755367849] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848136.955370657] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848137.155360999] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848137.155442235] [p13c.global_costmap.global_costmap]: Can't update static costmap layer, no map received
+[WARN] [1783848137.355343321] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848137.555338529] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848137.755381947] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848137.955332673] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848138.155357364] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848138.355351274] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1783848138.555352903] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[INFO] [1783848138.630445102] [rclcpp]: signal_handler(signum=2)
+[INFO] [1783848138.630656782] [p13c.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1783848138.630765458] [p13c.planner_server]: Deactivating
+[INFO] [1783848138.630823609] [p13c.global_costmap.global_costmap]: Deactivating
+[INFO] [1783848138.755399465] [p13c.planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1783848138.755461590] [p13c.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1783848138.765689256] [p13c.planner_server]: Cleaning up
+[INFO] [1783848138.773198710] [p13c.global_costmap.global_costmap]: Cleaning up
+[INFO] [1783848138.776161652] [p13c.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1783848138.776291257] [p13c.planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1783848138.783758397] [p13c.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1783848138.787017016] [p13c.global_costmap.global_costmap]: Destroying
+[INFO] [1783848138.795576146] [p13c.planner_server]: Destroying

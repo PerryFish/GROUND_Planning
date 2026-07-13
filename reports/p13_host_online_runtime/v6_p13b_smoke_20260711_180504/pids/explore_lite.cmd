@@ -1,0 +1,1 @@
+ros2 run explore_lite explore --ros-args -p use_sim_time:=true -p robot_base_frame:=base_link -p costmap_topic:=/map -p costmap_updates_topic:=/map_updates -p planner_frequency:=0.2 -p progress_timeout:=60.0 -p visualize:=true -p min_frontier_size:=0.5 

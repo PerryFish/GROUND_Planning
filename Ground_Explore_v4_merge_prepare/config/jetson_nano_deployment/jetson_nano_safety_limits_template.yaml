@@ -1,0 +1,24 @@
+active_control_enabled: false
+initial_max_linear_x: 0.05
+initial_max_angular_z: 0.2
+require_hardware_estop: true
+require_deadman: true
+require_cmd_vel_mux: true
+require_collision_monitor: true
+require_low_speed_first: true
+
+command_chain:
+  nav2_output: "/cmd_vel_nav"
+  limited_output: "/cmd_vel_safe"
+  base_driver_input: "/cmd_vel"
+  raw_nav2_to_motor_allowed: false
+
+timeouts:
+  base_driver_command_timeout_sec: "CHANGE_ME"
+  deadman_timeout_sec: "CHANGE_ME"
+
+first_motion_limits:
+  wheels_raised_required: true
+  ground_motion_requires_operator_estop_ready: true
+  max_test_distance_m: 0.5
+

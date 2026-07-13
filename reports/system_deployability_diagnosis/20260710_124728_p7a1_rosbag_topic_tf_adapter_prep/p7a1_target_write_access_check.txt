@@ -1,0 +1,9 @@
+code_root=/home/nuaa/ZHY/3DPlanner_FULL
+target_project_readable=YES
+target_project_writable=NO
+target_project_actual_write=NO
+write_probe_error=touch: cannot touch '/home/nuaa/ZHY/3DPlanner_FULL/.p7a1_write_probe': Read-only file system
+report_root=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/reports/system_deployability_diagnosis
+report_root_writable=YES
+implementation_mode=REPORT_AND_PATCH_TEMPLATES_ONLY
+remaining_failure_class=TARGET_PROJECT_READ_ONLY

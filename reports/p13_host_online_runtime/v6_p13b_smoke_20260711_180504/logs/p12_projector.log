@@ -1,0 +1,1 @@
+[INFO] [1783764304.961483011] [p12_ground_raytrace_projector]: P12 raytrace projector: cloud=/cloud_registered, odom=/ground/odom, map=/map, qos=RELIABLE+TRANSIENT_LOCAL, frame=map, bounds=(-28.8,-28.8,54.0,55.6), resolution=0.2, height_mode=global

@@ -1,0 +1,14 @@
+source_mode: none
+required_fast_livo_topics:
+  - /aft_mapped_to_init
+  - /cloud_registered
+  - /Laser_map
+  - /map_status
+optional_fast_livo_topics:
+  - /path
+  - /planning/esdf_map
+final_map_delivery_target: /bimodal/map_3d/pointcloud
+derived_2d_map_for_nav: /map
+synthetic_allowed_for_final_validation: false
+publish_cmd_vel: false
+

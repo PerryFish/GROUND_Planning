@@ -1,0 +1,18 @@
+[INFO] [1783867436.171948235] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1783867436.172096101] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1783867436.285884067] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1783867441.590666741] [rviz2]: Trying to create a map of size 270 x 278 using 1 swatches
+[INFO] [1783867443.219862483] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442992.725 for reason 'discarding message because the queue is full'
+[INFO] [1783867443.443787195] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442992.850 for reason 'discarding message because the queue is full'
+[INFO] [1783867443.636299267] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442992.900 for reason 'discarding message because the queue is full'
+[INFO] [1783867443.828351683] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.025 for reason 'discarding message because the queue is full'
+[INFO] [1783867444.019519501] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.100 for reason 'discarding message because the queue is full'
+[INFO] [1783867444.244149197] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.200 for reason 'discarding message because the queue is full'
+[INFO] [1783867444.437668728] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.300 for reason 'discarding message because the queue is full'
+[INFO] [1783867444.629742666] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.400 for reason 'discarding message because the queue is full'
+[INFO] [1783867444.820685247] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.500 for reason 'discarding message because the queue is full'
+[INFO] [1783867445.075539666] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.600 for reason 'discarding message because the queue is full'
+[INFO] [1783867445.204590454] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.700 for reason 'discarding message because the queue is full'
+[INFO] [1783867445.460974525] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.800 for reason 'discarding message because the queue is full'
+[INFO] [1783867445.621074019] [rviz]: Message Filter dropping message: frame 'camera_init' at time 1782442993.925 for reason 'discarding message because the queue is full'
+[INFO] [1783867445.794264899] [rclcpp]: signal_handler(signum=2)

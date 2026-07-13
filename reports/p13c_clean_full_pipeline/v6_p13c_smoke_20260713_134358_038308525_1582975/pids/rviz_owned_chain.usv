@@ -1,0 +1,2 @@
+01586311158630915829738583039rviz2 -d /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13c/rviz/p13c_full_pipeline.rviz /opt/ros/humble/bin/rviz2
+11586309158630615829738583039bash /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13c/p13c_process_manager.sh start rviz /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260713_134358_038308525_1582975 rviz2 -d /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13c/rviz/p13c_full_pipeline.rviz /usr/bin/bash

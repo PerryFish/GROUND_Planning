@@ -1,0 +1,5 @@
+Action: /p13c/compute_path_to_pose
+Action clients: 1
+    /p13c/explore_goal_guard
+Action servers: 1
+    /p13c/planner_server

@@ -1,0 +1,1 @@
+timeout 300 ros2 bag play /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013 --clock --rate 0.5 --topics /aft_mapped_to_init /cloud_registered /tf /tf_static /path 

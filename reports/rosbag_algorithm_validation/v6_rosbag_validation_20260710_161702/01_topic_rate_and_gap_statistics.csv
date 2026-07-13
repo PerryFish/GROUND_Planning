@@ -1,0 +1,8 @@
+topic,type,message_count,avg_frequency_hz,median_frequency_hz,min_interval_sec,max_interval_sec,timestamp_reverse_count,duplicate_timestamp_count,gaps_over_5x_median
+/livox/imu,sensor_msgs/msg/Imu,82474,200.00181076706343,203.50422057578263,1.7696e-05,0.054622507,0,0,18
+/livox/lidar,livox_ros_driver2/msg/CustomMsg,4123,10.000161257573685,10.005046595528016,0.04626429,0.151437598,0,0,0
+/localization/pose,geometry_msgs/msg/PoseStamped,12060,29.966593780299444,30.125833800233544,2.048e-05,0.401390967,0,0,316
+/mavros/global_position/raw/fix,sensor_msgs/msg/NavSatFix,1965,4.77204472226364,4.999410444523329,0.182574004,0.601601228,0,0,0
+/mavros/global_position/raw/gps_vel,geometry_msgs/msg/TwistStamped,1941,4.715944095945831,4.9983011773958275,0.182661399,0.800721076,0,0,0
+/mavros/global_position/raw/satellites,std_msgs/msg/UInt32,1929,4.686773271641632,4.9982090292451185,0.182725593,0.800753497,0,0,0
+/usb_cam/left/image_raw,sensor_msgs/msg/Image,10111,24.63463671352412,27.386948900129862,0.006477075,0.257876683,0,0,1

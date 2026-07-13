@@ -1,0 +1,6 @@
+{
+  "costmap_width": 270,
+  "costmap_height": 278,
+  "costmap_resolution": 0.20000000298023224,
+  "costmap_frame": "map"
+}

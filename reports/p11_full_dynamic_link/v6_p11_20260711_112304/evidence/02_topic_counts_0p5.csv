@@ -1,0 +1,16 @@
+topic,type,count,duration_sec
+/Laser_map,sensor_msgs/msg/PointCloud2,833,832.1115794
+/bimodal/localization/pose,geometry_msgs/msg/PoseStamped,4118,823.605813236
+/bimodal/map_3d/local_registered,sensor_msgs/msg/PointCloud2,4118,823.547477435
+/bimodal/map_3d/pointcloud,sensor_msgs/msg/PointCloud2,834,833.078031084
+/bimodal/map_3d/status,diagnostic_msgs/msg/DiagnosticArray,844,843.000653367
+/ground/map_2d,nav_msgs/msg/OccupancyGrid,844,843.001983579
+/ground/odom,nav_msgs/msg/Odometry,4119,823.604649713
+/ground/projection_status,diagnostic_msgs/msg/DiagnosticArray,844,843.002291808
+/map,nav_msgs/msg/OccupancyGrid,844,843.002120549
+/odom,nav_msgs/msg/Odometry,4119,823.604197951
+/tf,tf2_msgs/msg/TFMessage,20595,823.608004712
+/tf_static,tf2_msgs/msg/TFMessage,1,0.0
+/validation/fast_livo/laser_map,sensor_msgs/msg/PointCloud2,832,832.098287146
+/validation/fast_livo/laser_map_increment,sensor_msgs/msg/PointCloud2,4015,823.346587973
+/validation/fast_livo/laser_map_status,diagnostic_msgs/msg/DiagnosticArray,833,832.097678608

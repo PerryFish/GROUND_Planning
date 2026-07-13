@@ -1,0 +1,25 @@
+DOMAIN_READY
+initial_critical_node_count=0
+duplicate_critical_node_name_count=0
+INITIAL_ROS_GRAPH_CLEAN
+PROCESS_MANAGER_READY
+STARTING_CMD_VEL_MONITOR
+STARTING_TF_BRIDGE
+STARTING_PROJECTOR
+STARTING_BAG_PLAY
+SIGINT role=bag_play pid=154740 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 bag play /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013 --clock --rate 0.5 --topics /aft_mapped_to_init /cloud_registered /tf /tf_static /path 
+CLEAN_EXIT role=bag_play pid=154740
+SIGINT role=bag_record pid=154687 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 bag record -o /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13c_smoke_evidence_20260712_145517 /map /p12/map /p12/projection_status /ground/odom /tf /tf_static /p13c/explore/raw_goal /p13c/explore/relocated_goal /p13c/explore/forwarded_goal /p13c/explore/rejected_goal /p13c/explore/path /p13c/planner_paths 
+CLEAN_EXIT role=bag_record pid=154687
+SIGINT role=raytrace_projector pid=154664 cmd=/usr/bin/python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/merge_mapping_ws/install/p12_canonical_map_tools/lib/p12_canonical_map_tools/p12_ground_raytrace_projector --ros-args -r __ns:=/p13c -r __node:=raytrace_projector -p use_sim_time:=true -p cloud_topic:=/cloud_registered -p odom_topic:=/ground/odom -p map_topic:=/map -p debug_map_topic:=/p12/map -p map_frame:=map -p resolution:=0.20 -p origin_x:=-28.8 -p origin_y:=-28.8 -p width_m:=54.0 -p height_m:=55.6 -p point_stride:=6 -p max_ray_range:=20.0 -p height_mode:=global -p obstacle_z_min:=0.10 -p obstacle_z_max:=1.80 -p minimum_observations:=2 -p metrics_csv:=/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_145517/evidence/projector_metrics.csv 
+CLEAN_EXIT role=raytrace_projector pid=154664
+STALE role=planar_tf_bridge pid=154605
+SIGINT role=cmd_vel_monitor pid=154560 cmd=python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_cmd_vel_monitor.py --csv /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_145517/evidence/cmd_vel_monitor.csv --json /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13c_clean_full_pipeline/v6_p13c_smoke_20260712_145517/evidence/cmd_vel_monitor.json 
+CLEAN_EXIT role=cmd_vel_monitor pid=154560
+process_manager_result=CLEAN_OWNED_PROCESSES
+process_manager_return_code=0
+clean_sigint_exit_count=4
+sigterm_required_count=0
+stale_pid_count=1
+pid_command_mismatch_count=0
+unowned_process_killed_count=0

@@ -1,0 +1,20 @@
+# P7A0 Git State
+
+custom_git_dir_used=PASS
+command_prefix=git --git-dir=$PWD/.git_3dplanner_full --work-tree=$PWD
+root=/home/nuaa/ZHY/3DPlanner_FULL
+git_branch=dev/p7a-real-bag-mapping-planning-shadow-test-20260706_163631
+git_commit=6d8c5f169c7a387f18b2fa0b42f9cbcec629f429
+expected_baseline_commit=a903224d08243819f66925097a21cdf34375eca4
+expected_baseline_match=NO
+remote_origin=https://github.com/PerryFish/3DPlanner_FULL.git
+status_before=dirty_untracked_only
+status_after=dirty_untracked_only
+modified_files=NONE
+untracked_files=latest_p6f0_audit_only_visual_mapping_review.md
+regular_git_used=NO
+branch_created=NO
+commit_created=NO
+github_push=NO
+
+Recent history begins with P7A real bag mapping planning shadow test at 6d8c5f169c7a387f18b2fa0b42f9cbcec629f429; requested P6F baseline a903224d08243819f66925097a21cdf34375eca4 is the parent commit and was not checked out because this audit is non-mutating.

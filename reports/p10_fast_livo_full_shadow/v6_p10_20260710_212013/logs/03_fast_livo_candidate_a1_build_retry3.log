@@ -1,0 +1,193 @@
+Starting >>> fast_livo
+Consolidate compiler generated dependencies of target g2o_types
+Consolidate compiler generated dependencies of target basic_edges
+Consolidate compiler generated dependencies of target optimizer_interface
+Consolidate compiler generated dependencies of target gnss_optimizer
+Consolidate compiler generated dependencies of target loop_closure_optimizer
+[  5%] Built target g2o_types
+Consolidate compiler generated dependencies of target vio
+[  7%] Building CXX object CMakeFiles/optimizer_interface.dir/src/Optimizer_SimpleInterface.cpp.o
+[ 12%] Built target basic_edges
+[ 17%] Built target imu_proc
+[ 23%] Built target orb_vocabulary
+[ 25%] Building CXX object CMakeFiles/loop_closure_optimizer.dir/src/LoopClosureOptimizer.cpp.o
+Consolidate compiler generated dependencies of target laser_mapping
+[ 30%] Built target gnss_optimizer
+[ 35%] Built target scan_context_pp
+[ 41%] Built target lio
+[ 46%] Built target pre
+[ 51%] Built target relocalization_mgr
+Consolidate compiler generated dependencies of target loop_detector
+[ 61%] Built target vio
+[ 64%] Building CXX object CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o
+[ 69%] Built target loop_detector
+[ 71%] Linking CXX static library liboptimizer_interface.a
+[ 71%] Built target optimizer_interface
+[ 74%] Linking CXX static library libloop_closure_optimizer.a
+[ 74%] Built target loop_closure_optimizer
+[ 76%] Building CXX object CMakeFiles/pose_graph_optimizer.dir/src/PoseGraphOptimizer.cpp.o
+[ 79%] Linking CXX static library libpose_graph_optimizer.a
+[ 79%] Built target pose_graph_optimizer
+[ 82%] Linking CXX static library liblaser_mapping.a
+[Processing: fast_livo]
+[Processing: fast_livo]
+[ 84%] Built target laser_mapping
+[ 87%] Building CXX object CMakeFiles/fastlivo_mapping.dir/src/main.cpp.o
+[ 89%] Building CXX object CMakeFiles/dual_camera_system.dir/src/dual_camera_integration.cpp.o
+[ 92%] Building CXX object CMakeFiles/dual_camera_system.dir/src/down_cam_processor.cpp.o
+[ 94%] Building CXX object CMakeFiles/dual_camera_system.dir/src/foundation_client.cpp.o
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp: In function ‘void {anonymous}::configure_req_socket(zmq::socket_t&, int)’:
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:8:20: warning: ‘void zmq::detail::socket_base::setsockopt(int, const T&) [with T = int]’ is deprecated: from 4.7.0, use `set` taking option from zmq::sockopt [-Wdeprecated-declarations]
+    8 |     sock.setsockopt(ZMQ_RCVTIMEO, timeout_ms);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/include/foundation_client.h:7,
+                 from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:1:
+/usr/include/zmq.hpp:1670:10: note: declared here
+ 1670 |     void setsockopt(int option_, T const &optval)
+      |          ^~~~~~~~~~
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:9:20: warning: ‘void zmq::detail::socket_base::setsockopt(int, const T&) [with T = int]’ is deprecated: from 4.7.0, use `set` taking option from zmq::sockopt [-Wdeprecated-declarations]
+    9 |     sock.setsockopt(ZMQ_SNDTIMEO, timeout_ms);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/include/foundation_client.h:7,
+                 from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:1:
+/usr/include/zmq.hpp:1670:10: note: declared here
+ 1670 |     void setsockopt(int option_, T const &optval)
+      |          ^~~~~~~~~~
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:11:20: warning: ‘void zmq::detail::socket_base::setsockopt(int, const T&) [with T = int]’ is deprecated: from 4.7.0, use `set` taking option from zmq::sockopt [-Wdeprecated-declarations]
+   11 |     sock.setsockopt(ZMQ_LINGER, linger_ms);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/include/foundation_client.h:7,
+                 from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:1:
+/usr/include/zmq.hpp:1670:10: note: declared here
+ 1670 |     void setsockopt(int option_, T const &optval)
+      |          ^~~~~~~~~~
+[ 97%] Linking CXX executable fastlivo_mapping
+[Processing: fast_livo]
+/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgcodecs.so.405
+/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.405
+/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.405
+[ 97%] Built target fastlivo_mapping
+[100%] Linking CXX executable dual_camera_system
+/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgcodecs.so.405
+/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.405
+/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.405
+[100%] Built target dual_camera_system
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/lib/fast_livo/fastlivo_mapping
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/lib/fast_livo/dual_camera_system
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/FAST-LIVO2.code-workspace
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/HILTI22.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/HILTI22_raw.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/M2DGR.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/MARS_LVIG.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/NTU_VIRAL.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/NTU_VIRAL_raw.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/avia.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_M2DGR.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_MARS_LVIG.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_NTU_VIRAL.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_fisheye_HILTI22.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_pinhole.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_pinhole_m3dgr.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/camera_pinhole_mid360.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/detect.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/down_cam.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/down_cam1.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/down_camera.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/m3dgr_avia.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/m3dgr_mid360.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/mid360.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/optimizer.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/outlier_filter_guide.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/pose_graph_optimizer.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/config/usb.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/down_cam_disparity_test.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/down_cam_disparity_test.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/dual_camera.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/dual_camera_system.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_avia.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_avia.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_avia_marslvig.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_avia_marslvig.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_hesaixt32_hilti22.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_hesaixt32_hilti22.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_hesaixt32_hilti22_1.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_hesaixt32_hilti22_1.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m2dgr.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m2dgr.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m2dgr_1.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m2dgr_1.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m3dgr_avia.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m3dgr_avia.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m3dgr_mid360.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_m3dgr_mid360.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_mid360.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_mid360.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_mid360_launch.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_ouster_ntu.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_ouster_ntu.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_ouster_ntu_weight.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_ouster_ntu_weight.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_usb.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/mapping_usb.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/rviz.launch
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/launch/rviz.launch.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/rviz_cfg/M300.rviz
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/rviz_cfg/fast_livo2.rviz
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/rviz_cfg/hilti (copy).rviz
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/rviz_cfg/hilti.rviz
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/rviz_cfg/ntu_viral.rviz
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/ament_index/resource_index/package_run_dependencies/fast_livo
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/ament_index/resource_index/parent_prefix_path/fast_livo
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/environment/ament_prefix_path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/environment/ament_prefix_path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/environment/path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/environment/path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/local_setup.bash
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/local_setup.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/local_setup.zsh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/local_setup.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/package.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/ament_index/resource_index/packages/fast_livo
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/cmake/fast_livoConfig.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/cmake/fast_livoConfig-version.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/install/fast_livo/share/fast_livo/package.xml
+--- stderr: fast_livo
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp: In function ‘void {anonymous}::configure_req_socket(zmq::socket_t&, int)’:
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:8:20: warning: ‘void zmq::detail::socket_base::setsockopt(int, const T&) [with T = int]’ is deprecated: from 4.7.0, use `set` taking option from zmq::sockopt [-Wdeprecated-declarations]
+    8 |     sock.setsockopt(ZMQ_RCVTIMEO, timeout_ms);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/include/foundation_client.h:7,
+                 from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:1:
+/usr/include/zmq.hpp:1670:10: note: declared here
+ 1670 |     void setsockopt(int option_, T const &optval)
+      |          ^~~~~~~~~~
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:9:20: warning: ‘void zmq::detail::socket_base::setsockopt(int, const T&) [with T = int]’ is deprecated: from 4.7.0, use `set` taking option from zmq::sockopt [-Wdeprecated-declarations]
+    9 |     sock.setsockopt(ZMQ_SNDTIMEO, timeout_ms);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/include/foundation_client.h:7,
+                 from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:1:
+/usr/include/zmq.hpp:1670:10: note: declared here
+ 1670 |     void setsockopt(int option_, T const &optval)
+      |          ^~~~~~~~~~
+/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:11:20: warning: ‘void zmq::detail::socket_base::setsockopt(int, const T&) [with T = int]’ is deprecated: from 4.7.0, use `set` taking option from zmq::sockopt [-Wdeprecated-declarations]
+   11 |     sock.setsockopt(ZMQ_LINGER, linger_ms);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/include/foundation_client.h:7,
+                 from /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/fast_livo_reprocess_ws/src/fast_livo/src/foundation_client.cpp:1:
+/usr/include/zmq.hpp:1670:10: note: declared here
+ 1670 |     void setsockopt(int option_, T const &optval)
+      |          ^~~~~~~~~~
+/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgcodecs.so.405
+/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.405
+/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.405
+/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgcodecs.so.405
+/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.405
+/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.405
+---
+Finished <<< fast_livo [2min 0s]
+
+Summary: 1 package finished [2min 0s]
+  1 package had stderr output: fast_livo

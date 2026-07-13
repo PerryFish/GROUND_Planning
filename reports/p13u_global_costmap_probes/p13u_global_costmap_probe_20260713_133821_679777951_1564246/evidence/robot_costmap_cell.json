@@ -1,0 +1,10 @@
+{
+  "map_to_base_tf_ready": true,
+  "robot_cell_state": "FREE_OR_INFLATED",
+  "robot_cell_value": 40,
+  "robot_cell_x": 144,
+  "robot_cell_y": 143,
+  "robot_inside_costmap": true,
+  "robot_x": 0.0005328737570554788,
+  "robot_y": -0.005877525571198042
+}

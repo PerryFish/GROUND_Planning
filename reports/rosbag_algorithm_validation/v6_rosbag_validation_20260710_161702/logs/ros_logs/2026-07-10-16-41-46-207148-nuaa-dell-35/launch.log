@@ -1,0 +1,6 @@
+1783672906.2083399 [INFO] [launch]: All log files can be found below /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/logs/ros_logs/2026-07-10-16-41-46-207148-nuaa-dell-35
+1783672906.2085047 [INFO] [launch]: Default logging verbosity is set to INFO
+1783672906.2662392 [INFO] [map3d_adapter_node-1]: process started with pid [37]
+1783672906.2666800 [INFO] [ground_tf_bridge_node-2]: process started with pid [39]
+1783672906.2669499 [INFO] [ground_3d_projection_node-3]: process started with pid [41]
+1783672906.2671452 [INFO] [localization_status_monitor_node-4]: process started with pid [43]

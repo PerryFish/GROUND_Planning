@@ -1,0 +1,36 @@
+command_rc=0
+command_result=DATA_RECEIVED
+command=ros2 topic info /map_updates -v 
+Type: map_msgs/msg/OccupancyGridUpdate
+
+Publisher count: 0
+
+Subscription count: 2
+
+Node name: rviz
+Node namespace: /
+Topic type: map_msgs/msg/OccupancyGridUpdate
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.28.81.31.be.e2.18.00.00.00.00.00.00.1b.04.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: explore_lite
+Node namespace: /p13c
+Topic type: map_msgs/msg/OccupancyGridUpdate
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.28.81.81.ca.dd.c8.00.00.00.00.00.00.19.04.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite

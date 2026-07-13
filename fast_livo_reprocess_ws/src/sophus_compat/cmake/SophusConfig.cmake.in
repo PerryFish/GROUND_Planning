@@ -1,0 +1,3 @@
+@PACKAGE_INIT@
+include("${CMAKE_CURRENT_LIST_DIR}/SophusTargets.cmake")
+set(Sophus_INCLUDE_DIRS "${PACKAGE_PREFIX_DIR}/include")

@@ -1,0 +1,5 @@
+metric,value
+adapter_output_duration_sec,843.002291808
+adapter_duration_coverage_ratio,1.9834764644662164
+ground_odom_coverage_ratio,1.0
+local_registered_coverage_ratio,0.9997572226268512

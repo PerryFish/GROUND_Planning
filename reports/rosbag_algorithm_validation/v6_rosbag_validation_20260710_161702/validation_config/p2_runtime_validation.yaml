@@ -1,0 +1,27 @@
+p2_runtime_validation:
+  source_mode: synthetic
+  runtime_sec: 20
+  safety:
+    publish_cmd_vel: false
+    start_nav2: false
+    start_explore: false
+    start_rviz: false
+  required_fast_livo_inputs:
+    - /aft_mapped_to_init
+    - /cloud_registered
+    - /Laser_map
+    - /map_status
+  required_adapter_outputs:
+    - /bimodal/map_3d/local_registered
+    - /bimodal/map_3d/pointcloud
+    - /bimodal/map_3d/occupied
+    - /bimodal/map_3d/status
+    - /bimodal/localization/pose
+    - /ground/odom
+    - /odom
+    - /map
+    - /ground/map_2d
+    - /ground/projection_status
+    - /bimodal/localization/status
+    - /bimodal/localization/drift_warning
+    - /bimodal/localization/source

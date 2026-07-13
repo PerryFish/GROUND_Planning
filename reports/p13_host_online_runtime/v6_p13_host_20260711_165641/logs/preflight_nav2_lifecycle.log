@@ -1,0 +1,16 @@
+usage: ros2 lifecycle [-h]
+                      Call `ros2 lifecycle <command> -h` for more detailed
+                      usage. ...
+
+Various lifecycle related sub-commands
+
+options:
+  -h, --help            show this help message and exit
+
+Commands:
+  get    Get lifecycle state for one or more nodes
+  list   Output a list of available transitions
+  nodes  Output a list of nodes with lifecycle
+  set    Trigger lifecycle state transition
+
+  Call `ros2 lifecycle <command> -h` for more detailed usage.

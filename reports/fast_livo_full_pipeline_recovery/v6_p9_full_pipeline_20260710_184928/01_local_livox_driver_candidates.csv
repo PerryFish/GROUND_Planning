@@ -1,0 +1,2 @@
+path,package_name,ros_version,msg_compatible,build_result,notes
+/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/_analysis/localization_mapping_extract/GNSS_ROS2/src/livox_ros_driver2,livox_ros_driver2,ROS2,YES,PASS,selected and built

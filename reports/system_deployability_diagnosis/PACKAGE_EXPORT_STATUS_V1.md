@@ -1,0 +1,10 @@
+# Package Export Status V1
+
+PACKAGE_EXPORT_STATUS_V1
+target_package=/home/nuaa/ZHY/Ground_Explore_v4/latest_system_deployability_diagnosis_v1_package.tar.gz
+fallback_package=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/latest_system_deployability_diagnosis_v1_package.tar.gz
+target_package_created=NO
+fallback_package_created=YES
+target_package_blocker=GROUND_ROOT_NOT_WRITABLE_IN_CURRENT_SANDBOX
+package=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/latest_system_deployability_diagnosis_v1_package.tar.gz
+final_status=PASS

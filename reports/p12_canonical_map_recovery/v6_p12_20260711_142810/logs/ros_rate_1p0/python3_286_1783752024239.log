@@ -1,0 +1,9 @@
+[INFO] [1783752024.597577230] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013_0.db3' for READ_ONLY.
+[INFO] [1783752024.597677264] [rosbag2_player]: Set rate to 1
+[INFO] [1783752024.604611302] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1783752024.604646665] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1783752024.604656483] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1783752024.604665123] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1783752024.604672815] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1783752024.605079932] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013_0.db3' for READ_ONLY.
+[INFO] [1783752173.948791214] [rclcpp]: signal_handler(signum=15)

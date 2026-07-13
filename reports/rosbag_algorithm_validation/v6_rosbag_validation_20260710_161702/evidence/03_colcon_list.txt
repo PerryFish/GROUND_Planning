@@ -1,0 +1,8 @@
+bimodal_map_adapter	src/bimodal_map_adapter	(ros.ament_python)
+ground_3d_projection	src/ground_3d_projection	(ros.ament_python)
+ground_mapping_bridge	src/ground_mapping_bridge	(ros.ament_python)
+localization_status_monitor	src/localization_status_monitor	(ros.ament_python)
+merge_mapping_bringup	src/merge_mapping_bringup	(ros.ament_python)
+p2_synthetic_fast_livo_source	src/p2_synthetic_fast_livo_source	(ros.ament_python)
+p3_nav2_action_shadow	src/p3_nav2_action_shadow	(ros.ament_python)
+p4_nav2_shadow_clients	src/p4_nav2_shadow_clients	(ros.ament_python)

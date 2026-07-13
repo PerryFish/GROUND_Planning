@@ -1,0 +1,5 @@
+command_rc=0
+command=ros2 action info /compute_path_to_pose 
+Action: /compute_path_to_pose
+Action clients: 0
+Action servers: 0

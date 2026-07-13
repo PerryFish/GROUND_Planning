@@ -1,0 +1,2 @@
+bag_stamp,raw_x,raw_y,raw_cell_state,forwarded_x,forwarded_y,forwarded_cell_state,relocation_distance,planner_result,path_pose_count,path_length,collision_result,hold_duration,final_shadow_state
+1783691530.3891242,-5.336718403722622,9.68359432009749,UNKNOWN,-3.6999996259808547,10.300000582635402,FREE,1.7088007745266216,True,122,12.405725146298094,CHECKER_INSUFFICIENT_EVIDENCE,5.0095741748809814,SHADOW_VALIDATION_COMPLETE

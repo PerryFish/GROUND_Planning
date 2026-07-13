@@ -1,0 +1,9 @@
+wall_time,elapsed_sec,remaining_process_count,remaining_node_count,observed_nodes
+2026-07-13T13:45:12,873749858+08:00,1,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:15,277604678+08:00,3,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:17,665376550+08:00,6,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:20,065953697+08:00,8,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:22,622546453+08:00,11,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:25,021126993+08:00,13,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:27,469325112+08:00,16,0,3,"/p13c/global_costmap/global_costmap;/p13c/planner_server;/p13c/transform_listener_impl_604094fb4ea0"
+2026-07-13T13:45:29,864970729+08:00,18,0,0,""

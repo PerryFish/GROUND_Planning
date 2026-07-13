@@ -1,0 +1,38 @@
+command_rc=0
+command_result=DATA_RECEIVED
+command=ros2 node info /p13c/global_costmap/global_costmap 
+/p13c/global_costmap/global_costmap
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /map: nav_msgs/msg/OccupancyGrid
+    /p13c/global_costmap/footprint: geometry_msgs/msg/Polygon
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+  Publishers:
+    /p13c/global_costmap/costmap: nav_msgs/msg/OccupancyGrid
+    /p13c/global_costmap/costmap_raw: nav2_msgs/msg/Costmap
+    /p13c/global_costmap/costmap_updates: map_msgs/msg/OccupancyGridUpdate
+    /p13c/global_costmap/global_costmap/transition_event: lifecycle_msgs/msg/TransitionEvent
+    /p13c/global_costmap/published_footprint: geometry_msgs/msg/PolygonStamped
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /p13c/global_costmap/clear_around_global_costmap: nav2_msgs/srv/ClearCostmapAroundRobot
+    /p13c/global_costmap/clear_entirely_global_costmap: nav2_msgs/srv/ClearEntireCostmap
+    /p13c/global_costmap/clear_except_global_costmap: nav2_msgs/srv/ClearCostmapExceptRegion
+    /p13c/global_costmap/get_costmap: nav2_msgs/srv/GetCostmap
+    /p13c/global_costmap/global_costmap/change_state: lifecycle_msgs/srv/ChangeState
+    /p13c/global_costmap/global_costmap/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /p13c/global_costmap/global_costmap/get_available_states: lifecycle_msgs/srv/GetAvailableStates
+    /p13c/global_costmap/global_costmap/get_available_transitions: lifecycle_msgs/srv/GetAvailableTransitions
+    /p13c/global_costmap/global_costmap/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /p13c/global_costmap/global_costmap/get_parameters: rcl_interfaces/srv/GetParameters
+    /p13c/global_costmap/global_costmap/get_state: lifecycle_msgs/srv/GetState
+    /p13c/global_costmap/global_costmap/get_transition_graph: lifecycle_msgs/srv/GetAvailableTransitions
+    /p13c/global_costmap/global_costmap/list_parameters: rcl_interfaces/srv/ListParameters
+    /p13c/global_costmap/global_costmap/set_parameters: rcl_interfaces/srv/SetParameters
+    /p13c/global_costmap/global_costmap/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:

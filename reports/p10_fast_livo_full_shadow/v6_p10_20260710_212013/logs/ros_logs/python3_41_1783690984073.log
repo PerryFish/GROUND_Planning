@@ -1,0 +1,8 @@
+[INFO] [1783690984.081878857] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783690984.083183345] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_short_v6_p10_20260710_212013/rosbag2_v6_fast_livo_p10_short_v6_p10_20260710_212013_0.db3' for READ_WRITE.
+[INFO] [1783690984.083709599] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783690984.083748794] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783690984.083867144] [rosbag2_recorder]: Recording...
+[INFO] [1783691117.857063780] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783691117.858160273] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783691117.858262951] [rosbag2_recorder]: Recording stopped

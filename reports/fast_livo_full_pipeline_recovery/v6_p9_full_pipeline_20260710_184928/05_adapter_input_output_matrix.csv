@@ -1,0 +1,4 @@
+input,output,status
+/aft_mapped_to_init,/ground/odom,BLOCKED_NO_FAST_LIVO_OUTPUT
+/cloud_registered,/bimodal/map_3d/local_registered,BLOCKED_NO_FAST_LIVO_OUTPUT
+/Laser_map,/bimodal/map_3d/pointcloud,BLOCKED_NO_FAST_LIVO_OUTPUT

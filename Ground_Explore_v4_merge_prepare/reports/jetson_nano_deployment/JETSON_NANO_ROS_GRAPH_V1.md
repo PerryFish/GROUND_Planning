@@ -1,0 +1,13 @@
+# Jetson Nano ROS Graph V1
+
+JETSON_NANO_ROS_GRAPH_V1
+ros_graph_visible=UNKNOWN
+scan_candidate_topics=NOT_COLLECTED_BY_CODEX
+odom_candidate_topics=NOT_COLLECTED_BY_CODEX
+cmd_vel_candidate_topics=NOT_COLLECTED_BY_CODEX
+imu_candidate_topics=NOT_COLLECTED_BY_CODEX
+stereo_candidate_topics=NOT_COLLECTED_BY_CODEX
+tf_visible=UNKNOWN
+tf_static_visible=UNKNOWN
+ros_graph_result=NOT_RUN_ON_JETSON
+

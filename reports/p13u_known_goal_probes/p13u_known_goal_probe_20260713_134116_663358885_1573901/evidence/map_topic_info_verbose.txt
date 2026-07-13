@@ -1,0 +1,36 @@
+command_rc=0
+command_result=DATA_RECEIVED
+command=ros2 topic info /map -v 
+Type: nav_msgs/msg/OccupancyGrid
+
+Publisher count: 1
+
+Node name: raytrace_projector
+Node namespace: /p13c
+Topic type: nav_msgs/msg/OccupancyGrid
+Endpoint type: PUBLISHER
+GID: 01.0f.28.81.b2.0c.fe.58.00.00.00.00.00.00.12.03.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: global_costmap
+Node namespace: /p13c/global_costmap
+Topic type: nav_msgs/msg/OccupancyGrid
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.28.81.25.0f.08.ee.00.00.00.00.00.00.3d.04.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite

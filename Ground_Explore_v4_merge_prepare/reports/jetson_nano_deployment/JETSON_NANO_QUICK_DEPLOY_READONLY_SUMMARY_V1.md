@@ -1,0 +1,32 @@
+# Jetson Nano Quick Deploy Read-Only Summary V1
+
+GROUND_EXPLORE_V4_JETSON_NANO_HUMBLE_QUICK_DEPLOY_READONLY_V1_SUMMARY
+
+root=/home/nuaa/ZHY/Ground_Explore_v4
+algorithm_modified=NO
+gazebo_runtime_test_performed=NO
+rviz_runtime_test_performed=NO
+nav2_runtime_test_performed=NO
+slam_runtime_test_performed=NO
+explore_runtime_test_performed=NO
+real_robot_connected_by_codex=NO
+real_cmd_vel_published=NO
+active_control_enabled=NO
+jetson_target=Jetson_Nano
+jetson_ros_version_confirmed=ROS2_HUMBLE
+quick_deploy_scripts_created=YES
+system_info_collector_created=YES
+device_info_collector_created=YES
+ros_env_collector_created=YES
+ros_graph_collector_created=YES
+sensor_topic_detector_created=YES
+tf_detector_created=YES
+real_profile_generator_created=YES
+package_exporter_created=YES
+remote_run_instructions_created=YES
+bash_n_pass=YES
+py_compile_pass=YES
+user_jetson_run_command=cd ~/GROUND_Planning && bash scripts/jetson_nano_deployment/jetson_nano_quick_deploy_readonly_v1.sh
+expected_jetson_package=~/GROUND_Planning/latest_jetson_nano_quick_deploy_readonly_v1_package.tar.gz
+recommended_next_stage=RUN_ON_JETSON_AND_UPLOAD_PACKAGE
+final_status=PASS

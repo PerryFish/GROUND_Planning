@@ -1,0 +1,2 @@
+path,package_name,ros_version,complete,launch,mid360_config,extrinsic,build_result,notes
+/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/_analysis/localization_mapping_extract/GNSS_ROS2/src/slam,fast_livo,ROS2 Humble migrated,YES,ROS1-style XML plus ROS2 executable,YES,YES,BLOCKED_MISSING_VIKIT_COMMON,selected candidate

@@ -1,0 +1,21 @@
+P10 source changes were applied in non-git recovered source trees.
+
+FAST-LIVO build/runtime compatibility changes:
+1. fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h
+   - Added: #include <set>
+   - Reason: std::set is used by the header and Humble/GCC build failed without the explicit include.
+   - Algorithm impact: none.
+
+2. fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp
+   - Added validation-only LIO-mode initialization branch when img_en=false.
+   - Runtime log: "img_en=false: using validation-only dummy camera for LIO-only internal initialization; visual fusion is disabled."
+   - Reason: recovered FAST-LIVO codebase constructs visual manager internals even when image fusion is disabled.
+   - Algorithm impact: LiDAR/IMU processing remains real; visual fusion is not tested or claimed.
+
+Validation compatibility packages added:
+- fast_livo_reprocess_ws/src/vikit_common
+- fast_livo_reprocess_ws/src/sophus_compat
+- fast_livo_reprocess_ws/src/g2o_compat
+
+Explore shadow source copied without algorithm edits:
+- p10_explore_ws/src/m-explore-ros2 copied from V4 merge prepare source.

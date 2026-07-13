@@ -1,0 +1,22 @@
+{
+  "clock_first_stamp": 1783691542.7364972,
+  "clock_latest_stamp": 1783691543.8115036,
+  "compute_action_contract": "/p13c/compute_path_to_pose",
+  "compute_action_server_count": 1,
+  "explore_map_callback_count": 101,
+  "explore_runtime_params_verified": true,
+  "explore_subscribed_to_map": true,
+  "explore_timer_cycle_count": 42,
+  "frontier_candidate_count": 27,
+  "frontier_search_cycle_count": 42,
+  "map_publisher_count": 1,
+  "map_subscriber_count": 5,
+  "map_update_publisher_count": 0,
+  "map_update_required": false,
+  "navigate_action_contract": "/navigate_to_pose",
+  "navigate_action_server_count": 1,
+  "navigate_goal_send_attempt_count": 22,
+  "sim_time_advancing_after_explore_start": true,
+  "tf_failure_count": 0,
+  "tf_sample_count": 10
+}

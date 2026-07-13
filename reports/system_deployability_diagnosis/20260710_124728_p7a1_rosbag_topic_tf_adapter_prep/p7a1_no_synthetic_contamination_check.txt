@@ -1,0 +1,7 @@
+selected_input_mode=NOT_RUN
+synthetic_pointcloud_publisher_running=NO
+synthetic_reveal_running=NO
+fake_executor_used_for_real_bag=NO
+synthetic_fallback_used=NO
+P7A1_SYNTHETIC_CONTAMINATION=PASS
+note=No real-bag smoke runtime was started; no synthetic runtime nodes were launched.

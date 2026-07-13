@@ -1,0 +1,7 @@
+metric,run1_1x,run2_0p5,delta_or_ratio,status
+laser_map_count,422,833,411,DIFF_RATE_EXPECTED
+ground_odom_count,4119,4119,0,MATCH
+local_registered_count,3831,4118,287,DIFF_RATE_EXPECTED
+global_map3d_count,423,834,411,DIFF_RATE_EXPECTED
+map_count,429,844,415,DIFF_RATE_EXPECTED
+local_registered_coverage_ratio,0.9300801165331392,0.9997572226268512,0.06967710609371203,PASS_0P5_ONLY

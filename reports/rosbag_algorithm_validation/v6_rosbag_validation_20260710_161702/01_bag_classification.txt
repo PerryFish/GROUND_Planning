@@ -1,0 +1,4 @@
+bag_classification=RAW_SENSOR_BAG
+primary_validation_mode=raw_reprocess_required_from_bag_contents
+raw_reprocess_required=YES
+recorded_fast_livo_output_available=NO

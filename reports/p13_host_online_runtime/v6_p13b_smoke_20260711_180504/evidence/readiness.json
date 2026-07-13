@@ -1,0 +1,13 @@
+{
+  "clock_received": true,
+  "dynamic_tf_ready": true,
+  "free_ratio": 0.09801492139621636,
+  "map_received": true,
+  "occupied_ratio": 0.01925126565414335,
+  "ready": true,
+  "robot_footprint_ready": true,
+  "robot_footprint_state": "FREE",
+  "robot_x": 0.004750993873637447,
+  "robot_y": -0.003968043805153656,
+  "unknown_ratio": 0.8827338129496403
+}

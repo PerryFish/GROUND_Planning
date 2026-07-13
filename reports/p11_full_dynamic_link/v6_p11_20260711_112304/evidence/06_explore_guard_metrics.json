@@ -1,0 +1,13 @@
+{
+  "raw_goal_count": 20,
+  "raw_distinct_goal_count": 20,
+  "raw_goal_in_occupied_count": 6,
+  "raw_goal_in_unknown_count": 10,
+  "forwarded_goal_count": 10,
+  "forwarded_goal_in_occupied_count": 0,
+  "forwarded_goal_in_unknown_count": 0,
+  "forwarded_goal_out_of_bounds_count": 0,
+  "goal_relocated_count": 7,
+  "goal_rejected_count": 10,
+  "forwarded_goal_plannable_ratio": 0.5
+}

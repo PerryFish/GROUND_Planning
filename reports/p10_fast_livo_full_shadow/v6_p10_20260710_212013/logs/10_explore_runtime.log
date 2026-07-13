@@ -1,0 +1,12 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:33:49.341 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:33:49.341 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:33:49.341 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783694029.356254199] [explore_node]: Waiting for costmap to become available, topic: /map
+[INFO] [1783694031.374105768] [explore_node]: Waiting to connect to move_base nav2 server
+[INFO] [1783694031.374245110] [explore_node]: Connected to move_base nav2 server
+[WARN] [1783694051.393196429] [explore_node]: All frontiers traversed/tried out, stopping.
+[INFO] [1783694051.393292848] [explore_node]: Exploration stopped.

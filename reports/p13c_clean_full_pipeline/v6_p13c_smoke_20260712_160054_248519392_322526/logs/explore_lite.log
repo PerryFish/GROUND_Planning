@@ -1,0 +1,20 @@
+[INFO] [1783843412.545652016] [p13c.explore_lite]: Waiting for costmap to become available, topic: /map
+[INFO] [1783843415.924946714] [p13c.explore_lite]: Waiting to connect to move_base nav2 server
+[INFO] [1783843675.764590140] [rclcpp]: signal_handler(signum=2)
+[INFO] [1783843675.764990161] [p13c.explore_lite]: Connected to move_base nav2 server
+
+>>> [rcutils|error_handling.c:108] rcutils_set_error_state()
+This error state is being overwritten:
+
+  'rcl node's context is invalid, at ./src/rcl/node.c:428'
+
+with this new error message:
+
+  'publisher's context is invalid, at ./src/rcl/publisher.c:389'
+
+rcutils_reset_error() should be called after error handling to avoid this.
+<<<
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+  what():  Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+[ros2run]: Aborted

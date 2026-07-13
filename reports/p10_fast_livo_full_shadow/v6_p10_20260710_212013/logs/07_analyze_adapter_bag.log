@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "/tf": 8745,
+    "/map": 92,
+    "/ground/odom": 1749,
+    "/odom": 1749,
+    "/ground/map_2d": 92,
+    "/bimodal/map_3d/status": 271,
+    "/bimodal/map_3d/pointcloud": 1,
+    "/bimodal/map_3d/local_registered": 1704,
+    "/tf_static": 1,
+    "/bimodal/localization/pose": 1704
+  },
+  "adapter_map_resolution_m": 0.15000000596046448,
+  "adapter_map_width": 333,
+  "adapter_map_height": 333,
+  "adapter_map_unknown_ratio": 0.8956974993011029,
+  "adapter_map_free_ratio": 0.04640676712748785,
+  "adapter_map_occupied_ratio": 0.057895733571409244,
+  "adapter_map_unknown_cells": 99323,
+  "adapter_map_free_cells": 5146,
+  "adapter_map_occupied_cells": 6420,
+  "ground_odom_invalid_count": 0,
+  "ground_odom_timestamp_reverse_count": 0
+}

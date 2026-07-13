@@ -1,0 +1,21 @@
+capability,implemented,validated_synthetic,validated_real_bag,validated_real_live,validated_real_robot,external_dependency,blocker,evidence,verdict
+localization,NO integrated; consumes/fakes odom,YES fake,PARTIAL external odom bag,NO,NO,external odom/TF,YES,"fake executor, visual TF guard, /state_estimation bag",PASS_EXTERNAL_DEPENDENCY
+TF,PARTIAL,YES,PARTIAL no bag TF/static; project TF guard supplied shadow TF,NO,NO,static extrinsics and localization TF,YES,P7A preflight missing /tf /tf_static,PARTIAL
+sensor ingestion,YES PointCloud2 bridge,YES,YES limited /mapping/global_cloud,NO,NO,sensor driver/topic,NO,P7A input_cloud_count=23,PARTIAL
+pointcloud transform,YES backend TF transform/drop,YES,PARTIAL direct map-frame only,NO,NO,complete TF chain,YES,direct_map_frame_cloud_count=23 transform=0,PARTIAL
+occupied mapping,YES,YES,YES limited,NO,NO,external pose/frame,NO,occupied delta 437,PASS_PARTIAL
+free-space mapping,PROXY,YES,NO meaningful real bag,NO,NO,range model/reveal origin,YES,known_free_delta=0,PARTIAL
+frontier extraction,PROXY,YES,NO in real bag,NO,NO,free-space evidence,YES,frontier_count=0 in P7A,PARTIAL
+Air planning,YES wrapper,YES,PARTIAL path captured,NO,NO,map+odom,NO,P6F/P7A path status,PASS_PARTIAL
+Ground planning,YES wrapper,YES,PARTIAL path captured,NO,NO,map+odom,NO,P6F/P7A path status,PASS_PARTIAL
+collision checking,segment clearance samples,YES,PARTIAL,NO,NO,real map accuracy,NO,collision_count=0,PASS_PARTIAL
+goal lifecycle,PARTIAL,YES,PARTIAL,NO,NO,executor feedback for real,YES,hold/blacklist/stale logic,PARTIAL
+path execution,fake only,YES,fake shadow only,NO,NO,controller adapter,YES,fake_path_executor_node,SYNTHETIC_ONLY
+exploration loop,synthetic closed loop,YES,PARTIAL no true new sensor motion,NO,NO,real motion/sensor/localization,YES,fake executor drives reveal,PASS_SYNTHETIC_ONLY
+mode switching,YES algorithm side,YES,PARTIAL,NO,NO,safety state machine for hardware,NO,modal selector,PASS_PARTIAL
+runtime supervision,PARTIAL scripts,YES,PARTIAL,NO,NO,deployment supervisor,NO,P6F/P7A scripts,PARTIAL
+safety interlock,topic absence/path gate,YES,PARTIAL,NO,NO,E-stop/watchdog/geofence,YES,"no control topics, selector rejects unsafe path",PARTIAL
+control output,NO,NO,NO,NO,NO,controller/fcu/vehicle bridge,YES,no /cmd_vel/MAVROS/PX4 publishers,NOT_IMPLEMENTED
+map persistence,NO,NO,NO,NO,NO,save/load backend,NO,no save/load code,MISSING
+recovery,PARTIAL planner only,YES,PARTIAL,NO,NO,localization/sensor/controller recovery,YES,low-gain/stale goal only,PARTIAL
+field deployment,NO,NO,NO,NO,NO,all real stacks,YES,P6F host deployment only,NOT_READY

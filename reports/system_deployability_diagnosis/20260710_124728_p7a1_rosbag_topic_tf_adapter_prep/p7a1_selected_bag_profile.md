@@ -1,0 +1,25 @@
+# P7A1 Selected Bag Profile
+
+selected_bag_path=/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_161104
+selected_bag_profile=fuel_planner_20260604_161104_map_cloud_odom_partial
+selected_bag_duration_sec=11.650
+selected_bag_qualification=PARTIAL
+selected_pointcloud_topic=/mapping/global_cloud
+selected_pointcloud_type=sensor_msgs/msg/PointCloud2
+selected_pointcloud_classification=REGISTERED_FRAME_CLOUD
+selected_pointcloud_frame=map
+selected_pointcloud_rate_hz=1.974
+selected_odom_topic=/state_estimation
+selected_pose_topic=NONE
+selected_pose_odom_type=nav_msgs/msg/Odometry
+selected_pose_frame=map
+selected_base_frame=base_link
+selected_odom_rate_hz=20.086
+bag_tf_present=NO
+bag_tf_static_present=NO
+tf_chain_complete=PARTIAL
+sensor_extrinsic_available=NO
+sensor_extrinsic_source=UNRESOLVED
+static_extrinsic_invented=NO
+
+This profile is selected only as the best available partial interface sample. It is not a complete P7A2 acceptance bag.

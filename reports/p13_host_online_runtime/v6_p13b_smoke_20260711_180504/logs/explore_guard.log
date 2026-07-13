@@ -1,0 +1,288 @@
+[ERROR] [1783764366.722910043] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443004.500394, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443004.500394, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764366.724381113] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [252  24 175 198 214 168 146 227  26   3 154  85 104 147 254 197]
+[ERROR] [1783764381.651585139] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443011.600611, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443011.600611, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764381.653081978] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [120 234 253 163 188  41 215 153 124  49 251  18 247  90 137  10]
+[ERROR] [1783764388.659674859] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443015.175781, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443015.175781, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764388.660490653] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [218 119 253 193  83  17  98  64 220 201 201  56  89 161  64 144]
+[ERROR] [1783764395.661094740] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443022.500971, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443022.500971, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764395.662077069] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [ 57  70 209 214 138 247 134  83 227 129   5 252  76 169 197   7]
+[ERROR] [1783764402.862610563] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443022.500971, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443022.500971, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764402.863555609] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [ 75 188 159 232 237 122 148  58 117 108 113  11 205 182  22  47]
+[ERROR] [1783764409.684479740] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443026.301062, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443026.301062, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764409.685295790] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [244  82 114  48 108 206  41  58  17  83 211  32  63 184 229 126]
+[ERROR] [1783764416.484131979] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443029.801208, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443029.801208, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764416.484963380] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [227 198  70 122   6 226  73  13 142 181  71   9 180  52 129 204]
+[ERROR] [1783764423.316758082] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443033.301358, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443033.301358, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764423.519967750] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [197   0  60 130  59 145 202 129   7 253  98 217 169 208 214 208]
+[ERROR] [1783764430.504385620] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443033.301358, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443033.301358, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764430.505124008] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [167  22  93 101 250 205 167 201  75 170   3  83  63  57 102  88]
+[ERROR] [1783764437.350160651] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443040.301557, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443040.301557, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764437.351035856] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [240   1  30 127  33  23 131 157 122  83 101  92 139 101 175 185]
+[ERROR] [1783764444.277325975] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443042.901599, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443042.901599, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764444.278272399] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [110  50 225  70 157 248 166 213  15  16 252  75 159 201 171  27]
+[ERROR] [1783764451.303447020] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443047.201823, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443047.201823, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764451.304330371] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [154  51  66 157 188 184  33 164 130 133  67  48 164 158 112 134]
+[ERROR] [1783764458.825222180] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443050.676900, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443050.676900, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764458.826359205] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [227  60 240  91  35  70  13  38  47 119 130 198 184 159  17 228]
+[ERROR] [1783764466.210107753] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443054.177031, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443054.177031, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764466.210921653] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [112  74 210  35  69  16 253 253  88 240 107 134  96 123  27  95]
+[ERROR] [1783764473.319239174] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443057.577116, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443057.577116, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764473.320063314] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [236 185 189 222 112 149  75  91 203 104 177  31  18  96  13 175]
+[ERROR] [1783764480.162988567] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443061.102200, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443061.102200, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764480.163921952] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [172 200   6 240  14  12 128  95 162  32 224 246  59 221 166 199]
+[ERROR] [1783764487.069004360] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443064.902338, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443064.902338, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764487.070072379] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [ 79 129   4  20 155 121  62 155 215 249 205 114 188 227  35 186]
+[ERROR] [1783764494.036696595] [p13_explore_goal_safety_guard]: Error raised in execute callback: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443068.577473, when looking up transform from frame [base_link] to frame [map]
+Traceback (most recent call last):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/action/server.py", line 337, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 190, in execute_cb
+    selected, state, raw_cell_state, raw_cell, relocation = self.validate_or_relocate(raw_x, raw_y)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 133, in validate_or_relocate
+    robot, comp = self.robot_cell_and_component(cspace)
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py", line 112, in robot_cell_and_component
+    tf = self.tf_buffer.lookup_transform(self.args.global_frame, self.args.robot_frame, rclpy.time.Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.ExtrapolationException: Lookup would require extrapolation into the past.  Requested time 1782442998.300184 but the earliest data is at time 1782443068.577473, when looking up transform from frame [base_link] to frame [map]
+[WARN] [1783764494.037653501] [p13_explore_goal_safety_guard]: Goal state not set, assuming aborted. Goal ID: [229 198 108  22 133 182  97 146   2  48 191 247 241 234 239  94]

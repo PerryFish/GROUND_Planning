@@ -1,0 +1,18 @@
+{
+  "action_status": 4,
+  "counted_as_explore_success": false,
+  "error_code": 0,
+  "error_message": "",
+  "goal_accepted": true,
+  "goal_cell_state": "FREE",
+  "notice": "MANUAL_COMPUTE_PROBE_NOT_COUNTED_AS_EXPLORE_SUCCESS",
+  "path_frame": "map",
+  "path_length": 11.832269211306699,
+  "path_pose_count": 111,
+  "planner_elapsed_wall_sec": 0.01542016900202725,
+  "planner_success": true,
+  "result_received": true,
+  "start_cell_state": "FREE",
+  "start_x": 0.0014039525401142179,
+  "start_y": -0.007767444159562697
+}

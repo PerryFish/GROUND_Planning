@@ -1,0 +1,21 @@
+use_sim_time: false
+
+robot:
+  name: "CHANGE_ME"
+  model: "CHANGE_ME"
+
+topics:
+  scan: "/scan"
+  odom: "/odom"
+  tf: "/tf"
+  tf_static: "/tf_static"
+  imu: "/imu"
+  cmd_vel: "/cmd_vel"
+
+dry_run_policy:
+  publish_cmd_vel: false
+  start_nav2: false
+  start_explore: false
+  start_gazebo: false
+  start_rviz: false
+  read_only: true

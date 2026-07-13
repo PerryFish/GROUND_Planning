@@ -1,0 +1,45 @@
+command_rc=124
+command_result=COMMAND_TIMEOUT
+command=timeout 8 ros2 run tf2_ros tf2_echo map base_footprint 
+[INFO] [1783910357.476543986] [tf2_echo]: Waiting for transform map ->  base_footprint: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+At time 1782443021.200954437
+- Translation: [-0.608, -0.018, 0.000]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.121, 0.993]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.243]
+- Rotation: in RPY (degree) [0.000, -0.000, 13.940]
+- Matrix:
+  0.971 -0.241  0.000 -0.608
+  0.241  0.971  0.000 -0.018
+  0.000  0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+At time 1782443021.700948526
+- Translation: [-0.637, -0.021, 0.000]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.162, 0.987]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.324]
+- Rotation: in RPY (degree) [0.000, -0.000, 18.589]
+- Matrix:
+  0.948 -0.319  0.000 -0.637
+  0.319  0.948  0.000 -0.021
+  0.000  0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+At time 1782443022.200929442
+- Translation: [-0.653, -0.025, 0.000]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.193, 0.981]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.388]
+- Rotation: in RPY (degree) [0.000, -0.000, 22.254]
+- Matrix:
+  0.926 -0.379  0.000 -0.653
+  0.379  0.926  0.000 -0.025
+  0.000  0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+At time 1782443022.701003342
+- Translation: [-0.669, 0.000, 0.000]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.228, 0.974]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.459]
+- Rotation: in RPY (degree) [0.000, -0.000, 26.309]
+- Matrix:
+  0.896 -0.443  0.000 -0.669
+  0.443  0.896  0.000  0.000
+  0.000  0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+[INFO] [1783910362.225148700] [rclcpp]: signal_handler(signum=15)

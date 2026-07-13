@@ -1,0 +1,17 @@
+inputs:
+  required:
+    /aft_mapped_to_init: nav_msgs/msg/Odometry
+    /cloud_registered: sensor_msgs/msg/PointCloud2
+    /Laser_map: sensor_msgs/msg/PointCloud2
+    /map_status: std_msgs/msg/Int32MultiArray
+  optional:
+    /path: nav_msgs/msg/Path
+    /planning/esdf_map: std_msgs/msg/Float32MultiArray
+outputs:
+  required:
+    /bimodal/map_3d/pointcloud: sensor_msgs/msg/PointCloud2
+    /ground/odom: nav_msgs/msg/Odometry
+    /odom: nav_msgs/msg/Odometry
+    /map: nav_msgs/msg/OccupancyGrid
+    /ground/map_2d: nav_msgs/msg/OccupancyGrid
+

@@ -1,0 +1,3 @@
+cd /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping
+bash host_runtime/p13/p13_host_preflight.sh
+bash host_runtime/p13/p13_run_derived_online.sh

@@ -1,0 +1,2 @@
+source_a,source_b,status
+/localization/pose,/aft_mapped_to_init,INSUFFICIENT_EVIDENCE_NATIVE_ODOM_ABSENT

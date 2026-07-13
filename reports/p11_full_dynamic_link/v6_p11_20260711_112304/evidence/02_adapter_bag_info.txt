@@ -1,0 +1,24 @@
+
+Files:             rosbag2_v6_p11_adapter_full_20260711_112304_0.db3
+Bag size:          5.0 GiB
+Storage id:        sqlite3
+Duration:          428.516780080s
+Start:             Jul 11 2026 11:28:10.752184446 (1783740490.752184446)
+End:               Jul 11 2026 11:35:19.268964526 (1783740919.268964526)
+Messages:          43918
+Topic information: Topic: /validation/fast_livo/laser_map_status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 422 | Serialization Format: cdr
+                   Topic: /validation/fast_livo/laser_map_increment | Type: sensor_msgs/msg/PointCloud2 | Count: 4017 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+                   Topic: /ground/projection_status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 429 | Serialization Format: cdr
+                   Topic: /bimodal/localization/pose | Type: geometry_msgs/msg/PoseStamped | Count: 3831 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 20595 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 4119 | Serialization Format: cdr
+                   Topic: /validation/fast_livo/laser_map | Type: sensor_msgs/msg/PointCloud2 | Count: 422 | Serialization Format: cdr
+                   Topic: /ground/map_2d | Type: nav_msgs/msg/OccupancyGrid | Count: 429 | Serialization Format: cdr
+                   Topic: /ground/odom | Type: nav_msgs/msg/Odometry | Count: 4119 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 429 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 429 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/local_registered | Type: sensor_msgs/msg/PointCloud2 | Count: 3831 | Serialization Format: cdr
+                   Topic: /Laser_map | Type: sensor_msgs/msg/PointCloud2 | Count: 422 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/pointcloud | Type: sensor_msgs/msg/PointCloud2 | Count: 423 | Serialization Format: cdr
+

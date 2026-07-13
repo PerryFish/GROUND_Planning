@@ -1,0 +1,14 @@
+# Jetson Nano TF Tree Detection V1
+
+JETSON_NANO_TF_TREE_DETECTION_V1
+odom_to_base=NOT_FOUND
+selected_base_frame=NOT_COLLECTED_BY_CODEX
+base_to_laser=NOT_FOUND
+selected_laser_frame=NOT_COLLECTED_BY_CODEX
+base_to_camera=OPTIONAL_MISSING
+selected_camera_frame=NOT_COLLECTED_BY_CODEX
+base_to_imu=OPTIONAL_MISSING
+selected_imu_frame=NOT_COLLECTED_BY_CODEX
+map_to_odom=OPTIONAL_MISSING
+tf_tree_result=NOT_RUN_ON_JETSON
+

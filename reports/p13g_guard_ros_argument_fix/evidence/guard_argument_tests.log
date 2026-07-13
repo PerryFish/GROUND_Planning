@@ -1,0 +1,26 @@
+...usage: p13_explore_goal_guard.py [-h] [--navigate-action NAVIGATE_ACTION]
+                                 [--compute-action COMPUTE_ACTION]
+                                 [--map-topic MAP_TOPIC]
+                                 [--costmap-topic COSTMAP_TOPIC]
+                                 [--odom-topic ODOM_TOPIC]
+                                 [--global-frame GLOBAL_FRAME]
+                                 [--robot-frame ROBOT_FRAME]
+                                 [--robot-radius ROBOT_RADIUS]
+                                 [--maximum-relocation-radius MAXIMUM_RELOCATION_RADIUS]
+                                 [--minimum-goal-hold-time MINIMUM_GOAL_HOLD_TIME]
+                                 [--planner-timeout PLANNER_TIMEOUT]
+                                 [--duration DURATION] --output-dir OUTPUT_DIR
+p13_explore_goal_guard.py: error: unrecognized arguments: --definitely-invalid-app-option
+.
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+TEST_NAVIGATE_ACTION_ABSOLUTE=PASS
+TEST_COMPUTE_ACTION_ABSOLUTE=PASS
+TEST_APPLICATION_ARGS_PARSED=PASS
+TEST_ROS_ARGS_NOT_REJECTED_BY_ARGPARSE=PASS
+TEST_ROS_ARGS_PRESERVED_FOR_RCLPY=PASS
+TEST_NODE_NAME_OVERRIDE_ACCEPTED=PASS
+TEST_NAMESPACE_OVERRIDE_ACCEPTED=PASS
+TEST_USE_SIM_TIME_OVERRIDE_ACCEPTED=PASS

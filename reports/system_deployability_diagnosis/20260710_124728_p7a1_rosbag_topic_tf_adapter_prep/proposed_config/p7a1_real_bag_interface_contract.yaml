@@ -1,0 +1,31 @@
+# Proposed P7A1 real-bag interface contract template
+# Location when project is writable: config/p7a1_real_bag_interface_contract.yaml
+contract_name: p7a1_real_bag_interface_contract
+target_frame: map
+odom_frame: odom
+base_frame: base_link
+sensor_frame: UNRESOLVED
+canonical_topics:
+  points: /bimodal/real/points
+  odom: /bimodal/real/odom
+  localization_pose: /bimodal/real/localization_pose
+  interface_status: /bimodal/real/interface_status
+existing_pipeline_topics:
+  points: /bimodal/points
+  points_map_frame: /bimodal/points_map_frame
+selected_pointcloud_topic: UNSET
+selected_pointcloud_type: sensor_msgs/msg/PointCloud2
+pointcloud_classification: UNKNOWN
+selected_pose_or_odom_topic: UNSET
+pose_or_odom_type: UNSET
+use_bag_tf: true
+use_bag_tf_static: true
+allow_pose_to_odom_adapter: false
+allow_pose_to_tf_adapter: false
+allow_odom_to_tf_adapter: false
+allow_static_map_odom: false
+static_map_odom_shadow_only: true
+real_global_localization_proven: false
+static_extrinsic_source: UNRESOLVED
+use_sim_time: true
+synthetic_fallback_allowed: false

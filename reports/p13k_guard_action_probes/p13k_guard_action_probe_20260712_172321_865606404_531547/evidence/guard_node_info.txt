@@ -1,0 +1,32 @@
+command_rc=0
+command=ros2 node info /p13c/explore_goal_guard 
+/p13c/explore_goal_guard
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /ground/odom: nav_msgs/msg/Odometry
+    /map: nav_msgs/msg/OccupancyGrid
+    /p13c/global_costmap/costmap: nav_msgs/msg/OccupancyGrid
+    /tf: tf2_msgs/msg/TFMessage
+    /tf_static: tf2_msgs/msg/TFMessage
+  Publishers:
+    /p13c/explore/forwarded_goal: geometry_msgs/msg/PoseStamped
+    /p13c/explore/path: nav_msgs/msg/Path
+    /p13c/explore/raw_goal: geometry_msgs/msg/PoseStamped
+    /p13c/explore/rejected_goal: geometry_msgs/msg/PoseStamped
+    /p13c/explore/relocated_goal: geometry_msgs/msg/PoseStamped
+    /p13c/explore/status: diagnostic_msgs/msg/DiagnosticArray
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /p13c/explore_goal_guard/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /p13c/explore_goal_guard/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /p13c/explore_goal_guard/get_parameters: rcl_interfaces/srv/GetParameters
+    /p13c/explore_goal_guard/list_parameters: rcl_interfaces/srv/ListParameters
+    /p13c/explore_goal_guard/set_parameters: rcl_interfaces/srv/SetParameters
+    /p13c/explore_goal_guard/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+    /navigate_to_pose: nav2_msgs/action/NavigateToPose
+  Action Clients:
+    /compute_path_to_pose: nav2_msgs/action/ComputePathToPose

@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "/Laser_map": 0,
+    "/map_status": 426,
+    "/aft_mapped_to_init": 4119,
+    "/cloud_registered": 4119,
+    "/path": 4119,
+    "/tf": 4119
+  },
+  "odom_rate_hz": 9.99970528094204,
+  "odom_invalid_count": 0,
+  "odom_timestamp_reverse_count": 0,
+  "odom_max_position_jump_m": 0.1506940945986597,
+  "odom_total_path_length_m": 64.52993159317874,
+  "cloud_registered_nonempty_ratio": 1.0,
+  "cloud_registered_sample_nonempty_ratio": 1.0,
+  "cloud_registered_median_points_sampled": 9574.5,
+  "cloud_registered_bbox_sampled": [
+    -64.26703643798828,
+    -74.97506713867188,
+    -57.2175178527832,
+    46.186065673828125,
+    70.000244140625,
+    67.34944915771484
+  ],
+  "cloud_registered_frames_sampled": [
+    "camera_init"
+  ],
+  "laser_map_nonempty_ratio": 0,
+  "laser_map_final_points_sampled": 0,
+  "accumulated_voxel_size_m": 0.2,
+  "accumulated_voxel_count_sampled": 107773
+}

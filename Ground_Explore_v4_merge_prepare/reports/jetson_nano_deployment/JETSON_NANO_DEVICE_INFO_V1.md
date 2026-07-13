@@ -1,0 +1,12 @@
+# Jetson Nano Device Info V1
+
+JETSON_NANO_DEVICE_INFO_V1
+usb_devices_detected=UNKNOWN
+serial_devices_detected=UNKNOWN
+video_devices_detected=UNKNOWN
+can_devices_detected=UNKNOWN
+possible_lidar_device=NOT_COLLECTED_BY_CODEX
+possible_stereo_camera_device=NOT_COLLECTED_BY_CODEX
+possible_base_driver_device=NOT_COLLECTED_BY_CODEX
+device_info_result=NOT_RUN_ON_JETSON
+

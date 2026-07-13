@@ -1,0 +1,142 @@
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:10:from nav_msgs.msg import Odometry, Path
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:12:from sensor_msgs.msg import PointCloud2
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:29:def clone_cloud_with_frame(msg: PointCloud2, frame_id: str) -> PointCloud2:
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:30:    out = PointCloud2()
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:44:def point_field_offsets(msg: PointCloud2) -> Dict[str, Tuple[int, str]]:
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:54:def iter_xyz(msg: PointCloud2) -> Iterable[Tuple[float, float, float]]:
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:58:        raise ValueError(f"PointCloud2 missing fields: {','.join(missing)}")
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:69:                raise ValueError(f"PointCloud2 data parse failed at point {row}:{col}: {exc}") from exc
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:78:        self.native_local_cloud_topic = self.declare_parameter("native_local_cloud_topic", "/cloud_registered").value
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:79:        self.native_global_cloud_topic = self.declare_parameter("native_global_cloud_topic", "/Laser_map").value
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:80:        self.native_odom_topic = self.declare_parameter("native_odom_topic", "/aft_mapped_to_init").value
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:97:        self.local_pub = self.create_publisher(PointCloud2, "/bimodal/map_3d/local_registered", 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:98:        self.pointcloud_pub = self.create_publisher(PointCloud2, "/bimodal/map_3d/pointcloud", 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:99:        self.occupied_pub = self.create_publisher(PointCloud2, "/bimodal/map_3d/occupied", 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:100:        self.status_pub = self.create_publisher(DiagnosticArray, "/bimodal/map_3d/status", 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:103:        self.create_subscription(PointCloud2, self.native_local_cloud_topic, self.local_cloud_cb, 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:104:        self.create_subscription(PointCloud2, self.native_global_cloud_topic, self.global_cloud_cb, 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:105:        self.create_subscription(Odometry, self.native_odom_topic, self.odom_cb, 10)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:109:        self.create_service(Trigger, "/bimodal/map_3d/save", self.save_cb)
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:131:            "outputs /bimodal/map_3d/local_registered, /bimodal/map_3d/pointcloud, "
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:132:            "/bimodal/map_3d/occupied, /bimodal/map_3d/status, /bimodal/localization/pose; "
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:138:    def local_cloud_cb(self, msg: PointCloud2) -> None:
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:145:            self.get_logger().warn("FALLBACK_LOCAL_CLOUD_AS_GLOBAL_MAP: /Laser_map not received yet")
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:150:    def global_cloud_cb(self, msg: PointCloud2) -> None:
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:157:    def odom_cb(self, msg: Odometry) -> None:
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:183:            "final_map_delivery_target": "/bimodal/map_3d/pointcloud",
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:215:            "final_map_delivery_target": "/bimodal/map_3d/pointcloud",
+merge_mapping_ws/src/bimodal_map_adapter/bimodal_map_adapter/map3d_adapter_node.py:220:                raise RuntimeError("no /bimodal/map_3d/pointcloud received yet")
+merge_mapping_ws/src/p4_nav2_shadow_clients/p4_nav2_shadow_clients/compute_path_to_pose_client_node.py:12:from nav_msgs.msg import OccupancyGrid, Odometry, Path
+merge_mapping_ws/src/p4_nav2_shadow_clients/p4_nav2_shadow_clients/compute_path_to_pose_client_node.py:55:        self.create_subscription(Odometry, "/odom", self._odom_cb, 10)
+merge_mapping_ws/src/localization_status_monitor/localization_status_monitor/localization_status_monitor_node.py:6:from nav_msgs.msg import Odometry
+merge_mapping_ws/src/localization_status_monitor/localization_status_monitor/localization_status_monitor_node.py:27:        self.create_subscription(Odometry, "/ground/odom", self.ground_odom_cb, 10)
+merge_mapping_ws/src/localization_status_monitor/localization_status_monitor/localization_status_monitor_node.py:28:        self.create_subscription(Odometry, "/aft_mapped_to_init", self.native_odom_cb, 10)
+merge_mapping_ws/src/localization_status_monitor/localization_status_monitor/localization_status_monitor_node.py:46:            "localization_status_monitor_node contract: inputs /ground/odom, /aft_mapped_to_init, "
+merge_mapping_ws/src/localization_status_monitor/localization_status_monitor/localization_status_monitor_node.py:52:    def ground_odom_cb(self, msg: Odometry) -> None:
+merge_mapping_ws/src/localization_status_monitor/localization_status_monitor/localization_status_monitor_node.py:66:    def native_odom_cb(self, _msg: Odometry) -> None:
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:7:from nav_msgs.msg import OccupancyGrid, Odometry
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:9:from sensor_msgs.msg import PointCloud2
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:24:def field_offsets(msg: PointCloud2) -> Dict[str, Tuple[int, str]]:
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:34:def iter_xyz(msg: PointCloud2) -> Iterable[Tuple[float, float, float]]:
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:37:        raise ValueError("PointCloud2 requires x/y/z fields for ground projection")
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:90:        self.create_subscription(PointCloud2, "/bimodal/map_3d/local_registered", self.local_cloud_cb, 10)
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:91:        self.create_subscription(PointCloud2, "/bimodal/map_3d/pointcloud", self.global_cloud_cb, 10)
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:92:        self.create_subscription(Odometry, "/ground/odom", self.odom_cb, 10)
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:96:            "/map is a DERIVED_2D_AUXILIARY_MAP; final delivery map is /bimodal/map_3d/pointcloud"
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:99:            "ground_3d_projection_node contract: inputs /bimodal/map_3d/local_registered, "
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:100:            "/bimodal/map_3d/pointcloud, /ground/odom; outputs /map, /ground/map_2d, "
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:105:    def odom_cb(self, msg: Odometry) -> None:
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:111:    def local_cloud_cb(self, msg: PointCloud2) -> None:
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:124:    def global_cloud_cb(self, msg: PointCloud2) -> None:
+merge_mapping_ws/src/ground_3d_projection/ground_3d_projection/ground_3d_projection_node.py:231:            "final_delivery_map": "/bimodal/map_3d/pointcloud",
+merge_mapping_ws/src/merge_mapping_bringup/launch/p2_synthetic_fast_livo_source.launch.py:16:                        "child_frame_id": "aft_mapped",
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:179:- /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:180:- /cloud_registered
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:181:- /Laser_map
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:212:FAIL: P5 did not run adapter with real/replay data, so /bimodal/map_3d/save was not called for a real/replay map.
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:265:  /aft_mapped_to_init \
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:266:  /cloud_registered \
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:267:  /Laser_map \
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:280:ros2 topic hz /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:281:ros2 topic hz /cloud_registered
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:282:ros2 topic hz /Laser_map
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:295:- /bimodal/map_3d/pointcloud PASS
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_real_runtime_validation.sh:296:- /ground/odom PASS
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:14:  "/aft_mapped_to_init|nav_msgs/msg/Odometry|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:15:  "/cloud_registered|sensor_msgs/msg/PointCloud2|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:16:  "/Laser_map|sensor_msgs/msg/PointCloud2|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:18:  "/bimodal/map_3d/local_registered|sensor_msgs/msg/PointCloud2|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:19:  "/bimodal/map_3d/pointcloud|sensor_msgs/msg/PointCloud2|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:20:  "/bimodal/map_3d/occupied|sensor_msgs/msg/PointCloud2|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:21:  "/bimodal/map_3d/status|diagnostic_msgs/msg/DiagnosticArray|optional"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:23:  "/ground/odom|nav_msgs/msg/Odometry|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_topic_contract_check.sh:24:  "/odom|nav_msgs/msg/Odometry|critical"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p3_ground_explore_goal_only.sh:81:check_topic "output_bimodal_pointcloud" "/bimodal/map_3d/pointcloud" "sensor_msgs/msg/PointCloud2"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p3_ground_explore_goal_only.sh:82:check_topic "output_ground_odom" "/ground/odom" "nav_msgs/msg/Odometry"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p3_ground_explore_goal_only.sh:83:check_topic "output_compat_odom" "/odom" "nav_msgs/msg/Odometry"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_data_source_audit.sh:37:  if grep -q "/cloud_registered" "${LOG_DIR}/rosbag_info_all.txt" && grep -q "/aft_mapped_to_init" "${LOG_DIR}/rosbag_info_all.txt"; then
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_tf_closure_check.sh:46:check_tf ground/odom ground/base_link bimodal_odom_base && bi_ok=$((bi_ok + 1)) || true
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p1_static_checks.sh:60:rg -n "DERIVED_2D_AUXILIARY_MAP|final delivery map is /bimodal/map_3d/pointcloud" "${WS}/src/ground_3d_projection"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p2_map_save_check.sh:18:timeout 8s ros2 service call /bimodal/map_3d/save std_srvs/srv/Trigger "{}" > "${LOG_DIR}/map_save_service_call.txt" 2>&1
+merge_mapping_ws/src/merge_mapping_bringup/scripts/p2_echo_topic_once.py:61:    parser.add_argument("msg_type", help="Example: nav_msgs/msg/Odometry")
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p4_planner_only_shadow_validation.sh:80:check_topic output_bimodal_pointcloud /bimodal/map_3d/pointcloud sensor_msgs/msg/PointCloud2
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p4_planner_only_shadow_validation.sh:81:check_topic output_ground_odom /ground/odom nav_msgs/msg/Odometry
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_topic_timing_qos_check.sh:10:  echo "input_aft_mapped_to_init=FAIL"
+merge_mapping_ws/src/merge_mapping_bringup/scripts/run_p5_topic_timing_qos_check.sh:11:  echo "input_cloud_registered=FAIL"
+merge_mapping_ws/src/merge_mapping_bringup/rviz/bimodal_ground_mapping_explore.rviz:18:    - Class: rviz_default_plugins/PointCloud2
+merge_mapping_ws/src/merge_mapping_bringup/rviz/bimodal_ground_mapping_explore.rviz:21:        Value: /bimodal/map_3d/pointcloud
+merge_mapping_ws/src/merge_mapping_bringup/rviz/bimodal_ground_mapping_explore.rviz:24:    - Class: rviz_default_plugins/PointCloud2
+merge_mapping_ws/src/merge_mapping_bringup/rviz/bimodal_ground_mapping_explore.rviz:27:        Value: /bimodal/map_3d/local_registered
+merge_mapping_ws/src/merge_mapping_bringup/rviz/bimodal_ground_mapping_explore.rviz:30:    - Class: rviz_default_plugins/Odometry
+merge_mapping_ws/src/merge_mapping_bringup/rviz/bimodal_ground_mapping_explore.rviz:33:        Value: /ground/odom
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_real_runtime_validation.yaml:3:  - /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_real_runtime_validation.yaml:4:  - /cloud_registered
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_real_runtime_validation.yaml:5:  - /Laser_map
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_real_runtime_validation.yaml:10:final_map_delivery_target: /bimodal/map_3d/pointcloud
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:10:    - /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:11:    - /cloud_registered
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:12:    - /Laser_map
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:15:    - /bimodal/map_3d/local_registered
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:16:    - /bimodal/map_3d/pointcloud
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:17:    - /bimodal/map_3d/occupied
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:18:    - /bimodal/map_3d/status
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml:20:    - /ground/odom
+merge_mapping_ws/src/merge_mapping_bringup/config/bimodal_map_interface.yaml:3:    native_local_cloud_topic: /cloud_registered
+merge_mapping_ws/src/merge_mapping_bringup/config/bimodal_map_interface.yaml:4:    native_global_cloud_topic: /Laser_map
+merge_mapping_ws/src/merge_mapping_bringup/config/bimodal_map_interface.yaml:5:    native_odom_topic: /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/config/ground_mapping_bridge.yaml:3:    native_odom_topic: /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/config/ground_mapping_bridge.yaml:4:    publish_ground_odom_topic: /ground/odom
+merge_mapping_ws/src/merge_mapping_bringup/config/ground_mapping_bridge.yaml:7:    ground_odom_frame: ground/odom
+merge_mapping_ws/src/merge_mapping_bringup/config/p3_ground_explore_safety.yaml:6:    final_map_delivery_target: /bimodal/map_3d/pointcloud
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml:3:    /aft_mapped_to_init: nav_msgs/msg/Odometry
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml:4:    /cloud_registered: sensor_msgs/msg/PointCloud2
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml:5:    /Laser_map: sensor_msgs/msg/PointCloud2
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml:12:    /bimodal/map_3d/pointcloud: sensor_msgs/msg/PointCloud2
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml:13:    /ground/odom: nav_msgs/msg/Odometry
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml:14:    /odom: nav_msgs/msg/Odometry
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_rosbag_remap.yaml:2:  aft_mapped_to_init: /aft_mapped_to_init
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_rosbag_remap.yaml:3:  cloud_registered: /cloud_registered
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_rosbag_remap.yaml:4:  laser_map: /Laser_map
+merge_mapping_ws/src/p3_nav2_action_shadow/p3_nav2_action_shadow/navigate_to_pose_shadow_server_node.py:11:from nav_msgs.msg import OccupancyGrid, Odometry
+merge_mapping_ws/src/p3_nav2_action_shadow/p3_nav2_action_shadow/navigate_to_pose_shadow_server_node.py:59:        self.create_subscription(Odometry, self.get_parameter("odom_topic").value, self._odom_cb, 10)
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:5:from nav_msgs.msg import Odometry
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:14:        self.native_odom_topic = self.declare_parameter("native_odom_topic", "/aft_mapped_to_init").value
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:15:        self.publish_ground_odom_topic = self.declare_parameter("publish_ground_odom_topic", "/ground/odom").value
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:18:        self.ground_odom_frame = self.declare_parameter("ground_odom_frame", "ground/odom").value
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:35:        self.ground_odom_pub = self.create_publisher(Odometry, self.publish_ground_odom_topic, 10)
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:36:        self.compat_odom_pub = self.create_publisher(Odometry, self.publish_compat_odom_topic, 10)
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:39:        self.create_subscription(Odometry, self.native_odom_topic, self.odom_cb, 10)
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:55:            "P1 bridge does not modify FAST-LIVO camera_init -> aft_mapped TF; it only publishes adapter TF."
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:63:    def odom_cb(self, msg: Odometry) -> None:
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:84:    def convert_odom(msg: Odometry, frame_id: str, child_frame_id: str, stamp) -> Odometry:
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:85:        out = Odometry()
+merge_mapping_ws/src/ground_mapping_bridge/ground_mapping_bridge/ground_tf_bridge_node.py:94:    def publish_dynamic_tf(self, parent: str, child: str, odom: Odometry, stamp) -> None:
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:7:from nav_msgs.msg import Odometry, Path
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:9:from sensor_msgs.msg import PointCloud2, PointField
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:13:def make_cloud(points: Iterable[Tuple[float, float, float]], frame_id: str, stamp) -> PointCloud2:
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:15:    msg = PointCloud2()
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:37:        self.child_frame_id = self.declare_parameter("child_frame_id", "aft_mapped").value
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:41:        self.odom_pub = self.create_publisher(Odometry, "/aft_mapped_to_init", 10)
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:42:        self.local_cloud_pub = self.create_publisher(PointCloud2, "/cloud_registered", 10)
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:43:        self.global_cloud_pub = self.create_publisher(PointCloud2, "/Laser_map", 10)
+merge_mapping_ws/src/p2_synthetic_fast_livo_source/p2_synthetic_fast_livo_source/synthetic_fast_livo_source_node.py:66:        odom = Odometry()

@@ -1,0 +1,36 @@
+topic,sample,bag_recv_time_ns,header_stamp_sec,frame_id,type,width,height,point_step,serialized_size,details
+/livox/lidar,0,1782442992261208104,,,,,,,399407,serialized_only_or_topic_absent
+/livox/lidar,1030,1782443095253472179,,,,,,,397487,serialized_only_or_topic_absent
+/livox/lidar,2061,1782443198354048726,,,,,,,416687,serialized_only_or_topic_absent
+/livox/lidar,3092,1782443301458152025,,,,,,,393647,serialized_only_or_topic_absent
+/livox/lidar,4122,1782443404454561174,,,,,,,399407,serialized_only_or_topic_absent
+/livox/imu,start,1782442992162757363,1782442992.162337,livox_frame,sensor_msgs/msg/Imu,,,,,"ang=(0.010018,-0.001529,0.008735); lin=(-0.617064,0.095544,0.775186)"
+/livox/imu,25pct,1782443095250942134,1782443095.250487,livox_frame,sensor_msgs/msg/Imu,,,,,"ang=(0.005757,0.000602,-0.009374); lin=(-0.592650,-0.017005,0.798135)"
+/livox/imu,50pct,1782443198341203339,1782443198.3404665,livox_frame,sensor_msgs/msg/Imu,,,,,"ang=(0.007887,-0.017508,-0.001917); lin=(-0.692259,-0.032386,0.715860)"
+/livox/imu,75pct,1782443301438279058,1782443301.4337335,livox_frame,sensor_msgs/msg/Imu,,,,,"ang=(-0.219014,0.134825,0.238832); lin=(-0.608275,-0.075843,0.746621)"
+/livox/imu,end,1782443404524023912,1782443404.5233853,livox_frame,sensor_msgs/msg/Imu,,,,,"ang=(0.013213,-0.000464,0.002344); lin=(-0.611937,-0.016028,0.786172)"
+/usb_cam/left/image_raw,start,1782442994103660615,1782442994.0706067,usb_cam_left,sensor_msgs/msg/Image,,,,,1280x720 bgr8 data=2764800
+/usb_cam/left/image_raw,25pct,1782443095737380166,1782443095.722013,usb_cam_left,sensor_msgs/msg/Image,,,,,1280x720 bgr8 data=2764800
+/usb_cam/left/image_raw,50pct,1782443197826684035,1782443197.8113148,usb_cam_left,sensor_msgs/msg/Image,,,,,1280x720 bgr8 data=2764800
+/usb_cam/left/image_raw,75pct,1782443301929571961,1782443301.9131339,usb_cam_left,sensor_msgs/msg/Image,,,,,1280x720 bgr8 data=2764800
+/usb_cam/left/image_raw,end,1782443404501431752,1782443404.4832728,usb_cam_left,sensor_msgs/msg/Image,,,,,1280x720 bgr8 data=2764800
+/mavros/global_position/raw/fix,start,1782442992955343395,1782442992.9364047,base_link,sensor_msgs/msg/NavSatFix,,,,,lat=32.03998070; lon=118.81448990; alt=9.197; status=0
+/mavros/global_position/raw/fix,25pct,1782443096943856226,1782443096.8365192,base_link,sensor_msgs/msg/NavSatFix,,,,,lat=32.04004040; lon=118.81452320; alt=-13.943; status=0
+/mavros/global_position/raw/fix,50pct,1782443197941634284,1782443197.8343937,base_link,sensor_msgs/msg/NavSatFix,,,,,lat=32.04026760; lon=118.81460210; alt=14.637; status=0
+/mavros/global_position/raw/fix,75pct,1782443302128208261,1782443302.0316224,base_link,sensor_msgs/msg/NavSatFix,,,,,lat=32.04014050; lon=118.81453860; alt=-0.003; status=0
+/mavros/global_position/raw/fix,end,1782443404518963249,1782443404.4338658,base_link,sensor_msgs/msg/NavSatFix,,,,,lat=32.03992040; lon=118.81462890; alt=42.168; status=0
+/mavros/global_position/raw/gps_vel,start,1782442993148637723,1782442993.03639,map,geometry_msgs/msg/TwistStamped,,,,,"linear=(-0.099856,-0.046140,0.000000)"
+/mavros/global_position/raw/gps_vel,25pct,1782443096739900819,1782443096.6365318,map,geometry_msgs/msg/TwistStamped,,,,,"linear=(-0.195692,-0.348862,0.000000)"
+/mavros/global_position/raw/gps_vel,50pct,1782443197736284853,1782443197.6344118,map,geometry_msgs/msg/TwistStamped,,,,,"linear=(-0.127900,-0.890866,0.000000)"
+/mavros/global_position/raw/gps_vel,75pct,1782443301727702077,1782443301.6316602,map,geometry_msgs/msg/TwistStamped,,,,,"linear=(0.029745,-0.449016,0.000000)"
+/mavros/global_position/raw/gps_vel,end,1782443404519078197,1782443404.4338658,map,geometry_msgs/msg/TwistStamped,,,,,"linear=(-0.163703,-0.884987,0.000000)"
+/mavros/global_position/raw/satellites,start,1782442993148649820,,,std_msgs/msg/UInt32,,,,,data=7
+/mavros/global_position/raw/satellites,25pct,1782443095745612660,,,std_msgs/msg/UInt32,,,,,data=7
+/mavros/global_position/raw/satellites,50pct,1782443196541861423,,,std_msgs/msg/UInt32,,,,,data=6
+/mavros/global_position/raw/satellites,75pct,1782443301125599366,,,std_msgs/msg/UInt32,,,,,data=6
+/mavros/global_position/raw/satellites,end,1782443404519093461,,,std_msgs/msg/UInt32,,,,,data=7
+/localization/pose,start,1782442993804100521,1782442993.8037262,camera_init,geometry_msgs/msg/PoseStamped,,,,,"pos=(-5.038986,-13.770221,-4.740101); quat=(0.000027,0.002741,-0.003501,0.999990)"
+/localization/pose,25pct,1782443094407958005,1782443094.407255,camera_init,geometry_msgs/msg/PoseStamped,,,,,"pos=(-1.236155,-5.744086,-23.980011); quat=(0.406365,-0.046686,-0.618721,0.670725)"
+/localization/pose,50pct,1782443194977610289,1782443194.977307,camera_init,geometry_msgs/msg/PoseStamped,,,,,"pos=(5.520229,15.495673,-2.889892); quat=(-0.511134,0.096201,0.520314,0.677319)"
+/localization/pose,75pct,1782443295658787978,1782443295.6135702,camera_init,geometry_msgs/msg/PoseStamped,,,,,"pos=(-3.104542,-1.402626,-17.170102); quat=(0.485642,-0.018845,-0.708415,0.511806)"
+/localization/pose,end,1782443396218872397,1782443396.2157695,camera_init,geometry_msgs/msg/PoseStamped,,,,,"pos=(5.038986,-13.992860,15.890257); quat=(-0.513567,0.036323,0.571547,0.638956)"

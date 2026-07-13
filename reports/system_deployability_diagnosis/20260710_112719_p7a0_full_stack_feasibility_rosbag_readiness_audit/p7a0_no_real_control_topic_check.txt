@@ -1,0 +1,6 @@
+no_real_control_topic=PASS
+forbidden_topic_detected_count=0
+forbidden_topic_list=NONE
+command=ROS_LOG_DIR=/tmp/p7a0_ros_logs ROS_DOMAIN_ID=96 ROS_LOCALHOST_ONLY=1 ros2 topic list --no-daemon | grep forbidden
+note=ROS2 graph creation emitted DDS socket/getifaddrs permission errors in sandbox, but visible topic list contained only /parameter_events and /rosout and no forbidden control topics.
+forbidden_patterns=^/cmd_vel$|^/mavros/|^/fmu/|^/actuator/|^/offboard_control_mode$|^/trajectory_setpoint$

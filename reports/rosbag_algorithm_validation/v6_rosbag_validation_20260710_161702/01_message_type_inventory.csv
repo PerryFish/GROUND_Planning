@@ -1,0 +1,8 @@
+type,topic_count,message_count
+geometry_msgs/msg/PoseStamped,1,12060
+geometry_msgs/msg/TwistStamped,1,1941
+livox_ros_driver2/msg/CustomMsg,1,4123
+sensor_msgs/msg/Image,1,10111
+sensor_msgs/msg/Imu,1,82474
+sensor_msgs/msg/NavSatFix,1,1965
+std_msgs/msg/UInt32,1,1929

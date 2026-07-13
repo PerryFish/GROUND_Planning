@@ -1,0 +1,16 @@
+ros:
+  distro: "humble"
+  ros_domain_id: "CHANGE_ME"
+  rmw_implementation: "CHANGE_ME"
+  ros_localhost_only: "CHANGE_ME"
+topics:
+  scan: "CHANGE_ME"
+  odom: "CHANGE_ME"
+  imu: "CHANGE_ME"
+  cmd_vel_nav: "/cmd_vel_nav"
+  cmd_vel_safe: "/cmd_vel_safe"
+  cmd_vel_base: "CHANGE_ME"
+  tf: "/tf"
+  tf_static: "/tf_static"
+  map: "/map"
+

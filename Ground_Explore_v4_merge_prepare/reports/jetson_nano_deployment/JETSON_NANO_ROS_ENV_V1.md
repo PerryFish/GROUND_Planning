@@ -1,0 +1,16 @@
+# Jetson Nano ROS Environment V1
+
+JETSON_NANO_ROS_ENV_V1
+ros2_available=UNKNOWN
+ros_distro=ROS2_HUMBLE_USER_CONFIRMED
+ros_version=NOT_COLLECTED_BY_CODEX
+ros_domain_id=NOT_COLLECTED_BY_CODEX
+rmw_implementation=NOT_COLLECTED_BY_CODEX
+ros_localhost_only=NOT_COLLECTED_BY_CODEX
+nav2_available=UNKNOWN
+slam_toolbox_available=UNKNOWN
+robot_localization_available=UNKNOWN
+tf2_tools_available=UNKNOWN
+camera_tools_available=UNKNOWN
+ros_env_result=NOT_RUN_ON_JETSON
+

@@ -1,0 +1,22 @@
+topic,message_type,required_or_optional,raw_or_processed,expected_frame,expected_rate,can_be_used_directly,needs_adapter,needs_remap,risk,notes
+/livox/lidar,sensor_msgs/msg/PointCloud2,optional/recommended,raw,livox_frame/lidar_link,10 Hz,NO unless TF exists,YES maybe,YES to /bimodal/points input,MEDIUM,raw LiDAR validates real transform chain
+/cloud_registered,sensor_msgs/msg/PointCloud2,optional,processed/registered,odom/map/camera_init likely,5-10 Hz,PARTIAL after frame confirmation,YES maybe,YES,MEDIUM,may already be global; cannot validate raw sensor chain
+/Laser_map,sensor_msgs/msg/PointCloud2,not realtime input,accumulated map,map/odom likely,low,NO,YES for visualization only,YES,HIGH,should not be treated as per-frame sensor input
+/points_raw,sensor_msgs/msg/PointCloud2,recommended,raw,lidar_link,10 Hz,NO unless TF exists,YES maybe,YES,MEDIUM,default bridge input
+/lidar/points,sensor_msgs/msg/PointCloud2,recommended,raw,lidar_link,10 Hz,NO unless TF exists,YES maybe,YES,MEDIUM,good raw cloud candidate
+/camera/depth/points,sensor_msgs/msg/PointCloud2,optional,raw/depth-derived,camera_depth_optical_frame,15-30 Hz,NO unless TF exists,YES,YES,MEDIUM,needs camera extrinsic
+/camera/depth/color/points,sensor_msgs/msg/PointCloud2,optional,depth-derived,camera_depth_optical_frame,15-30 Hz,NO unless TF exists,YES,YES,MEDIUM,needs camera info/extrinsic
+/mapping/global_cloud,sensor_msgs/msg/PointCloud2,bag-found optional,processed/global,must inspect header; prior P7A treated as map,~2 Hz,PARTIAL,YES,YES,HIGH,found in current bags; likely too processed and too sparse
+/odom,nav_msgs/msg/Odometry,required or equivalent,processed pose,odom child base_link,20-50 Hz,YES if frame chain valid,NO,maybe,LOW,preferred odom topic
+/aft_mapped_to_init,nav_msgs/msg/Odometry or Pose,optional,SLAM pose,camera_init/aft_mapped,10-50 Hz,NO until type known,YES,YES,MEDIUM,type must come from bag info
+/slam/pose,geometry_msgs/msg/PoseStamped,optional,processed pose,map/odom,10-50 Hz,NO,YES pose_to_odom/tf,YES,MEDIUM,adapter needed
+/localization/pose,PoseStamped/PoseWithCovarianceStamped,optional,processed pose,map/odom,10-50 Hz,NO,YES,YES,MEDIUM,adapter needed
+/mavros/local_position/odom,nav_msgs/msg/Odometry,optional,FCU/local odom,map/odom/local_origin,20-50 Hz,PARTIAL,YES maybe,YES,MEDIUM,frame convention must be checked
+/tf,tf2_msgs/msg/TFMessage,required recommended,dynamic TF,map/odom/base_link,20-100 Hz,YES,NO,NO,LOW,must include complete chain
+/tf_static,tf2_msgs/msg/TFMessage,required recommended,static TF,sensor extrinsics,latched,YES,NO,NO,LOW,needed for sensor frames
+/livox/imu,sensor_msgs/msg/Imu,optional/recommended,raw,imu_link,100-200 Hz,NO for current code,future loc stack,YES,LOW,not consumed by current mapper
+/imu/data,sensor_msgs/msg/Imu,optional/recommended,filtered/raw,imu_link,100 Hz,NO for current code,future loc stack,YES,LOW,useful for localization integration
+/imu/data_raw,sensor_msgs/msg/Imu,optional,raw,imu_link,100 Hz,NO for current code,future loc stack,YES,LOW,future LIO/VIO
+/usb_cam/left/image_raw,sensor_msgs/msg/Image,optional,raw image,camera_link,30 Hz,NO,future perception,YES,LOW,not consumed by current mapper
+/camera/color/image_raw,sensor_msgs/msg/Image,optional,raw image,camera_link,30 Hz,NO,future perception,YES,LOW,not needed minimum
+/camera/depth/image_raw,sensor_msgs/msg/Image,optional,depth image,camera_link,30 Hz,NO,future depth bridge,YES,MEDIUM,current code uses PointCloud2 not image

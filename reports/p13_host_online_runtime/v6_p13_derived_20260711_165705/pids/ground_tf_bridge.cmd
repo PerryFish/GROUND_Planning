@@ -1,0 +1,1 @@
+ros2 run ground_mapping_bridge ground_tf_bridge_node --ros-args -p use_sim_time:=true -p native_odom_topic:=/aft_mapped_to_init -p publish_ground_odom_topic:=/ground/odom -p publish_compat_odom_topic:=/odom -p compat_map_frame:=map -p compat_odom_frame:=odom -p compat_base_frame:=base_link 

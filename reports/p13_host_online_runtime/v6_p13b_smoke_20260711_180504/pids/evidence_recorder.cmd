@@ -1,0 +1,1 @@
+ros2 bag record -o /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13b_explore_evidence_20260711_180504 /map /p12/map /p12/projection_status /ground/odom /odom /tf /tf_static /p13/explore/raw_goal /p13/explore/forwarded_goal /p13/explore/rejected_goal /p13/explore/status /p13/explore/path 

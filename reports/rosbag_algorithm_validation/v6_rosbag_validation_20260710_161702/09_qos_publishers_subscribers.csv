@@ -1,0 +1,6 @@
+topic,bag_qos,subscriber_qos,status
+/livox/lidar,best_effort,FAST_LIVO_NOT_AVAILABLE,BLOCKED
+/livox/imu,best_effort,FAST_LIVO_NOT_AVAILABLE,BLOCKED
+/cloud_registered,ABSENT,adapter_depth10,BLOCKED_TOPIC_ABSENT
+/Laser_map,ABSENT,adapter_depth10,BLOCKED_TOPIC_ABSENT
+/aft_mapped_to_init,ABSENT,adapter_bridge_depth10,BLOCKED_TOPIC_ABSENT

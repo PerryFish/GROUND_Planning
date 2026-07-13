@@ -1,0 +1,13 @@
+source_code_modified=NO
+config_modified=NO
+launch_modified=NO
+rviz_modified=NO
+planner_modified=NO
+collision_checker_modified=NO
+map_backend_core_modified=NO
+adapter_node_created=NO
+commit_created=NO
+github_push=NO
+changed_project_files=NONE
+report_files_created_under=/home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/reports/system_deployability_diagnosis
+proposed_templates_created=YES

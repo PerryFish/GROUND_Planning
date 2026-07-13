@@ -1,0 +1,37 @@
+[INFO] [1783921298.922787037] [p13c.planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783921298.925846838] [p13c.planner_server]: Creating
+[INFO] [1783921298.934836562] [p13c.global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783921298.935439561] [p13c.global_costmap.global_costmap]: Creating Costmap
+[INFO] [1783921302.119635972] [p13c.planner_server]: Configuring
+[INFO] [1783921302.119770807] [p13c.global_costmap.global_costmap]: Configuring
+[INFO] [1783921302.126220554] [p13c.global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1783921302.130515392] [p13c.global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1783921302.131828249] [p13c.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1783921302.131870842] [p13c.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1783921302.132176615] [p13c.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1783921302.139956230] [p13c.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1783921302.139993138] [p13c.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1783921302.140176170] [p13c.planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1783921302.142867760] [p13c.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 270 X 278 at 0.200000 m/pix
+[INFO] [1783921305.771323988] [p13c.planner_server]: Activating
+[INFO] [1783921305.771434552] [p13c.global_costmap.global_costmap]: Activating
+[INFO] [1783921305.771465877] [p13c.global_costmap.global_costmap]: Checking transform
+[INFO] [1783921305.771651303] [p13c.global_costmap.global_costmap]: start
+[INFO] [1783921305.821830100] [p13c.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1783921305.823317453] [p13c.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[WARN] [1783921322.561129521] [p13c.planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[INFO] [1783921325.115748221] [p13c.planner_server]: Shutting down
+[INFO] [1783921325.302379233] [rclcpp]: signal_handler(signum=2)
+[INFO] [1783921325.302488206] [p13c.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1783921325.302601538] [p13c.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1783921325.316595395] [p13c.planner_server]: Destroying plugin GridBased of type NavfnPlanner
+Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+         at line 127 in ./src/class_loader.cpp
+terminate called without an active exception
+[ros2run]: Aborted

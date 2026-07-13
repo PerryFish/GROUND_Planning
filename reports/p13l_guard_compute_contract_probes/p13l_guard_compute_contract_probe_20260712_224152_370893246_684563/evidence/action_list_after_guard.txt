@@ -1,0 +1,5 @@
+command_rc=0
+command=ros2 action list -t 
+/navigate_to_pose [nav2_msgs/action/NavigateToPose]
+/p13c/compute_path_through_poses [nav2_msgs/action/ComputePathThroughPoses]
+/p13c/compute_path_to_pose [nav2_msgs/action/ComputePathToPose]

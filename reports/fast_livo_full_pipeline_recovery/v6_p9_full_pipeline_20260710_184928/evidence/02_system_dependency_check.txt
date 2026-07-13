@@ -1,0 +1,25 @@
+ii  libapr1:amd64                                      1.7.0-8ubuntu0.22.04.2                  amd64        Apache Portable Runtime Library
+ii  libaprutil1:amd64                                  1.6.1-5ubuntu4.22.04.2                  amd64        Apache Portable Runtime Utility Library
+ii  libpcl-apps1.12:amd64                              1.12.1+dfsg-3build1                     amd64        Point Cloud Library - apps library
+ii  libpcl-common1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - common library
+ii  libpcl-dev                                         1.12.1+dfsg-3build1                     amd64        Point Cloud Library - development files
+ii  libpcl-features1.12:amd64                          1.12.1+dfsg-3build1                     amd64        Point Cloud Library - features library
+ii  libpcl-filters1.12:amd64                           1.12.1+dfsg-3build1                     amd64        Point Cloud Library - filters library
+ii  libpcl-io1.12:amd64                                1.12.1+dfsg-3build1                     amd64        Point Cloud Library - I/O library
+ii  libpcl-kdtree1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - kdtree library
+ii  libpcl-keypoints1.12:amd64                         1.12.1+dfsg-3build1                     amd64        Point Cloud Library - keypoints library
+ii  libpcl-ml1.12:amd64                                1.12.1+dfsg-3build1                     amd64        Point Cloud Library - ml library
+ii  libpcl-octree1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - octree library
+ii  libpcl-outofcore1.12:amd64                         1.12.1+dfsg-3build1                     amd64        Point Cloud Library - outofcore library
+ii  libpcl-people1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - people library
+ii  libpcl-recognition1.12:amd64                       1.12.1+dfsg-3build1                     amd64        Point Cloud Library - recognition library
+ii  libpcl-registration1.12:amd64                      1.12.1+dfsg-3build1                     amd64        Point Cloud Library - registration library
+ii  libpcl-sample-consensus1.12:amd64                  1.12.1+dfsg-3build1                     amd64        Point Cloud Library - sample consensus library
+ii  libpcl-search1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - search library
+ii  libpcl-segmentation1.12:amd64                      1.12.1+dfsg-3build1                     amd64        Point Cloud Library - segmentation library
+ii  libpcl-stereo1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - stereo library
+ii  libpcl-surface1.12:amd64                           1.12.1+dfsg-3build1                     amd64        Point Cloud Library - surface library
+ii  libpcl-tracking1.12:amd64                          1.12.1+dfsg-3build1                     amd64        Point Cloud Library - tracking library
+ii  libpcl-visualization1.12:amd64                     1.12.1+dfsg-3build1                     amd64        Point Cloud Library - visualization library
+ii  libzmq3-dev:amd64                                  4.3.4-2                                 amd64        lightweight messaging kernel (development files)
+ii  libzmq5:amd64                                      4.3.4-2                                 amd64        lightweight messaging kernel (shared library)

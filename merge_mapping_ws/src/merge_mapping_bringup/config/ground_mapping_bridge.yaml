@@ -1,0 +1,18 @@
+ground_tf_bridge_node:
+  ros__parameters:
+    native_odom_topic: /aft_mapped_to_init
+    publish_ground_odom_topic: /ground/odom
+    publish_compat_odom_topic: /odom
+    canonical_map_frame: bimodal/map
+    ground_odom_frame: ground/odom
+    ground_base_frame: ground/base_link
+    ground_base_footprint_frame: ground/base_footprint
+    compat_map_frame: map
+    compat_odom_frame: odom
+    compat_base_frame: base_link
+    compat_base_footprint_frame: base_footprint
+    publish_compat_frames: true
+    publish_canonical_frames: true
+    publish_tf: true
+    identity_map_to_odom: true
+    base_to_footprint_zero_tf: true

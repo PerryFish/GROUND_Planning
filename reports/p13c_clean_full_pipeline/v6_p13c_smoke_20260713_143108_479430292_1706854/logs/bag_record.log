@@ -1,0 +1,19 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1783924290.245591383] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783924290.248486333] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13c_smoke_evidence_20260713_143108_464750089/rosbag2_v6_p13c_smoke_evidence_20260713_143108_464750089_0.db3' for READ_WRITE.
+[INFO] [1783924290.249757686] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783924290.249779759] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783924290.254624463] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1783924290.255813273] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783924290.257302257] [rosbag2_recorder]: Subscribed to topic '/p12/map'
+[INFO] [1783924290.258113022] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1783924290.259538861] [rosbag2_recorder]: Subscribed to topic '/p12/projection_status'
+[INFO] [1783924290.260608655] [rosbag2_recorder]: Subscribed to topic '/ground/odom'
+[INFO] [1783924290.260745379] [rosbag2_recorder]: Recording...
+[INFO] [1783924327.854189367] [rosbag2_recorder]: Subscribed to topic '/p13c/explore/forwarded_goal'
+[INFO] [1783924327.856225343] [rosbag2_recorder]: Subscribed to topic '/p13c/explore/path'
+[INFO] [1783924327.857941701] [rosbag2_recorder]: Subscribed to topic '/p13c/explore/raw_goal'
+[INFO] [1783924327.859695555] [rosbag2_recorder]: Subscribed to topic '/p13c/explore/rejected_goal'
+[INFO] [1783924327.861767121] [rosbag2_recorder]: Subscribed to topic '/p13c/explore/relocated_goal'
+[INFO] [1783924374.008656858] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783924374.011728162] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783924374.011931045] [rosbag2_recorder]: Recording stopped

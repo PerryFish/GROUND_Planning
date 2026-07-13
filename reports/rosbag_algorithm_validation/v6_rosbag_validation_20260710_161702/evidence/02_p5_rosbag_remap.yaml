@@ -1,0 +1,8 @@
+remaps:
+  aft_mapped_to_init: /aft_mapped_to_init
+  cloud_registered: /cloud_registered
+  laser_map: /Laser_map
+  map_status: /map_status
+  path: /path
+  esdf_map: /planning/esdf_map
+

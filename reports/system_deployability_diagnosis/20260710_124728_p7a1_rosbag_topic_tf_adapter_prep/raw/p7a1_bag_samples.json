@@ -1,0 +1,510 @@
+[
+  {
+    "bag_path": "/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_155925",
+    "topics": {
+      "/fuel/global_path": "nav_msgs/msg/Path",
+      "/fuel/real_interface/status": "std_msgs/msg/String",
+      "/fuel/local_trajectory": "nav_msgs/msg/Path",
+      "/fuel/plan_manager/trajectory_contract": "std_msgs/msg/String",
+      "/fuel/waypoint": "geometry_msgs/msg/PoseStamped",
+      "/mapping/global_cloud": "sensor_msgs/msg/PointCloud2",
+      "/state_estimation": "nav_msgs/msg/Odometry"
+    },
+    "counts": {
+      "/fuel/global_path": 118,
+      "/fuel/real_interface/status": 118,
+      "/fuel/local_trajectory": 118,
+      "/fuel/plan_manager/trajectory_contract": 117,
+      "/fuel/waypoint": 118,
+      "/mapping/global_cloud": 23,
+      "/state_estimation": 234
+    },
+    "samples": {
+      "/fuel/waypoint": {
+        "timestamp_ns": 1780559965721630695,
+        "type": "geometry_msgs/msg/PoseStamped",
+        "header_stamp": "1780559965.721363689",
+        "header_frame_id": "map",
+        "position": [
+          -3.5,
+          3.9,
+          2.4485810470367513
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "/fuel/global_path": {
+        "timestamp_ns": 1780559965721655812,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780559965.721363689",
+        "header_frame_id": "map",
+        "pose_count": 13
+      },
+      "/fuel/local_trajectory": {
+        "timestamp_ns": 1780559965721688864,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780559965.721363689",
+        "header_frame_id": "map",
+        "pose_count": 9
+      },
+      "/fuel/real_interface/status": {
+        "timestamp_ns": 1780559965721694949,
+        "type": "std_msgs/msg/String"
+      },
+      "/fuel/plan_manager/trajectory_contract": {
+        "timestamp_ns": 1780559965721860520,
+        "type": "std_msgs/msg/String"
+      },
+      "/state_estimation": {
+        "timestamp_ns": 1780559965746369910,
+        "type": "nav_msgs/msg/Odometry",
+        "header_stamp": "1780559965.746132466",
+        "header_frame_id": "map",
+        "child_frame_id": "base_link",
+        "position": [
+          0.01887998556020785,
+          0.9999207848947606,
+          1.2050342639947105
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "linear_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angular_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_covariance_nonzero": false,
+        "twist_covariance_nonzero": false
+      },
+      "/mapping/global_cloud": {
+        "timestamp_ns": 1780559966146425529,
+        "type": "sensor_msgs/msg/PointCloud2",
+        "header_stamp": "1780559966.146206870",
+        "header_frame_id": "map",
+        "width": 437,
+        "height": 1,
+        "point_step": 12,
+        "row_step": 5244,
+        "is_dense": true,
+        "fields": [
+          "x",
+          "y",
+          "z"
+        ],
+        "data_len": 5244,
+        "estimated_point_count": 437
+      }
+    },
+    "odom_stats": {
+      "sample_count": 234,
+      "path_length_m": 1.5845304853085478,
+      "start_position": [
+        0.01887998556020785,
+        0.9999207848947606,
+        1.2050342639947105
+      ],
+      "end_position": [
+        1.3855013594385073,
+        0.3831947476988973,
+        1.3415778250310715
+      ],
+      "straight_distance_m": 1.5055394809027143,
+      "yaw_span_rad": 0.0
+    },
+    "error": null
+  },
+  {
+    "bag_path": "/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_161104",
+    "topics": {
+      "/fuel/global_path": "nav_msgs/msg/Path",
+      "/fuel/real_interface/status": "std_msgs/msg/String",
+      "/fuel/local_trajectory": "nav_msgs/msg/Path",
+      "/fuel/plan_manager/trajectory_contract": "std_msgs/msg/String",
+      "/fuel/waypoint": "geometry_msgs/msg/PoseStamped",
+      "/mapping/global_cloud": "sensor_msgs/msg/PointCloud2",
+      "/state_estimation": "nav_msgs/msg/Odometry"
+    },
+    "counts": {
+      "/fuel/global_path": 115,
+      "/fuel/real_interface/status": 115,
+      "/fuel/local_trajectory": 115,
+      "/fuel/plan_manager/trajectory_contract": 115,
+      "/fuel/waypoint": 115,
+      "/mapping/global_cloud": 23,
+      "/state_estimation": 234
+    },
+    "samples": {
+      "/state_estimation": {
+        "timestamp_ns": 1780560664647178883,
+        "type": "nav_msgs/msg/Odometry",
+        "header_stamp": "1780560664.646831398",
+        "header_frame_id": "map",
+        "child_frame_id": "base_link",
+        "position": [
+          1.0630125910674453,
+          0.7055350156621338,
+          1.3999980280234174
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "linear_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angular_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_covariance_nonzero": false,
+        "twist_covariance_nonzero": false
+      },
+      "/fuel/waypoint": {
+        "timestamp_ns": 1780560664685915451,
+        "type": "geometry_msgs/msg/PoseStamped",
+        "header_stamp": "1780560664.685673749",
+        "header_frame_id": "map",
+        "position": [
+          -3.5,
+          3.9,
+          2.4485810470367513
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "/fuel/global_path": {
+        "timestamp_ns": 1780560664685949487,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780560664.685673749",
+        "header_frame_id": "map",
+        "pose_count": 13
+      },
+      "/fuel/local_trajectory": {
+        "timestamp_ns": 1780560664686006259,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780560664.685673749",
+        "header_frame_id": "map",
+        "pose_count": 9
+      },
+      "/fuel/real_interface/status": {
+        "timestamp_ns": 1780560664686038483,
+        "type": "std_msgs/msg/String"
+      },
+      "/fuel/plan_manager/trajectory_contract": {
+        "timestamp_ns": 1780560664686159579,
+        "type": "std_msgs/msg/String"
+      },
+      "/mapping/global_cloud": {
+        "timestamp_ns": 1780560664997078408,
+        "type": "sensor_msgs/msg/PointCloud2",
+        "header_stamp": "1780560664.996903086",
+        "header_frame_id": "map",
+        "width": 437,
+        "height": 1,
+        "point_step": 12,
+        "row_step": 5244,
+        "is_dense": true,
+        "fields": [
+          "x",
+          "y",
+          "z"
+        ],
+        "data_len": 5244,
+        "estimated_point_count": 437
+      }
+    },
+    "odom_stats": {
+      "sample_count": 234,
+      "path_length_m": 1.3106281193540552,
+      "start_position": [
+        1.0630125910674453,
+        0.7055350156621338,
+        1.3999980280234174
+      ],
+      "end_position": [
+        1.3919768026850021,
+        -0.3726187093691465,
+        1.0616862400831262
+      ],
+      "straight_distance_m": 1.1768975202554142,
+      "yaw_span_rad": 0.0
+    },
+    "error": null
+  },
+  {
+    "bag_path": "/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_155925",
+    "topics": {
+      "/fuel/global_path": "nav_msgs/msg/Path",
+      "/fuel/real_interface/status": "std_msgs/msg/String",
+      "/fuel/local_trajectory": "nav_msgs/msg/Path",
+      "/fuel/plan_manager/trajectory_contract": "std_msgs/msg/String",
+      "/fuel/waypoint": "geometry_msgs/msg/PoseStamped",
+      "/mapping/global_cloud": "sensor_msgs/msg/PointCloud2",
+      "/state_estimation": "nav_msgs/msg/Odometry"
+    },
+    "counts": {
+      "/fuel/global_path": 118,
+      "/fuel/real_interface/status": 118,
+      "/fuel/local_trajectory": 118,
+      "/fuel/plan_manager/trajectory_contract": 117,
+      "/fuel/waypoint": 118,
+      "/mapping/global_cloud": 23,
+      "/state_estimation": 234
+    },
+    "samples": {
+      "/fuel/waypoint": {
+        "timestamp_ns": 1780559965721630695,
+        "type": "geometry_msgs/msg/PoseStamped",
+        "header_stamp": "1780559965.721363689",
+        "header_frame_id": "map",
+        "position": [
+          -3.5,
+          3.9,
+          2.4485810470367513
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "/fuel/global_path": {
+        "timestamp_ns": 1780559965721655812,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780559965.721363689",
+        "header_frame_id": "map",
+        "pose_count": 13
+      },
+      "/fuel/local_trajectory": {
+        "timestamp_ns": 1780559965721688864,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780559965.721363689",
+        "header_frame_id": "map",
+        "pose_count": 9
+      },
+      "/fuel/real_interface/status": {
+        "timestamp_ns": 1780559965721694949,
+        "type": "std_msgs/msg/String"
+      },
+      "/fuel/plan_manager/trajectory_contract": {
+        "timestamp_ns": 1780559965721860520,
+        "type": "std_msgs/msg/String"
+      },
+      "/state_estimation": {
+        "timestamp_ns": 1780559965746369910,
+        "type": "nav_msgs/msg/Odometry",
+        "header_stamp": "1780559965.746132466",
+        "header_frame_id": "map",
+        "child_frame_id": "base_link",
+        "position": [
+          0.01887998556020785,
+          0.9999207848947606,
+          1.2050342639947105
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "linear_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angular_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_covariance_nonzero": false,
+        "twist_covariance_nonzero": false
+      },
+      "/mapping/global_cloud": {
+        "timestamp_ns": 1780559966146425529,
+        "type": "sensor_msgs/msg/PointCloud2",
+        "header_stamp": "1780559966.146206870",
+        "header_frame_id": "map",
+        "width": 437,
+        "height": 1,
+        "point_step": 12,
+        "row_step": 5244,
+        "is_dense": true,
+        "fields": [
+          "x",
+          "y",
+          "z"
+        ],
+        "data_len": 5244,
+        "estimated_point_count": 437
+      }
+    },
+    "odom_stats": {
+      "sample_count": 234,
+      "path_length_m": 1.5845304853085478,
+      "start_position": [
+        0.01887998556020785,
+        0.9999207848947606,
+        1.2050342639947105
+      ],
+      "end_position": [
+        1.3855013594385073,
+        0.3831947476988973,
+        1.3415778250310715
+      ],
+      "straight_distance_m": 1.5055394809027143,
+      "yaw_span_rad": 0.0
+    },
+    "error": null
+  },
+  {
+    "bag_path": "/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_161104",
+    "topics": {
+      "/fuel/global_path": "nav_msgs/msg/Path",
+      "/fuel/real_interface/status": "std_msgs/msg/String",
+      "/fuel/local_trajectory": "nav_msgs/msg/Path",
+      "/fuel/plan_manager/trajectory_contract": "std_msgs/msg/String",
+      "/fuel/waypoint": "geometry_msgs/msg/PoseStamped",
+      "/mapping/global_cloud": "sensor_msgs/msg/PointCloud2",
+      "/state_estimation": "nav_msgs/msg/Odometry"
+    },
+    "counts": {
+      "/fuel/global_path": 115,
+      "/fuel/real_interface/status": 115,
+      "/fuel/local_trajectory": 115,
+      "/fuel/plan_manager/trajectory_contract": 115,
+      "/fuel/waypoint": 115,
+      "/mapping/global_cloud": 23,
+      "/state_estimation": 234
+    },
+    "samples": {
+      "/state_estimation": {
+        "timestamp_ns": 1780560664647178883,
+        "type": "nav_msgs/msg/Odometry",
+        "header_stamp": "1780560664.646831398",
+        "header_frame_id": "map",
+        "child_frame_id": "base_link",
+        "position": [
+          1.0630125910674453,
+          0.7055350156621338,
+          1.3999980280234174
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "linear_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angular_twist": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_covariance_nonzero": false,
+        "twist_covariance_nonzero": false
+      },
+      "/fuel/waypoint": {
+        "timestamp_ns": 1780560664685915451,
+        "type": "geometry_msgs/msg/PoseStamped",
+        "header_stamp": "1780560664.685673749",
+        "header_frame_id": "map",
+        "position": [
+          -3.5,
+          3.9,
+          2.4485810470367513
+        ],
+        "orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "/fuel/global_path": {
+        "timestamp_ns": 1780560664685949487,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780560664.685673749",
+        "header_frame_id": "map",
+        "pose_count": 13
+      },
+      "/fuel/local_trajectory": {
+        "timestamp_ns": 1780560664686006259,
+        "type": "nav_msgs/msg/Path",
+        "header_stamp": "1780560664.685673749",
+        "header_frame_id": "map",
+        "pose_count": 9
+      },
+      "/fuel/real_interface/status": {
+        "timestamp_ns": 1780560664686038483,
+        "type": "std_msgs/msg/String"
+      },
+      "/fuel/plan_manager/trajectory_contract": {
+        "timestamp_ns": 1780560664686159579,
+        "type": "std_msgs/msg/String"
+      },
+      "/mapping/global_cloud": {
+        "timestamp_ns": 1780560664997078408,
+        "type": "sensor_msgs/msg/PointCloud2",
+        "header_stamp": "1780560664.996903086",
+        "header_frame_id": "map",
+        "width": 437,
+        "height": 1,
+        "point_step": 12,
+        "row_step": 5244,
+        "is_dense": true,
+        "fields": [
+          "x",
+          "y",
+          "z"
+        ],
+        "data_len": 5244,
+        "estimated_point_count": 437
+      }
+    },
+    "odom_stats": {
+      "sample_count": 234,
+      "path_length_m": 1.3106281193540552,
+      "start_position": [
+        1.0630125910674453,
+        0.7055350156621338,
+        1.3999980280234174
+      ],
+      "end_position": [
+        1.3919768026850021,
+        -0.3726187093691465,
+        1.0616862400831262
+      ],
+      "straight_distance_m": 1.1768975202554142,
+      "yaw_span_rad": 0.0
+    },
+    "error": null
+  }
+]

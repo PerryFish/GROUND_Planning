@@ -1,0 +1,9 @@
+package,status
+bimodal_map_adapter,finished
+ground_3d_projection,finished
+ground_mapping_bridge,finished
+localization_status_monitor,finished
+merge_mapping_bringup,finished
+p2_synthetic_fast_livo_source,finished
+p3_nav2_action_shadow,finished
+p4_nav2_shadow_clients,finished

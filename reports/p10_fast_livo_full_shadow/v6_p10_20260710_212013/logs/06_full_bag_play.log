@@ -1,0 +1,15 @@
+stdin is not a terminal device. Keyboard handling disabled.getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 21:51:50.820 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 21:51:50.820 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 21:51:50.820 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783691511.172978224] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+[INFO] [1783691511.173061042] [rosbag2_player]: Set rate to 1
+[INFO] [1783691511.185972475] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1783691511.186029753] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1783691511.186044627] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1783691511.186058049] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1783691511.186069838] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1783691511.186738733] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.

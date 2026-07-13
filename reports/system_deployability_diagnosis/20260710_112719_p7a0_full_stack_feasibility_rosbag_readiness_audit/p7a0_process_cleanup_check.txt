@@ -1,0 +1,4 @@
+cleanup_pass=PASS
+remaining_owned_process_count=0
+ros_processes_detected=0
+note=P7A0 did not start long-running ROS processes or play bags.

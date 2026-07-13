@@ -1,0 +1,15 @@
+[INFO] [1783867442.999931553] [p13c.planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783867443.003510231] [p13c.planner_server]: Creating
+[INFO] [1783867443.013628573] [p13c.global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783867443.014356239] [p13c.global_costmap.global_costmap]: Creating Costmap
+[INFO] [1783867446.326222515] [rclcpp]: signal_handler(signum=2)
+[INFO] [1783867446.326408225] [p13c.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1783867446.326493549] [p13c.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1783867446.328087679] [p13c.global_costmap.global_costmap]: Destroying
+[INFO] [1783867446.338198681] [p13c.planner_server]: Destroying

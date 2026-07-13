@@ -1,0 +1,8 @@
+command_rc=0
+command_result=DATA_RECEIVED
+command=ros2 action info /navigate_to_pose 
+Action: /navigate_to_pose
+Action clients: 1
+    /p13c/explore_lite
+Action servers: 1
+    /p13c/explore_goal_guard

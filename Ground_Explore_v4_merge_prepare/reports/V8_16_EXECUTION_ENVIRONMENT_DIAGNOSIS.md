@@ -1,0 +1,20 @@
+# V8.16 Execution Environment Diagnosis
+
+generated_at=2026-07-05T12:08:18+08:00
+raw_log=/home/nuaa/ZHY/Ground_Explore_v4/test-log/v8_16_env_diagnosis_static_20260705_120817/logs/v8_16_environment_raw.log
+
+GROUND_EXPLORE_V4_V8_16_EXECUTION_ENVIRONMENT_DIAGNOSIS
+root=/home/nuaa/ZHY/Ground_Explore_v4
+display_available=YES
+ros_distro=humble
+ros_domain_id=UNKNOWN
+rmw_implementation=UNKNOWN
+ros_localhost_only=0
+gzserver_available=YES
+gzclient_available=YES
+rviz2_available=YES
+network_interface_query=FAIL
+operation_not_permitted_risk=YES
+codex_or_sandbox_hint=YES
+execution_environment=RESTRICTED_OR_UNKNOWN
+recommended_action=RUN_IN_NORMAL_UBUNTU_TERMINAL

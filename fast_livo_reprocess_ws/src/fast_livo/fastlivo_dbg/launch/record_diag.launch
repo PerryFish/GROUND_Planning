@@ -1,0 +1,17 @@
+<!-- ~/fastlivo_dbg/launch/record_diag.launch -->
+<launch>
+  <!-- 输出文件夹可改 -->
+  <arg name="out_dir" default="$(env HOME)/livo_diag"/>
+  <param name="/use_sim_time" value="true"/>
+  <node pkg="rosbag" type="record" name="diag_rec"
+        args="-o $(arg out_dir)/diag
+              --buffsize=0
+              --chunksize=1024
+              /os_cloud_node/points
+              /alphasense/imu
+              /alphasense/cam0/image_raw/compressed
+              /aft_mapped_to_init
+              /cloud_effected
+              /visual_sub_map
+              /tf /tf_static"/>
+</launch>

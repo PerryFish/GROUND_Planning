@@ -1,0 +1,2 @@
+parent,child,source,status
+map,base_link,offline_selected_pose_segment,NOT_PUBLISHED_AS_TF

@@ -1,0 +1,16 @@
+./merge_mapping_ws/build/bimodal_map_adapter/package.xml
+./merge_mapping_ws/build/ground_3d_projection/package.xml
+./merge_mapping_ws/build/ground_mapping_bridge/package.xml
+./merge_mapping_ws/build/localization_status_monitor/package.xml
+./merge_mapping_ws/build/merge_mapping_bringup/package.xml
+./merge_mapping_ws/build/p2_synthetic_fast_livo_source/package.xml
+./merge_mapping_ws/build/p3_nav2_action_shadow/package.xml
+./merge_mapping_ws/build/p4_nav2_shadow_clients/package.xml
+./merge_mapping_ws/src/bimodal_map_adapter/package.xml
+./merge_mapping_ws/src/ground_3d_projection/package.xml
+./merge_mapping_ws/src/ground_mapping_bridge/package.xml
+./merge_mapping_ws/src/localization_status_monitor/package.xml
+./merge_mapping_ws/src/merge_mapping_bringup/package.xml
+./merge_mapping_ws/src/p2_synthetic_fast_livo_source/package.xml
+./merge_mapping_ws/src/p3_nav2_action_shadow/package.xml
+./merge_mapping_ws/src/p4_nav2_shadow_clients/package.xml

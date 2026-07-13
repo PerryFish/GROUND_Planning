@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../ORB_SLAM3"
+		}
+	],
+	"settings": {}
+}

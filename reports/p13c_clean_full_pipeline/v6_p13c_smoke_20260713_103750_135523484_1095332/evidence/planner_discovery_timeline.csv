@@ -1,0 +1,6 @@
+wall_time,elapsed_sec,planner_pid_alive,graph_query_rc,node_found,lifecycle_state,compute_action_server_count,observed_node_count,detail
+"2026-07-13T10:38:24,793234496+08:00","0.071","1","0","1","NOT_QUERIED","0","10","NODE_DISCOVERY_ATTEMPT"
+"2026-07-13T10:38:26,523569522+08:00","1.603","1","0","1","unconfigured [1]","0","10","NODE_DISCOVERED_NOT_CONFIGURED"
+"2026-07-13T10:38:30,960017389+08:00","6.023","1","0","1","inactive [2]","0","10","NODE_INACTIVE"
+"2026-07-13T10:38:36,547464340+08:00","11.628","1","0","1","active [3]","0","10","LIFECYCLE_ACTIVE"
+"2026-07-13T10:38:45,063516889+08:00","21.816","1","0","1","active","1","10","COMPUTE_ACTION_READY"

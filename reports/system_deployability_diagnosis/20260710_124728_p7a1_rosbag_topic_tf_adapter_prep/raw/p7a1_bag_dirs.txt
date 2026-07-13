@@ -1,0 +1,4 @@
+/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_155925
+/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_161104
+/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_155925
+/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_161104

@@ -1,0 +1,9 @@
+source;share/p4_nav2_shadow_clients/hook/pythonpath.ps1
+source;share/p4_nav2_shadow_clients/hook/pythonpath.dsv
+source;share/p4_nav2_shadow_clients/hook/pythonpath.sh
+source;share/p4_nav2_shadow_clients/hook/ament_prefix_path.ps1
+source;share/p4_nav2_shadow_clients/hook/ament_prefix_path.dsv
+source;share/p4_nav2_shadow_clients/hook/ament_prefix_path.sh
+source;../../colcon_build/p4_nav2_shadow_clients/share/p4_nav2_shadow_clients/hook/pythonpath_develop.ps1
+source;../../colcon_build/p4_nav2_shadow_clients/share/p4_nav2_shadow_clients/hook/pythonpath_develop.dsv
+source;../../colcon_build/p4_nav2_shadow_clients/share/p4_nav2_shadow_clients/hook/pythonpath_develop.sh

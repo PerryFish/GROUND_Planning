@@ -1,0 +1,9 @@
+source;share/localization_status_monitor/hook/pythonpath.ps1
+source;share/localization_status_monitor/hook/pythonpath.dsv
+source;share/localization_status_monitor/hook/pythonpath.sh
+source;share/localization_status_monitor/hook/ament_prefix_path.ps1
+source;share/localization_status_monitor/hook/ament_prefix_path.dsv
+source;share/localization_status_monitor/hook/ament_prefix_path.sh
+source;../../colcon_build/localization_status_monitor/share/localization_status_monitor/hook/pythonpath_develop.ps1
+source;../../colcon_build/localization_status_monitor/share/localization_status_monitor/hook/pythonpath_develop.dsv
+source;../../colcon_build/localization_status_monitor/share/localization_status_monitor/hook/pythonpath_develop.sh

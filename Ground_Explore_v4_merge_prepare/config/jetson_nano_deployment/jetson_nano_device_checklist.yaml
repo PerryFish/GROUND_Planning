@@ -1,0 +1,39 @@
+jetson_nano_device_checklist:
+  system:
+    ubuntu_version: "CHANGE_ME"
+    l4t_jetpack_version: "CHANGE_ME"
+    ros_distro: "humble"
+    storage_free: "CHANGE_ME"
+    memory_free: "CHANGE_ME"
+  lidar:
+    installed: true
+    model: "CHANGE_ME"
+    interface: "USB_SERIAL_ETHERNET_CHANGE_ME"
+    device: "CHANGE_ME"
+    ros2_driver: "CHANGE_ME"
+    topic: "/scan"
+    frame_id: "laser"
+  stereo_camera:
+    installed: true
+    model: "CHANGE_ME"
+    interface: "USB_OR_CSI_CHANGE_ME"
+    ros2_driver: "CHANGE_ME"
+    left_topic: "/stereo/left/image_raw"
+    right_topic: "/stereo/right/image_raw"
+    camera_info_available: false
+    depth_available: false
+  base:
+    controller_model: "CHANGE_ME"
+    interface: "SERIAL_CAN_USB_ETHERNET_CHANGE_ME"
+    ros2_driver: "CHANGE_ME"
+    odom_topic: "/odom"
+    command_topic_after_safety: "/cmd_vel_safe"
+    command_timeout_tested: false
+  safety:
+    hardware_estop_installed: false
+    software_estop_available: false
+    deadman_available: false
+    cmd_vel_mux_available: false
+    collision_monitor_available: false
+    low_speed_limits_configured: false
+

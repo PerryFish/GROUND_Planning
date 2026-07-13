@@ -1,0 +1,16 @@
+STALE role=rviz pid=1097265
+STALE role=explore_lite pid=1100417
+STALE role=explore_goal_guard pid=1099896
+SIGNAL role=planner_server signal=INT pid=1097812 depth=0 pgid=1095330
+SIGNAL role=planner_server signal=INT pid=1097805 depth=1 pgid=1095330
+SIGNAL role=planner_server signal=INT pid=1097803 depth=2 pgid=1095330
+SIGNAL role=planner_server signal=TERM pid=1097812 depth=0 pgid=1095330
+SIGNAL role=planner_server signal=TERM pid=1097805 depth=1 pgid=1095330
+SIGNAL role=planner_server signal=KILL pid=1097812 depth=0 pgid=1095330
+FORCED_EXIT role=planner_server signal=KILL
+EXPECTED_NATURAL_EXIT role=bag_play pid=1097044 result=COMPLETED
+STALE role=bag_record pid=1096834
+STALE role=raytrace_projector pid=1096476
+STALE role=planar_tf_bridge pid=1096135
+STALE role=runtime_monitor pid=1095633
+STALE role=cmd_vel_monitor pid=1095870

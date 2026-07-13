@@ -1,0 +1,11 @@
+active_control_enabled: false
+publish_cmd_vel: false
+use_sim_time: false
+initial_max_linear_x: 0.05
+initial_max_angular_z: 0.2
+require_hardware_estop: true
+require_deadman: true
+require_cmd_vel_mux: true
+require_collision_monitor: true
+ready_for_active_control: false
+

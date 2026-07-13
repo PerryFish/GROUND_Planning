@@ -1,0 +1,134 @@
+/**:
+  ros__parameters:
+    common:
+      img_topic: "/usb_cam/left/image_raw"
+      lid_topic: "/livox/lidar"
+      imu_topic: "/livox/imu"
+      img_en: 1
+      lidar_en: 1
+      ros_driver_bug_fix: false
+
+    extrin_calib:
+      extrinsic_T: [0.010654, -0.008055, 0.035505]
+      extrinsic_R: [0.999874, -0.014841, 0.005588,
+                    0.014959,  0.999654, -0.021638,
+                   -0.005265,  0.021719, 0.999750]
+      Rcl: [ -0.015700, -0.999833, -0.009344,
+           0.676511, -0.003741, -0.736423,
+           0.736265, -0.017883,  0.676457]
+      Pcl: [  0.034715, -0.211986,  0.013049]
+
+    time_offset: 
+      imu_time_offset: 0.0
+      img_time_offset: 0.1
+      exposure_time_init: 0.0
+
+    preprocess:
+      point_filter_num: 2
+      filter_size_surf: 0.2
+      lidar_type: 1 # Livox Avia LiDAR
+      scan_line: 4
+      blind: 0.8
+
+    vio:
+      max_iterations: 5
+      outlier_threshold: 1000.0 # 78 100 156 #100 200 500 700 infinite
+      img_point_cov: 100.0 # 100 1000 
+      patch_size: 8
+      patch_pyrimid_level: 4
+      normal_en: true
+      raycast_en: false
+      inverse_composition_en: false
+      exposure_estimate_en: true
+      inv_expo_cov: 0.1
+      
+      voxel_gen_en: true  # 是否启用VisualPoint限制生成策略，false为ROS1原始生成策略
+      voxel_gen_window_frames: 75  #生成VisualPoint时考虑的滑动窗口帧数
+      voxel_gen_max_count: 10   #每个体素内允许的最大VisualPoint数量
+      voxel_gen_cooldown_frames: 2   #两次生成之间的最小帧数
+      voxel_gen_max_points_per_voxel: 6  #单个视觉体素最多保留的VisualPoint数量
+      voxel_gen_max_new_points_per_frame: 120  #单帧最多新增VisualPoint数量
+      voxel_gen_min_shi_tomasi: 5.0  #低于该角点质量的候选点不生成VisualPoint
+      voxel_gen_motion_trans_thresh: 0.10  #当相机移动超过这个平移距离时，允许生成新的VisualPoint
+      voxel_gen_motion_rot_deg_thresh: 5.0  #当相机旋转超过这个角度时，允许生成新的VisualPoint
+
+      feat_lru_size: 40000
+
+    imu:
+      imu_en: true
+      imu_int_frame: 30
+      acc_cov: 0.5 # 0.2
+      gyr_cov: 0.3 # 0.5
+      b_acc_cov: 0.0001 # 0.1
+      b_gyr_cov: 0.0001 # 0.1
+
+    lio:
+      max_iterations: 4
+      dept_err: 0.02
+      beam_err: 0.05
+      min_eigen_value: 0.0025 # 0.005
+      voxel_size: 0.5
+      max_layer: 2
+      enable_adaptive_layer: false
+      extra_fit_layers: 1
+      root_touch_thresh_high: 2000
+      root_touch_thresh_low: 2000
+      max_points_num: 50
+      layer_init_num: [5, 5, 5, 5, 5]
+      lru_size: 150000
+
+    local_map:  
+      map_sliding_en: false
+      half_map_size: 100
+      sliding_thresh: 8.0
+
+    uav:
+      imu_rate_odom: false
+      gravity_align_en: true
+
+    publish:
+      dense_map_en: true
+      pub_effect_point_en: false 
+      pub_plane_en: false
+      pub_scan_num: 1
+      blind_rgb_points: 0.0
+
+    evo:
+      seq_name: "test"
+      pose_output_en: true
+      
+    modules:
+      loop_detection_en: false
+      relocalization_en: false
+      pose_graph_en: false
+  
+    keyframe:
+      time_thresh: 1.0
+      distance_thresh: 0.5
+      rotation_deg_thresh: 20.0
+
+    esdf:
+      en: true
+      topic: "/planning/esdf_map"
+      frame_id: "camera_init"
+
+      publish_hz: 1.0
+
+      resolution: 0.3
+      size_x: 12.0
+      size_y: 12.0
+      size_z: 3.0
+
+      max_distance: 3.0
+      occupied_radius: 0.3
+      save_en: true
+      save_path: "/home/nvidia/gnss_slam_ros2/src/slam/Log/ESDF/esdf_map.esdf"
+      save_every_n_publish: 1
+
+    pcd_save:
+      pcd_save_en: true
+      colmap_output_en: false # need to set interval = -1
+      filter_size_pcd: 0.15
+      interval: -1
+      # how many LiDAR frames saved in each pcd file;
+      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.

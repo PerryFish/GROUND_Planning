@@ -1,0 +1,22 @@
+<launch>
+  <!--
+    Launch for offline disparity test node.
+    Usage:
+      roslaunch fast_livo down_cam_disparity_test.launch param_file:=/abs/path/down_cam_disparity_test.yaml
+
+    The launch file will load the YAML params to the param server and
+    start the node `down_cam_disparity_test` in package `fast_livo`.
+  -->
+
+  <arg name="param_file" default="$(find fast_livo)/config/test.yaml" />
+
+  <!-- Load parameters from YAML into the private namespace of the node -->
+  <rosparam file="$(arg param_file)" command="load" />
+
+  <node name="down_cam_disparity_test" pkg="fast_livo" type="down_cam_disparity_test" output="screen">
+    <!-- The node reads parameters from its private namespace (via nh("~")).
+         We loaded the YAML at the global level above so parameters are available.
+    -->
+  </node>
+
+</launch>

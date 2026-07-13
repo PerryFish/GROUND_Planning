@@ -1,0 +1,1 @@
+python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py --navigate-action /navigate_to_pose --compute-action /compute_path_to_pose --duration 150 --hold-sec 5.0 --results-json /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/explore_guard_results.json 

@@ -1,0 +1,32 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:38:30.450 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:38:30.450 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:38:30.450 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783694310.466307785] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783694310.469582049] [planner_server]: Creating
+[INFO] [1783694310.475560475] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783694310.476125192] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1783694310.485498299] [planner_server]: Configuring
+[INFO] [1783694310.485533946] [global_costmap.global_costmap]: Configuring
+[INFO] [1783694310.488360260] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1783694310.491491788] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1783694310.492290664] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1783694310.497232019] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1783694310.497260591] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1783694310.497500247] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1783694310.502382048] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 216 X 222 at 0.250000 m/pix
+[INFO] [1783694310.503556399] [planner_server]: Activating
+[INFO] [1783694310.503592212] [global_costmap.global_costmap]: Activating
+[INFO] [1783694310.503613675] [global_costmap.global_costmap]: Checking transform
+[INFO] [1783694310.503703750] [global_costmap.global_costmap]: start
+[INFO] [1783694310.553877044] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1783694310.555492409] [planner_server]: Creating bond (planner_server) to lifecycle manager.

@@ -1,0 +1,23 @@
+safety:
+  active_control_enabled: false
+  require_hardware_estop: true
+  require_software_estop: true
+  require_cmd_vel_mux: true
+  require_deadman_switch: true
+  require_collision_monitor: true
+  require_low_speed_first_test: true
+
+velocity_limits_initial_test:
+  max_linear_x: 0.05
+  max_angular_z: 0.2
+
+velocity_limits_after_validation:
+  max_linear_x: "CHANGE_ME"
+  max_angular_z: "CHANGE_ME"
+
+stop_conditions:
+  lidar_obstacle_too_close_m: 0.30
+  odom_timeout_sec: 0.5
+  scan_timeout_sec: 0.5
+  tf_timeout_sec: 0.5
+  command_timeout_sec: 0.5

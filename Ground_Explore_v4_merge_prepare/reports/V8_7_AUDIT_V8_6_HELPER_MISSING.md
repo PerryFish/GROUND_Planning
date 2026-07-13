@@ -1,0 +1,21 @@
+# V8.7 Audit V8.6 Helper Missing
+
+generated_at=2026-07-02T11:33:46+08:00
+root=/home/nuaa/ZHY/Ground_Explore_v4
+latest_run_dir=/home/nuaa/ZHY/Ground_Explore_v4/test-log/20260702_113345_helper_fix_continue_slam_nav2_explore_v8_7
+
+V8_7_AUDIT_V8_6_HELPER_MISSING_SUMMARY
+root=/home/nuaa/ZHY/Ground_Explore_v4
+v8_6_main_exists=YES
+v8_6_references_check_process_helper=YES
+v8_6_check_process_helper_exists=NO
+helper_missing_confirmed=YES
+v8_6_start_gazebo_helper_missing=NO
+v8_6_start_rviz_helper_missing=NO
+v8_6_stable_lock_pass=NO
+v8_6_domain_contract_pass=NO
+v8_6_rviz_pid_recorded=NO
+v8_6_false_rviz_failure=NO
+v8_6_stopped_before_slam=YES
+v8_6_processes_left_running=UNKNOWN
+v8_7_required=YES

@@ -1,0 +1,1002 @@
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/package.xml b/merge_mapping_ws/src/p12_canonical_map_tools/package.xml
+new file mode 100644
+index 0000000..52a52e9
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/package.xml
+@@ -0,0 +1,21 @@
++<?xml version="1.0"?>
++<package format="3">
++  <name>p12_canonical_map_tools</name>
++  <version>0.0.1</version>
++  <description>Validation-only P12 time/QoS/map recovery tools.</description>
++  <maintainer email="nuaa@example.com">nuaa</maintainer>
++  <license>Apache-2.0</license>
++  <buildtool_depend>ament_python</buildtool_depend>
++  <exec_depend>diagnostic_msgs</exec_depend>
++  <exec_depend>geometry_msgs</exec_depend>
++  <exec_depend>nav2_msgs</exec_depend>
++  <exec_depend>nav_msgs</exec_depend>
++  <exec_depend>rclpy</exec_depend>
++  <exec_depend>sensor_msgs</exec_depend>
++  <exec_depend>sensor_msgs_py</exec_depend>
++  <exec_depend>std_msgs</exec_depend>
++  <exec_depend>tf2_ros</exec_depend>
++  <export>
++    <build_type>ament_python</build_type>
++  </export>
++</package>
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/setup.py b/merge_mapping_ws/src/p12_canonical_map_tools/setup.py
+new file mode 100644
+index 0000000..57f2225
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/setup.py
+@@ -0,0 +1,26 @@
++from setuptools import setup
++
++package_name = "p12_canonical_map_tools"
++
++setup(
++    name=package_name,
++    version="0.0.1",
++    packages=[package_name],
++    data_files=[
++        ("share/ament_index/resource_index/packages", [f"resource/{package_name}"]),
++        (f"share/{package_name}", ["package.xml"]),
++    ],
++    install_requires=["setuptools"],
++    zip_safe=True,
++    maintainer="nuaa",
++    maintainer_email="nuaa@example.com",
++    description="Validation-only P12 time/QoS/map recovery tools.",
++    license="Apache-2.0",
++    entry_points={
++        "console_scripts": [
++            "p12_registered_cloud_accumulator = p12_canonical_map_tools.p12_registered_cloud_accumulator:main",
++            "p12_ground_raytrace_projector = p12_canonical_map_tools.p12_ground_raytrace_projector:main",
++            "p12_online_map_probe = p12_canonical_map_tools.p12_online_map_probe:main",
++        ],
++    },
++)
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/setup.cfg b/merge_mapping_ws/src/p12_canonical_map_tools/setup.cfg
+new file mode 100644
+index 0000000..6dcbdf6
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/setup.cfg
+@@ -0,0 +1,4 @@
++[develop]
++script_dir=$base/lib/p12_canonical_map_tools
++[install]
++install_scripts=$base/lib/p12_canonical_map_tools
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/resource/p12_canonical_map_tools b/merge_mapping_ws/src/p12_canonical_map_tools/resource/p12_canonical_map_tools
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/resource/p12_canonical_map_tools
+@@ -0,0 +1 @@
++
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/__init__.py b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/__init__.py
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/__init__.py
+@@ -0,0 +1 @@
++
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_registered_cloud_accumulator.py b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_registered_cloud_accumulator.py
+new file mode 100644
+index 0000000..83905e6
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_registered_cloud_accumulator.py
+@@ -0,0 +1,230 @@
++import csv
++import math
++from pathlib import Path
++
++import numpy as np
++import rclpy
++from diagnostic_msgs.msg import DiagnosticArray, DiagnosticStatus, KeyValue
++from rclpy.node import Node
++from rclpy.qos import DurabilityPolicy, HistoryPolicy, QoSProfile, ReliabilityPolicy
++from sensor_msgs.msg import PointCloud2, PointField
++from sensor_msgs_py import point_cloud2
++from std_msgs.msg import Header
++
++
++FIELDS = [
++    PointField(name="x", offset=0, datatype=PointField.FLOAT32, count=1),
++    PointField(name="y", offset=4, datatype=PointField.FLOAT32, count=1),
++    PointField(name="z", offset=8, datatype=PointField.FLOAT32, count=1),
++]
++
++
++def stamp_to_float(stamp) -> float:
++    return float(stamp.sec) + float(stamp.nanosec) * 1e-9
++
++
++class P12RegisteredCloudAccumulator(Node):
++    def __init__(self) -> None:
++        super().__init__("p12_registered_cloud_accumulator")
++        self.input_topic = self.declare_parameter("input_topic", "/cloud_registered").value
++        self.output_topic = self.declare_parameter("output_topic", "/validation/fast_livo/laser_map").value
++        self.contract_topic = self.declare_parameter("contract_topic", "/Laser_map").value
++        self.increment_topic = self.declare_parameter("increment_topic", "/validation/fast_livo/laser_map_increment").value
++        self.status_topic = self.declare_parameter("status_topic", "/validation/fast_livo/laser_map_status").value
++        self.frame_id_default = self.declare_parameter("frame_id", "camera_init").value
++        self.voxel_size = float(self.declare_parameter("voxel_size", 0.15).value)
++        self.min_range = float(self.declare_parameter("min_range", 0.3).value)
++        self.max_range = float(self.declare_parameter("max_range", 120.0).value)
++        self.point_stride = int(self.declare_parameter("point_stride", 1).value)
++        self.publish_period_sec = 1.0 / max(float(self.declare_parameter("publish_rate", 1.0).value), 0.1)
++        self.publish_max_points = int(self.declare_parameter("publish_max_points", 180000).value)
++        self.max_voxels = int(self.declare_parameter("max_voxels", 800000).value)
++        self.metrics_csv_path = self.declare_parameter("metrics_csv", "").value
++        self.final_pcd_path = self.declare_parameter("final_pcd", "").value
++
++        self.voxels = {}
++        self.latest_input_stamp = None
++        self.latest_input_stamp_sec = None
++        self.last_publish_stamp_sec = None
++        self.last_input_stamp_sec = None
++        self.frame_id = self.frame_id_default
++        self.input_count = 0
++        self.nonempty_input_count = 0
++        self.invalid_points = 0
++        self.range_filtered_points = 0
++        self.voxel_updates = 0
++        self.publish_count = 0
++        self.timestamp_reverse_count = 0
++        self.memory_limit_drop_count = 0
++
++        self.metrics_csv = None
++        self.metrics_writer = None
++        if self.metrics_csv_path:
++            Path(self.metrics_csv_path).parent.mkdir(parents=True, exist_ok=True)
++            self.metrics_csv = open(self.metrics_csv_path, "w", newline="", encoding="utf-8")
++            self.metrics_writer = csv.writer(self.metrics_csv)
++            self.metrics_writer.writerow([
++                "input_count", "input_stamp_sec", "frame_id", "input_points", "finite_points",
++                "kept_points", "new_voxels", "voxel_count", "publish_count",
++                "timestamp_reverse_count", "invalid_points_total", "range_filtered_points_total",
++                "memory_limit_drop_count",
++            ])
++
++        sub_qos = QoSProfile(
++            history=HistoryPolicy.KEEP_LAST,
++            depth=50,
++            reliability=ReliabilityPolicy.BEST_EFFORT,
++            durability=DurabilityPolicy.VOLATILE,
++        )
++        pub_qos = QoSProfile(
++            history=HistoryPolicy.KEEP_LAST,
++            depth=1,
++            reliability=ReliabilityPolicy.RELIABLE,
++            durability=DurabilityPolicy.TRANSIENT_LOCAL,
++        )
++        self.map_pub = self.create_publisher(PointCloud2, self.output_topic, pub_qos)
++        self.contract_pub = self.create_publisher(PointCloud2, self.contract_topic, pub_qos)
++        self.increment_pub = self.create_publisher(PointCloud2, self.increment_topic, 10)
++        self.status_pub = self.create_publisher(DiagnosticArray, self.status_topic, 10)
++        self.create_subscription(PointCloud2, self.input_topic, self.cloud_cb, sub_qos)
++        self.get_logger().info(
++            f"P12 accumulator uses input header-time publishing: input={self.input_topic}, "
++            f"output={self.output_topic}, contract={self.contract_topic}, period={self.publish_period_sec:.3f}s"
++        )
++
++    def cloud_cb(self, msg: PointCloud2) -> None:
++        stamp_sec = stamp_to_float(msg.header.stamp)
++        if self.last_input_stamp_sec is not None and stamp_sec < self.last_input_stamp_sec:
++            self.timestamp_reverse_count += 1
++        self.last_input_stamp_sec = stamp_sec
++        self.latest_input_stamp = msg.header.stamp
++        self.latest_input_stamp_sec = stamp_sec
++        self.frame_id = msg.header.frame_id or self.frame_id or self.frame_id_default
++        self.input_count += 1
++
++        try:
++            arr = point_cloud2.read_points_numpy(msg, field_names=("x", "y", "z"), skip_nans=True)
++            xyz = np.asarray(arr, dtype=np.float32).reshape(-1, 3)
++        except Exception as exc:
++            self.get_logger().warn(f"failed to read cloud: {exc}")
++            return
++        input_points = int(msg.width * msg.height)
++        finite_mask = np.isfinite(xyz).all(axis=1) if xyz.size else np.zeros((0,), dtype=bool)
++        finite = xyz[finite_mask]
++        self.invalid_points += int(xyz.shape[0] - finite.shape[0])
++        if finite.size == 0:
++            self.write_metrics(stamp_sec, input_points, 0, 0, 0)
++            return
++        ranges = np.linalg.norm(finite[:, :3], axis=1)
++        keep = (ranges >= self.min_range) & (ranges <= self.max_range)
++        kept = finite[keep]
++        self.range_filtered_points += int(finite.shape[0] - kept.shape[0])
++        if self.point_stride > 1:
++            kept = kept[:: self.point_stride]
++        if kept.shape[0] > 0:
++            self.nonempty_input_count += 1
++
++        new_points = []
++        vs = self.voxel_size
++        for p in kept:
++            key = (
++                int(math.floor(float(p[0]) / vs)),
++                int(math.floor(float(p[1]) / vs)),
++                int(math.floor(float(p[2]) / vs)),
++            )
++            if key in self.voxels:
++                continue
++            if len(self.voxels) >= self.max_voxels:
++                self.memory_limit_drop_count += 1
++                continue
++            value = (float(p[0]), float(p[1]), float(p[2]))
++            self.voxels[key] = value
++            new_points.append(value)
++        self.voxel_updates += len(new_points)
++        if new_points:
++            inc = point_cloud2.create_cloud(msg.header, FIELDS, new_points)
++            inc.header.frame_id = self.frame_id
++            self.increment_pub.publish(inc)
++        self.write_metrics(stamp_sec, input_points, int(finite.shape[0]), int(kept.shape[0]), len(new_points))
++
++        if self.last_publish_stamp_sec is None or stamp_sec - self.last_publish_stamp_sec >= self.publish_period_sec:
++            self.publish_map(msg.header.stamp)
++            self.last_publish_stamp_sec = stamp_sec
++
++    def write_metrics(self, stamp_sec, input_points, finite_points, kept_points, new_voxels) -> None:
++        if not self.metrics_writer:
++            return
++        self.metrics_writer.writerow([
++            self.input_count, f"{stamp_sec:.9f}", self.frame_id, input_points, finite_points,
++            kept_points, new_voxels, len(self.voxels), self.publish_count,
++            self.timestamp_reverse_count, self.invalid_points, self.range_filtered_points,
++            self.memory_limit_drop_count,
++        ])
++        self.metrics_csv.flush()
++
++    def publish_map(self, stamp) -> None:
++        if not self.voxels:
++            return
++        points = list(self.voxels.values())
++        if self.publish_max_points > 0 and len(points) > self.publish_max_points:
++            step = max(1, len(points) // self.publish_max_points)
++            points = points[::step]
++        header = Header()
++        header.stamp = stamp
++        header.frame_id = self.frame_id or self.frame_id_default
++        msg = point_cloud2.create_cloud(header, FIELDS, points)
++        self.map_pub.publish(msg)
++        self.contract_pub.publish(msg)
++        self.publish_count += 1
++        self.publish_status(header)
++
++    def publish_status(self, header: Header) -> None:
++        st = DiagnosticStatus()
++        st.level = DiagnosticStatus.OK
++        st.name = "p12_registered_cloud_accumulator"
++        st.message = "OK_INPUT_HEADER_TIME"
++        st.values = [
++            KeyValue(key="input_count", value=str(self.input_count)),
++            KeyValue(key="voxel_count", value=str(len(self.voxels))),
++            KeyValue(key="publish_count", value=str(self.publish_count)),
++            KeyValue(key="timestamp_reverse_count", value=str(self.timestamp_reverse_count)),
++            KeyValue(key="latest_input_stamp_sec", value=f"{self.latest_input_stamp_sec:.9f}"),
++            KeyValue(key="memory_limit_drop_count", value=str(self.memory_limit_drop_count)),
++        ]
++        da = DiagnosticArray()
++        da.header = header
++        da.status = [st]
++        self.status_pub.publish(da)
++
++    def save_pcd(self) -> None:
++        if not self.final_pcd_path:
++            return
++        path = Path(self.final_pcd_path)
++        path.parent.mkdir(parents=True, exist_ok=True)
++        points = list(self.voxels.values())
++        with open(path, "w", encoding="utf-8") as f:
++            f.write("# .PCD v0.7 - Point Cloud Data file format\n")
++            f.write("VERSION 0.7\nFIELDS x y z\nSIZE 4 4 4\nTYPE F F F\nCOUNT 1 1 1\n")
++            f.write(f"WIDTH {len(points)}\nHEIGHT 1\nVIEWPOINT 0 0 0 1 0 0 0\nPOINTS {len(points)}\nDATA ascii\n")
++            for x, y, z in points:
++                f.write(f"{x:.6f} {y:.6f} {z:.6f}\n")
++        self.get_logger().info(f"saved final PCD: {path} points={len(points)}")
++
++    def destroy_node(self) -> bool:
++        if self.latest_input_stamp is not None:
++            self.publish_map(self.latest_input_stamp)
++        self.save_pcd()
++        if self.metrics_csv:
++            self.metrics_csv.flush()
++            self.metrics_csv.close()
++        return super().destroy_node()
++
++
++def main(args=None) -> None:
++    rclpy.init(args=args)
++    node = P12RegisteredCloudAccumulator()
++    try:
++        rclpy.spin(node)
++    finally:
++        node.destroy_node()
++        rclpy.shutdown()
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_ground_raytrace_projector.py b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_ground_raytrace_projector.py
+new file mode 100644
+index 0000000..455fc0d
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_ground_raytrace_projector.py
+@@ -0,0 +1,418 @@
++import csv
++import math
++import struct
++from pathlib import Path
++from typing import Dict, Iterable, List, Optional, Tuple
++
++import numpy as np
++import rclpy
++from diagnostic_msgs.msg import DiagnosticArray, DiagnosticStatus, KeyValue
++from nav_msgs.msg import OccupancyGrid, Odometry
++from rclpy.node import Node
++from rclpy.qos import DurabilityPolicy, HistoryPolicy, QoSProfile, ReliabilityPolicy
++from sensor_msgs.msg import PointCloud2, PointField
++from sensor_msgs_py import point_cloud2
++from std_msgs.msg import Header
++
++
++FIELD_FORMATS = {
++    1: ("b", 1),
++    2: ("B", 1),
++    3: ("h", 2),
++    4: ("H", 2),
++    5: ("i", 4),
++    6: ("I", 4),
++    7: ("f", 4),
++    8: ("d", 8),
++}
++
++PC_FIELDS = [
++    PointField(name="x", offset=0, datatype=PointField.FLOAT32, count=1),
++    PointField(name="y", offset=4, datatype=PointField.FLOAT32, count=1),
++    PointField(name="z", offset=8, datatype=PointField.FLOAT32, count=1),
++]
++
++
++def stamp_to_float(stamp) -> float:
++    return float(stamp.sec) + float(stamp.nanosec) * 1e-9
++
++
++def yaw_from_quat(q) -> float:
++    siny_cosp = 2.0 * (q.w * q.z + q.x * q.y)
++    cosy_cosp = 1.0 - 2.0 * (q.y * q.y + q.z * q.z)
++    return math.atan2(siny_cosp, cosy_cosp)
++
++
++def iter_xyz(msg: PointCloud2) -> Iterable[Tuple[float, float, float]]:
++    offsets: Dict[str, Tuple[int, str]] = {}
++    endian = ">" if msg.is_bigendian else "<"
++    for field in msg.fields:
++        if field.name in ("x", "y", "z") and field.datatype in FIELD_FORMATS:
++            fmt, _ = FIELD_FORMATS[field.datatype]
++            offsets[field.name] = (field.offset, endian + fmt)
++    if not all(name in offsets for name in ("x", "y", "z")):
++        raise ValueError("PointCloud2 requires x/y/z fields")
++    data = bytes(msg.data)
++    for row in range(msg.height):
++        row_base = row * msg.row_step
++        for col in range(msg.width):
++            base = row_base + col * msg.point_step
++            x = float(struct.unpack_from(offsets["x"][1], data, base + offsets["x"][0])[0])
++            y = float(struct.unpack_from(offsets["y"][1], data, base + offsets["y"][0])[0])
++            z = float(struct.unpack_from(offsets["z"][1], data, base + offsets["z"][0])[0])
++            if math.isfinite(x) and math.isfinite(y) and math.isfinite(z):
++                yield x, y, z
++
++
++class P12GroundRaytraceProjector(Node):
++    def __init__(self) -> None:
++        super().__init__("p12_ground_raytrace_projector")
++        self.cloud_topic = self.declare_parameter("cloud_topic", "/cloud_registered").value
++        self.odom_topic = self.declare_parameter("odom_topic", "/ground/odom").value
++        self.map_topic = self.declare_parameter("map_topic", "/map").value
++        self.debug_map_topic = self.declare_parameter("debug_map_topic", "/p12/map").value
++        self.status_topic = self.declare_parameter("status_topic", "/p12/projection_status").value
++        self.ground_points_topic = self.declare_parameter("ground_points_topic", "/p12/ground_points").value
++        self.obstacle_points_topic = self.declare_parameter("obstacle_points_topic", "/p12/obstacle_points").value
++        self.map_frame = self.declare_parameter("map_frame", "map").value
++        self.resolution = float(self.declare_parameter("resolution", 0.20).value)
++        self.origin_x = float(self.declare_parameter("origin_x", -35.0).value)
++        self.origin_y = float(self.declare_parameter("origin_y", -35.0).value)
++        self.width_m = float(self.declare_parameter("width_m", 70.0).value)
++        self.height_m = float(self.declare_parameter("height_m", 70.0).value)
++        self.max_ray_range = float(self.declare_parameter("max_ray_range", 20.0).value)
++        self.min_ray_range = float(self.declare_parameter("min_ray_range", 0.55).value)
++        self.point_stride = int(self.declare_parameter("point_stride", 4).value)
++        self.publish_period_sec = 1.0 / max(float(self.declare_parameter("publish_rate", 1.0).value), 0.1)
++        self.height_mode = self.declare_parameter("height_mode", "global").value
++        self.ground_z_min = float(self.declare_parameter("ground_z_min", -0.30).value)
++        self.ground_z_max = float(self.declare_parameter("ground_z_max", 0.08).value)
++        self.obstacle_z_min = float(self.declare_parameter("obstacle_z_min", 0.10).value)
++        self.obstacle_z_max = float(self.declare_parameter("obstacle_z_max", 1.80).value)
++        self.minimum_observations = int(self.declare_parameter("minimum_observations", 2).value)
++        self.hit_increment = int(self.declare_parameter("hit_increment", 2).value)
++        self.miss_increment = int(self.declare_parameter("miss_increment", 1).value)
++        self.hit_decay_by_miss = int(self.declare_parameter("hit_decay_by_miss", 1).value)
++        self.self_filter_radius = float(self.declare_parameter("self_filter_radius", 0.55).value)
++        self.footprint_clear_radius = float(self.declare_parameter("footprint_clear_radius", 0.30).value)
++        self.max_odom_sync_error = float(self.declare_parameter("max_odom_sync_error", 0.20).value)
++        self.metrics_csv_path = self.declare_parameter("metrics_csv", "").value
++
++        self.width = max(1, int(round(self.width_m / self.resolution)))
++        self.height = max(1, int(round(self.height_m / self.resolution)))
++        self.hit = np.zeros((self.height, self.width), dtype=np.int16)
++        self.miss = np.zeros((self.height, self.width), dtype=np.int16)
++        self.odom_cache: List[Tuple[float, float, float, float, float]] = []
++        self.latest_stamp = None
++        self.latest_stamp_sec: Optional[float] = None
++        self.last_publish_stamp_sec: Optional[float] = None
++        self.last_cloud_stamp_sec: Optional[float] = None
++        self.timestamp_reverse_count = 0
++        self.cloud_count = 0
++        self.raytraced_frame_count = 0
++        self.sync_drop_count = 0
++        self.sync_errors: List[float] = []
++        self.self_filtered_point_count = 0
++        self.ground_point_count = 0
++        self.obstacle_point_count = 0
++        self.ignored_point_count = 0
++        self.raytrace_free_update_count = 0
++        self.raytrace_hit_update_count = 0
++        self.footprint_cleared_cell_count = 0
++        self.last_error = ""
++
++        self.metrics_csv = None
++        self.metrics_writer = None
++        if self.metrics_csv_path:
++            Path(self.metrics_csv_path).parent.mkdir(parents=True, exist_ok=True)
++            self.metrics_csv = open(self.metrics_csv_path, "w", newline="", encoding="utf-8")
++            self.metrics_writer = csv.writer(self.metrics_csv)
++            self.metrics_writer.writerow([
++                "cloud_count", "stamp_sec", "sync_error_sec", "ground_points", "obstacle_points",
++                "ignored_points", "self_filtered_points", "free_updates", "hit_updates",
++                "footprint_cleared_cells", "map_publish_count",
++            ])
++
++        sub_qos = QoSProfile(
++            history=HistoryPolicy.KEEP_LAST,
++            depth=80,
++            reliability=ReliabilityPolicy.BEST_EFFORT,
++            durability=DurabilityPolicy.VOLATILE,
++        )
++        map_qos = QoSProfile(
++            history=HistoryPolicy.KEEP_LAST,
++            depth=1,
++            reliability=ReliabilityPolicy.RELIABLE,
++            durability=DurabilityPolicy.TRANSIENT_LOCAL,
++        )
++        self.map_pub = self.create_publisher(OccupancyGrid, self.map_topic, map_qos)
++        self.debug_map_pub = self.create_publisher(OccupancyGrid, self.debug_map_topic, map_qos)
++        self.status_pub = self.create_publisher(DiagnosticArray, self.status_topic, 10)
++        self.ground_pub = self.create_publisher(PointCloud2, self.ground_points_topic, 10)
++        self.obstacle_pub = self.create_publisher(PointCloud2, self.obstacle_points_topic, 10)
++        self.create_subscription(PointCloud2, self.cloud_topic, self.cloud_cb, sub_qos)
++        self.create_subscription(Odometry, self.odom_topic, self.odom_cb, 50)
++        self.publish_count = 0
++        self.get_logger().info(
++            f"P12 raytrace projector: cloud={self.cloud_topic}, odom={self.odom_topic}, "
++            f"map={self.map_topic}, qos=RELIABLE+TRANSIENT_LOCAL, frame={self.map_frame}, "
++            f"bounds=({self.origin_x},{self.origin_y},{self.width_m},{self.height_m}), "
++            f"resolution={self.resolution}, height_mode={self.height_mode}"
++        )
++
++    def odom_cb(self, msg: Odometry) -> None:
++        stamp = stamp_to_float(msg.header.stamp)
++        p = msg.pose.pose.position
++        yaw = yaw_from_quat(msg.pose.pose.orientation)
++        self.odom_cache.append((stamp, float(p.x), float(p.y), float(p.z), yaw))
++        if len(self.odom_cache) > 800:
++            self.odom_cache = self.odom_cache[-500:]
++
++    def nearest_odom(self, stamp_sec: float) -> Optional[Tuple[float, float, float, float, float]]:
++        if not self.odom_cache:
++            return None
++        return min(self.odom_cache, key=lambda row: abs(row[0] - stamp_sec))
++
++    def cloud_cb(self, msg: PointCloud2) -> None:
++        stamp_sec = stamp_to_float(msg.header.stamp)
++        if self.last_cloud_stamp_sec is not None and stamp_sec < self.last_cloud_stamp_sec:
++            self.timestamp_reverse_count += 1
++        self.last_cloud_stamp_sec = stamp_sec
++        self.latest_stamp = msg.header.stamp
++        self.latest_stamp_sec = stamp_sec
++        self.cloud_count += 1
++        odom = self.nearest_odom(stamp_sec)
++        if odom is None:
++            self.sync_drop_count += 1
++            self.last_error = "NO_ODOM_FOR_CLOUD"
++            return
++        sync_error = abs(odom[0] - stamp_sec)
++        self.sync_errors.append(sync_error)
++        if sync_error > self.max_odom_sync_error:
++            self.sync_drop_count += 1
++            self.last_error = f"ODOM_SYNC_ERROR_{sync_error:.3f}"
++            return
++        ox, oy, oz = odom[1], odom[2], odom[3]
++        frame_ground = []
++        frame_obstacles = []
++        frame_ground_count = 0
++        frame_obstacle_count = 0
++        frame_ignored_count = 0
++        frame_self_filtered = 0
++        frame_free_updates = 0
++        frame_hit_updates = 0
++        try:
++            for idx, (x, y, z) in enumerate(iter_xyz(msg)):
++                if self.point_stride > 1 and idx % self.point_stride:
++                    continue
++                dx = x - ox
++                dy = y - oy
++                rng = math.hypot(dx, dy)
++                if rng < self.min_ray_range:
++                    frame_self_filtered += 1
++                    continue
++                if rng > self.max_ray_range:
++                    frame_ignored_count += 1
++                    continue
++                height = z - oz if self.height_mode == "relative_odom" else z
++                if self.ground_z_min <= height <= self.ground_z_max:
++                    endpoint = self.world_to_cell(x, y)
++                    if endpoint is not None:
++                        frame_free_updates += self.trace_free(ox, oy, x, y, include_endpoint=True)
++                        frame_ground_count += 1
++                        if len(frame_ground) < 3000:
++                            frame_ground.append((x, y, z))
++                elif self.obstacle_z_min <= height <= self.obstacle_z_max:
++                    endpoint = self.world_to_cell(x, y)
++                    if endpoint is not None:
++                        frame_free_updates += self.trace_free(ox, oy, x, y, include_endpoint=False)
++                        self.add_hit(endpoint[0], endpoint[1])
++                        frame_hit_updates += 1
++                        frame_obstacle_count += 1
++                        if len(frame_obstacles) < 3000:
++                            frame_obstacles.append((x, y, z))
++                    else:
++                        frame_ignored_count += 1
++                else:
++                    frame_ignored_count += 1
++        except Exception as exc:
++            self.last_error = str(exc)
++            self.get_logger().warn(f"projection failed: {exc}")
++            return
++        cleared = self.clear_footprint(ox, oy)
++        self.raytraced_frame_count += 1
++        self.self_filtered_point_count += frame_self_filtered
++        self.ground_point_count += frame_ground_count
++        self.obstacle_point_count += frame_obstacle_count
++        self.ignored_point_count += frame_ignored_count
++        self.raytrace_free_update_count += frame_free_updates
++        self.raytrace_hit_update_count += frame_hit_updates
++        self.footprint_cleared_cell_count += cleared
++        self.last_error = ""
++        self.write_metrics(stamp_sec, sync_error, frame_ground_count, frame_obstacle_count,
++                           frame_ignored_count, frame_self_filtered, frame_free_updates,
++                           frame_hit_updates, cleared)
++        header = Header()
++        header.stamp = msg.header.stamp
++        header.frame_id = self.map_frame
++        if frame_ground:
++            self.ground_pub.publish(point_cloud2.create_cloud(header, PC_FIELDS, frame_ground))
++        if frame_obstacles:
++            self.obstacle_pub.publish(point_cloud2.create_cloud(header, PC_FIELDS, frame_obstacles))
++        if self.last_publish_stamp_sec is None or stamp_sec - self.last_publish_stamp_sec >= self.publish_period_sec:
++            self.publish_map(msg.header.stamp)
++            self.last_publish_stamp_sec = stamp_sec
++
++    def world_to_cell(self, x: float, y: float) -> Optional[Tuple[int, int]]:
++        cx = int(math.floor((x - self.origin_x) / self.resolution))
++        cy = int(math.floor((y - self.origin_y) / self.resolution))
++        if 0 <= cx < self.width and 0 <= cy < self.height:
++            return cx, cy
++        return None
++
++    def add_miss(self, cx: int, cy: int) -> None:
++        if 0 <= cx < self.width and 0 <= cy < self.height:
++            self.miss[cy, cx] = min(32700, self.miss[cy, cx] + self.miss_increment)
++            if self.hit_decay_by_miss > 0 and self.hit[cy, cx] > 0:
++                self.hit[cy, cx] = max(0, self.hit[cy, cx] - self.hit_decay_by_miss)
++
++    def add_hit(self, cx: int, cy: int) -> None:
++        if 0 <= cx < self.width and 0 <= cy < self.height:
++            self.hit[cy, cx] = min(32700, self.hit[cy, cx] + self.hit_increment)
++
++    def trace_free(self, ox: float, oy: float, ex: float, ey: float, include_endpoint: bool) -> int:
++        start = self.world_to_cell(ox, oy)
++        end = self.world_to_cell(ex, ey)
++        if start is None or end is None:
++            return 0
++        cells = self.bresenham(start[0], start[1], end[0], end[1])
++        if not include_endpoint and cells:
++            cells = cells[:-1]
++        updates = 0
++        for cx, cy in cells:
++            self.add_miss(cx, cy)
++            updates += 1
++        return updates
++
++    def clear_footprint(self, ox: float, oy: float) -> int:
++        center = self.world_to_cell(ox, oy)
++        if center is None:
++            return 0
++        radius_cells = int(math.ceil(self.footprint_clear_radius / self.resolution))
++        cleared = 0
++        for dy in range(-radius_cells, radius_cells + 1):
++            for dx in range(-radius_cells, radius_cells + 1):
++                if math.hypot(dx * self.resolution, dy * self.resolution) <= self.footprint_clear_radius:
++                    cx = center[0] + dx
++                    cy = center[1] + dy
++                    if 0 <= cx < self.width and 0 <= cy < self.height:
++                        self.hit[cy, cx] = 0
++                        self.miss[cy, cx] = max(self.miss[cy, cx], self.minimum_observations)
++                        cleared += 1
++        return cleared
++
++    @staticmethod
++    def bresenham(x0: int, y0: int, x1: int, y1: int) -> List[Tuple[int, int]]:
++        points = []
++        dx = abs(x1 - x0)
++        dy = -abs(y1 - y0)
++        sx = 1 if x0 < x1 else -1
++        sy = 1 if y0 < y1 else -1
++        err = dx + dy
++        x, y = x0, y0
++        while True:
++            points.append((x, y))
++            if x == x1 and y == y1:
++                break
++            e2 = 2 * err
++            if e2 >= dy:
++                err += dy
++                x += sx
++            if e2 <= dx:
++                err += dx
++                y += sy
++        return points
++
++    def build_grid(self) -> List[int]:
++        observed_free = self.miss >= self.minimum_observations
++        observed_occ = self.hit >= self.minimum_observations
++        grid = np.full((self.height, self.width), -1, dtype=np.int8)
++        grid[observed_free] = 0
++        grid[observed_occ] = 100
++        return grid.reshape(-1).astype(int).tolist()
++
++    def publish_map(self, stamp) -> None:
++        msg = OccupancyGrid()
++        msg.header.stamp = stamp
++        msg.header.frame_id = self.map_frame
++        msg.info.map_load_time = stamp
++        msg.info.resolution = self.resolution
++        msg.info.width = self.width
++        msg.info.height = self.height
++        msg.info.origin.position.x = self.origin_x
++        msg.info.origin.position.y = self.origin_y
++        msg.info.origin.orientation.w = 1.0
++        msg.data = self.build_grid()
++        self.map_pub.publish(msg)
++        self.debug_map_pub.publish(msg)
++        self.publish_count += 1
++        self.publish_status(msg.header)
++
++    def publish_status(self, header: Header) -> None:
++        grid = np.asarray(self.build_grid(), dtype=np.int16)
++        total = max(1, grid.size)
++        sync_p95 = float(np.percentile(np.asarray(self.sync_errors), 95)) if self.sync_errors else math.nan
++        st = DiagnosticStatus()
++        st.name = "p12_ground_raytrace_projector"
++        st.level = DiagnosticStatus.OK if not self.last_error else DiagnosticStatus.WARN
++        st.message = "OK_RAYTRACE_INPUT_HEADER_TIME" if not self.last_error else self.last_error
++        values = {
++            "cloud_count": self.cloud_count,
++            "raytraced_frame_count": self.raytraced_frame_count,
++            "sync_drop_count": self.sync_drop_count,
++            "sync_error_p95_sec": f"{sync_p95:.6f}" if math.isfinite(sync_p95) else "NO_DATA",
++            "self_filtered_point_count": self.self_filtered_point_count,
++            "ground_point_count": self.ground_point_count,
++            "obstacle_point_count": self.obstacle_point_count,
++            "ignored_point_count": self.ignored_point_count,
++            "raytrace_free_update_count": self.raytrace_free_update_count,
++            "raytrace_hit_update_count": self.raytrace_hit_update_count,
++            "footprint_cleared_cell_count": self.footprint_cleared_cell_count,
++            "map_publish_count": self.publish_count,
++            "unknown_ratio": f"{float(np.count_nonzero(grid == -1)) / total:.6f}",
++            "free_ratio": f"{float(np.count_nonzero(grid == 0)) / total:.6f}",
++            "occupied_ratio": f"{float(np.count_nonzero(grid == 100)) / total:.6f}",
++            "timestamp_reverse_count": self.timestamp_reverse_count,
++        }
++        st.values = [KeyValue(key=k, value=str(v)) for k, v in values.items()]
++        da = DiagnosticArray()
++        da.header = header
++        da.status = [st]
++        self.status_pub.publish(da)
++
++    def write_metrics(self, stamp_sec, sync_error, ground, obstacle, ignored, self_filtered, free_updates, hit_updates, cleared) -> None:
++        if not self.metrics_writer:
++            return
++        self.metrics_writer.writerow([
++            self.cloud_count, f"{stamp_sec:.9f}", f"{sync_error:.9f}", ground, obstacle,
++            ignored, self_filtered, free_updates, hit_updates, cleared, self.publish_count,
++        ])
++        self.metrics_csv.flush()
++
++    def destroy_node(self) -> bool:
++        if self.latest_stamp is not None:
++            self.publish_map(self.latest_stamp)
++        if self.metrics_csv:
++            self.metrics_csv.flush()
++            self.metrics_csv.close()
++        return super().destroy_node()
++
++
++def main(args=None) -> None:
++    rclpy.init(args=args)
++    node = P12GroundRaytraceProjector()
++    try:
++        rclpy.spin(node)
++    finally:
++        node.destroy_node()
++        rclpy.shutdown()
+diff --git a/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_online_map_probe.py b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_online_map_probe.py
+new file mode 100644
+index 0000000..0598213
+--- /dev/null
++++ b/merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_online_map_probe.py
+@@ -0,0 +1,253 @@
++import csv
++import json
++import math
++from collections import deque
++from pathlib import Path
++from typing import List, Optional, Tuple
++
++import numpy as np
++import rclpy
++from nav_msgs.msg import OccupancyGrid, Odometry
++from rclpy.node import Node
++from rclpy.qos import DurabilityPolicy, HistoryPolicy, QoSProfile, ReliabilityPolicy
++
++
++def stamp_to_float(stamp) -> float:
++    return float(stamp.sec) + float(stamp.nanosec) * 1e-9
++
++
++class P12OnlineMapProbe(Node):
++    def __init__(self) -> None:
++        super().__init__("p12_online_map_probe")
++        self.map_topic = self.declare_parameter("map_topic", "/map").value
++        self.odom_topic = self.declare_parameter("odom_topic", "/ground/odom").value
++        self.footprint_radius = float(self.declare_parameter("footprint_radius", 0.30).value)
++        self.metrics_json = self.declare_parameter("metrics_json", "").value
++        self.pairs_csv = self.declare_parameter("pairs_csv", "").value
++        self.local_window_csv = self.declare_parameter("local_window_csv", "").value
++
++        self.odom_cache = deque(maxlen=2000)
++        self.map_count = 0
++        self.map_stamp_reverse_count = 0
++        self.last_map_stamp = None
++        self.pair_rows = []
++        self.latest_metrics = {}
++
++        qos = QoSProfile(
++            history=HistoryPolicy.KEEP_LAST,
++            depth=1,
++            reliability=ReliabilityPolicy.RELIABLE,
++            durability=DurabilityPolicy.TRANSIENT_LOCAL,
++        )
++        self.create_subscription(OccupancyGrid, self.map_topic, self.map_cb, qos)
++        self.create_subscription(Odometry, self.odom_topic, self.odom_cb, 50)
++        self.get_logger().info(f"P12 map probe: map={self.map_topic}, odom={self.odom_topic}")
++
++    def odom_cb(self, msg: Odometry) -> None:
++        s = stamp_to_float(msg.header.stamp)
++        p = msg.pose.pose.position
++        self.odom_cache.append((s, float(p.x), float(p.y), float(p.z)))
++
++    def map_cb(self, msg: OccupancyGrid) -> None:
++        stamp = stamp_to_float(msg.header.stamp)
++        if self.last_map_stamp is not None and stamp < self.last_map_stamp:
++            self.map_stamp_reverse_count += 1
++        self.last_map_stamp = stamp
++        self.map_count += 1
++        odom = self.nearest_not_later_odom(stamp)
++        if odom is None:
++            return
++        dt = stamp - odom[0]
++        metrics = self.analyze(msg, odom)
++        metrics.update({
++            "map_count": self.map_count,
++            "map_stamp_sec": stamp,
++            "odom_stamp_sec": odom[0],
++            "map_odom_time_error_sec": dt,
++            "map_stamp_reverse_count": self.map_stamp_reverse_count,
++        })
++        self.latest_metrics = metrics
++        self.pair_rows.append([
++            self.map_count, f"{stamp:.9f}", f"{odom[0]:.9f}", f"{dt:.9f}",
++            metrics.get("robot_x"), metrics.get("robot_y"), metrics.get("center_cell_state"),
++            metrics.get("footprint_0p30_state"), metrics.get("configuration_free_component_cells"),
++            metrics.get("configuration_free_component_area_m2"),
++        ])
++
++    def nearest_not_later_odom(self, stamp: float) -> Optional[Tuple[float, float, float, float]]:
++        candidates = [row for row in self.odom_cache if row[0] <= stamp]
++        if not candidates:
++            return None
++        return max(candidates, key=lambda row: row[0])
++
++    def world_to_cell(self, msg: OccupancyGrid, x: float, y: float) -> Optional[Tuple[int, int]]:
++        res = float(msg.info.resolution)
++        ox = float(msg.info.origin.position.x)
++        oy = float(msg.info.origin.position.y)
++        cx = int(math.floor((x - ox) / res))
++        cy = int(math.floor((y - oy) / res))
++        if 0 <= cx < msg.info.width and 0 <= cy < msg.info.height:
++            return cx, cy
++        return None
++
++    def analyze(self, msg: OccupancyGrid, odom: Tuple[float, float, float, float]) -> dict:
++        grid = np.asarray(msg.data, dtype=np.int16).reshape((msg.info.height, msg.info.width))
++        total = max(1, grid.size)
++        x, y = odom[1], odom[2]
++        center = self.world_to_cell(msg, x, y)
++        result = {
++            "robot_x": x,
++            "robot_y": y,
++            "resolution_m": float(msg.info.resolution),
++            "map_width": int(msg.info.width),
++            "map_height": int(msg.info.height),
++            "unknown_ratio": float(np.count_nonzero(grid == -1)) / total,
++            "free_ratio": float(np.count_nonzero(grid == 0)) / total,
++            "occupied_ratio": float(np.count_nonzero(grid > 50)) / total,
++            "center_cell_state": "OUTSIDE_MAP",
++            "footprint_0p30_state": "OUTSIDE_MAP",
++            "nearest_obstacle_distance_m": math.inf,
++            "nearest_unknown_distance_m": math.inf,
++            "nearest_valid_footprint_pose_distance_m": math.inf,
++            "configuration_free_component_cells": 0,
++            "configuration_free_component_area_m2": 0.0,
++            "configuration_free_component_diameter_m": 0.0,
++            "configuration_valid_goal_candidates": 0,
++            "frontier_cell_count": 0,
++        }
++        if center is None:
++            return result
++        cx, cy = center
++        result["center_cell_state"] = self.cell_state(grid[cy, cx])
++        for label, radius in [("0p15", 0.15), ("0p20", 0.20), ("0p25", 0.25), ("0p30", 0.30), ("0p35", 0.35)]:
++            result[f"footprint_{label}_state"] = self.footprint_state(grid, cx, cy, radius, msg.info.resolution)
++        occ_dist, unk_dist = self.nearest_distances(grid, cx, cy, msg.info.resolution)
++        result["nearest_obstacle_distance_m"] = occ_dist
++        result["nearest_unknown_distance_m"] = unk_dist
++        cspace = self.configuration_space(grid, self.footprint_radius, msg.info.resolution)
++        if cspace[cy, cx]:
++            comp = self.component(cspace, cx, cy)
++            ys, xs = np.where(comp)
++            cells = int(np.count_nonzero(comp))
++            result["configuration_free_component_cells"] = cells
++            result["configuration_free_component_area_m2"] = cells * msg.info.resolution * msg.info.resolution
++            if cells > 1:
++                result["configuration_free_component_diameter_m"] = float(
++                    math.hypot(xs.max() - xs.min(), ys.max() - ys.min()) * msg.info.resolution
++                )
++            result["configuration_valid_goal_candidates"] = int(np.count_nonzero(comp))
++        else:
++            nearest = self.nearest_valid_pose_distance(cspace, cx, cy, msg.info.resolution)
++            result["nearest_valid_footprint_pose_distance_m"] = nearest
++        result["frontier_cell_count"] = self.frontier_count(grid)
++        return result
++
++    @staticmethod
++    def cell_state(value: int) -> str:
++        if value < 0:
++            return "UNKNOWN"
++        if value > 50:
++            return "OCCUPIED"
++        return "FREE"
++
++    @staticmethod
++    def footprint_state(grid, cx: int, cy: int, radius: float, res: float) -> str:
++        r = int(math.ceil(radius / res))
++        unknown = False
++        for dy in range(-r, r + 1):
++            for dx in range(-r, r + 1):
++                if math.hypot(dx * res, dy * res) > radius:
++                    continue
++                x = cx + dx
++                y = cy + dy
++                if not (0 <= y < grid.shape[0] and 0 <= x < grid.shape[1]):
++                    return "OUTSIDE_MAP"
++                if grid[y, x] > 50:
++                    return "OCCUPIED"
++                if grid[y, x] < 0:
++                    unknown = True
++        return "UNKNOWN" if unknown else "FREE"
++
++    @staticmethod
++    def configuration_space(grid, radius: float, res: float):
++        blocked = grid != 0
++        r = int(math.ceil(radius / res))
++        inflated = blocked.copy()
++        ys, xs = np.where(blocked)
++        for y, x in zip(ys, xs):
++            y0 = max(0, y - r)
++            y1 = min(grid.shape[0], y + r + 1)
++            x0 = max(0, x - r)
++            x1 = min(grid.shape[1], x + r + 1)
++            for yy in range(y0, y1):
++                for xx in range(x0, x1):
++                    if math.hypot((xx - x) * res, (yy - y) * res) <= radius:
++                        inflated[yy, xx] = True
++        return ~inflated
++
++    @staticmethod
++    def component(mask, sx: int, sy: int):
++        comp = np.zeros_like(mask, dtype=bool)
++        stack = [(sx, sy)]
++        comp[sy, sx] = True
++        while stack:
++            x, y = stack.pop()
++            for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
++                if 0 <= ny < mask.shape[0] and 0 <= nx < mask.shape[1] and mask[ny, nx] and not comp[ny, nx]:
++                    comp[ny, nx] = True
++                    stack.append((nx, ny))
++        return comp
++
++    @staticmethod
++    def nearest_distances(grid, cx: int, cy: int, res: float):
++        yy, xx = np.indices(grid.shape)
++        dist = np.hypot((xx - cx) * res, (yy - cy) * res)
++        occ = dist[grid > 50]
++        unk = dist[grid < 0]
++        return (float(occ.min()) if occ.size else math.inf, float(unk.min()) if unk.size else math.inf)
++
++    @staticmethod
++    def nearest_valid_pose_distance(mask, cx: int, cy: int, res: float) -> float:
++        ys, xs = np.where(mask)
++        if xs.size == 0:
++            return math.inf
++        return float(np.hypot((xs - cx) * res, (ys - cy) * res).min())
++
++    @staticmethod
++    def frontier_count(grid) -> int:
++        count = 0
++        h, w = grid.shape
++        for y in range(1, h - 1):
++            for x in range(1, w - 1):
++                if grid[y, x] != 0:
++                    continue
++                if np.any(grid[y - 1:y + 2, x - 1:x + 2] < 0):
++                    count += 1
++        return count
++
++    def destroy_node(self) -> bool:
++        if self.metrics_json:
++            Path(self.metrics_json).parent.mkdir(parents=True, exist_ok=True)
++            with open(self.metrics_json, "w", encoding="utf-8") as f:
++                json.dump(self.latest_metrics, f, indent=2, sort_keys=True)
++        if self.pairs_csv:
++            Path(self.pairs_csv).parent.mkdir(parents=True, exist_ok=True)
++            with open(self.pairs_csv, "w", newline="", encoding="utf-8") as f:
++                writer = csv.writer(f)
++                writer.writerow([
++                    "map_index", "map_stamp_sec", "odom_stamp_sec", "map_minus_odom_sec",
++                    "robot_x", "robot_y", "center_cell_state", "footprint_0p30_state",
++                    "configuration_free_component_cells", "configuration_free_component_area_m2",
++                ])
++                writer.writerows(self.pair_rows)
++        return super().destroy_node()
++
++
++def main(args=None) -> None:
++    rclpy.init(args=args)
++    node = P12OnlineMapProbe()
++    try:
++        rclpy.spin(node)
++    finally:
++        node.destroy_node()
++        rclpy.shutdown()

@@ -1,0 +1,12 @@
+[WARN] [1783694026.307271699] []: Old-style arguments are deprecated; see --help for new-style arguments
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:33:46.307 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:33:46.307 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:33:46.308 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783694026.317767999] [static_transform_publisher_wBDZIGXqEpzvxXKq]: Spinning until stopped - publishing transform
+translation: ('0.004751', '-0.003968', '0.004391')
+rotation: ('0.000249', '-0.000216', '0.000081', '1.000000')
+from 'map' to 'base_link'

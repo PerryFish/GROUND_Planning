@@ -1,0 +1,20 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-11 14:46:19.546 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-11 14:46:19.546 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-11 14:46:19.546 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+Traceback (most recent call last):
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/merge_mapping_ws/install/p12_canonical_map_tools/lib/p12_canonical_map_tools/p12_ground_raytrace_projector", line 33, in <module>
+    sys.exit(load_entry_point('p12-canonical-map-tools', 'console_scripts', 'p12_ground_raytrace_projector')())
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/merge_mapping_ws/build/p12_canonical_map_tools/p12_canonical_map_tools/p12_ground_raytrace_projector.py", line 414, in main
+    node = P12GroundRaytraceProjector()
+  File "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/merge_mapping_ws/build/p12_canonical_map_tools/p12_canonical_map_tools/p12_ground_raytrace_projector.py", line 70, in __init__
+    self.declare_parameter("use_sim_time", True)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 367, in declare_parameter
+    return self.declare_parameters('', [args], ignore_override)[0]
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 489, in declare_parameters
+    raise ParameterAlreadyDeclaredException(parameters_already_declared)
+rclpy.exceptions.ParameterAlreadyDeclaredException: ('Parameter(s) already declared', ['use_sim_time'])
+[ros2run]: Process exited with failure 1

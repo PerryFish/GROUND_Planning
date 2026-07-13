@@ -1,0 +1,3 @@
+[INFO] [1783760226.072220401] [ground_tf_bridge_node]: ground_tf_bridge_node contract: input /aft_mapped_to_init; outputs /ground/odom, /odom; canonical TF bimodal/map -> ground/odom -> ground/base_link -> ground/base_footprint; compat TF map -> odom -> base_link -> base_footprint; publish_tf=True, publish_compat_frames=True, publish_canonical_frames=True
+[WARN] [1783760226.072668145] [ground_tf_bridge_node]: P1 bridge does not modify FAST-LIVO camera_init -> aft_mapped TF; it only publishes adapter TF.
+[WARN] [1783760226.073889619] [ground_tf_bridge_node]: No native odom received yet; bridge remains alive and publishes no dynamic odom TF

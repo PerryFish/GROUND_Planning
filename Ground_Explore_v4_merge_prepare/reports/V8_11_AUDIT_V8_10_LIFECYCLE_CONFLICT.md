@@ -1,0 +1,23 @@
+# V8.11 Audit V8.10 Lifecycle Conflict
+
+generated_at=2026-07-02T20:41:58+08:00
+
+V8_11_AUDIT_V8_10_LIFECYCLE_CONFLICT_SUMMARY
+root=/home/nuaa/ZHY/Ground_Explore_v4
+v8_10_stable_lock_pass=NO
+v8_10_map_odom_pass=NO
+v8_10_nav2_params_validation=UNKNOWN
+followpath_critics_loaded=NO
+no_critics_defined_seen=NO
+bt_navigator_active_transition_conflict=NO
+lifecycle_manager_failed_on_bt_navigator=NO
+checker_attempted_lifecycle_activation=NO
+controller_planner_inactive=NO
+bt_navigator_was_active=NO
+duplicate_nodes_warning=NO
+v8_10_manual_goal_pass=NO
+manual_explore_return_home_not_reached=YES
+single_lifecycle_owner_required=YES
+rviz_full_segfault=NO
+lightweight_rviz_started=NO
+v8_11_required=YES

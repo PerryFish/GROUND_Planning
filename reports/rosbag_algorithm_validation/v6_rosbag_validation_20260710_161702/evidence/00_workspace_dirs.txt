@@ -1,0 +1,5 @@
+./Ground_Explore_v4_merge_prepare/log
+./merge_mapping_ws/build
+./merge_mapping_ws/install
+./merge_mapping_ws/log
+./merge_mapping_ws/src

@@ -1,0 +1,22 @@
+{
+  "projection_reproducibility": "PASS",
+  "nav2_reproducibility": "PASS_WITH_WARNINGS",
+  "run1_nav2": {
+    "planner_valid_goal_count": 5,
+    "planner_success_count": 5,
+    "planner_success_rate": 1.0,
+    "planner_median_latency_sec": 0.00811004638671875,
+    "planner_collision_path_count": "INSUFFICIENT_EVIDENCE_PATH_POSES_NOT_RECORDED",
+    "planner_out_of_bounds_path_count": "INSUFFICIENT_EVIDENCE_PATH_POSES_NOT_RECORDED",
+    "planner_nonzero_cmd_vel_count": 0
+  },
+  "run2_nav2": {
+    "planner_valid_goal_count": 5,
+    "planner_success_count": 5,
+    "planner_success_rate": 1.0,
+    "planner_median_latency_sec": 0.00811004638671875,
+    "planner_collision_path_count": "INSUFFICIENT_EVIDENCE_PATH_POSES_NOT_RECORDED",
+    "planner_out_of_bounds_path_count": "INSUFFICIENT_EVIDENCE_PATH_POSES_NOT_RECORDED",
+    "planner_nonzero_cmd_vel_count": 0
+  }
+}

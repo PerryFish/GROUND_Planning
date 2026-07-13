@@ -1,0 +1,9 @@
+pid,started,cmdfile
+217285,1783760225,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/cmd_vel_monitor.cmd
+217287,1783760225,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/ground_tf_bridge.cmd
+217289,1783760225,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/p12_projector.cmd
+217291,1783760225,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/evidence_recorder.cmd
+217293,1783760225,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/bag_play.cmd
+217737,1783760235,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/planner_server.cmd
+218469,1783760252,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/explore_guard.cmd
+218487,1783760252,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/explore_lite.cmd

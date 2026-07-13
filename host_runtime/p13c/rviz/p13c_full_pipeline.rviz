@@ -1,0 +1,36 @@
+Panels:
+  - Class: rviz_common/Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Live Map
+      Topic:
+        Value: /map
+      Enabled: true
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Cloud Registered
+      Topic:
+        Value: /cloud_registered
+      Enabled: true
+    - Class: rviz_default_plugins/Path
+      Name: Explore Path
+      Topic:
+        Value: /p13c/explore/path
+      Enabled: true
+    - Class: rviz_default_plugins/Path
+      Name: Planner Paths
+      Topic:
+        Value: /p13c/planner_paths
+      Enabled: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Explore Frontiers
+      Topic:
+        Value: /p13c/explore/frontiers
+      Enabled: true
+  Enabled: true
+  Global Options:
+    Fixed Frame: map

@@ -1,0 +1,247 @@
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_real_data_nav2_planner_shadow.yaml
+# P5 reuses the P4 planner-only shadow profile while replacing synthetic input
+# with rosbag or external FAST-LIVO data. Physical footprint/inflation must be
+# restored before any real controller validation.
+planner_profile: p4_nav2_planner_only_shadow.yaml
+source_must_not_be_synthetic: true
+publish_cmd_vel: false
+start_controller: false
+start_bt_navigator: false
+
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_real_runtime_validation.yaml
+source_mode: none
+required_fast_livo_topics:
+  - /aft_mapped_to_init
+  - /cloud_registered
+  - /Laser_map
+  - /map_status
+optional_fast_livo_topics:
+  - /path
+  - /planning/esdf_map
+final_map_delivery_target: /bimodal/map_3d/pointcloud
+derived_2d_map_for_nav: /map
+synthetic_allowed_for_final_validation: false
+publish_cmd_vel: false
+
+merge_mapping_ws/src/merge_mapping_bringup/config/localization_status_monitor.yaml
+localization_status_monitor_node:
+  ros__parameters:
+    odom_timeout_sec: 1.0
+    max_linear_speed_mps: 3.0
+    max_pose_jump_m: 1.0
+    stable_dwell_sec: 2.0
+    publish_explore_resume: true
+    default_source: fast_livo
+merge_mapping_ws/src/merge_mapping_bringup/config/p2_runtime_validation.yaml
+p2_runtime_validation:
+  source_mode: synthetic
+  runtime_sec: 20
+  safety:
+    publish_cmd_vel: false
+    start_nav2: false
+    start_explore: false
+    start_rviz: false
+  required_fast_livo_inputs:
+    - /aft_mapped_to_init
+    - /cloud_registered
+    - /Laser_map
+    - /map_status
+  required_adapter_outputs:
+    - /bimodal/map_3d/local_registered
+    - /bimodal/map_3d/pointcloud
+    - /bimodal/map_3d/occupied
+    - /bimodal/map_3d/status
+    - /bimodal/localization/pose
+    - /ground/odom
+    - /odom
+    - /map
+    - /ground/map_2d
+    - /ground/projection_status
+    - /bimodal/localization/status
+    - /bimodal/localization/drift_warning
+    - /bimodal/localization/source
+merge_mapping_ws/src/merge_mapping_bringup/config/p4_nav2_planner_only_shadow.yaml
+planner_server:
+  ros__parameters:
+    use_sim_time: false
+    expected_planner_frequency: 1.0
+    costmap_update_timeout: 5.0
+    planner_plugins: ["GridBased"]
+    GridBased:
+      plugin: "nav2_navfn_planner/NavfnPlanner"
+      tolerance: 0.5
+      use_astar: false
+      allow_unknown: true
+
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      use_sim_time: false
+      global_frame: map
+      robot_base_frame: base_link
+      robot_radius: 0.01
+      update_frequency: 1.0
+      publish_frequency: 1.0
+      transform_tolerance: 1.0
+      resolution: 0.15
+      track_unknown_space: true
+      rolling_window: false
+      width: 50
+      height: 50
+      always_send_full_costmap: true
+      plugins: ["static_layer"]
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        enabled: true
+        map_topic: /map
+        subscribe_to_updates: false
+        map_subscribe_transient_local: false
+        transform_tolerance: 1.0
+        lethal_cost_threshold: 100
+        unknown_cost_value: -1
+        trinary_costmap: true
+      # P4 planner-only shadow profile intentionally disables inflation because
+      # the synthetic projection map has sparse raycast-free corridors. Real
+      # robot Nav2 profiles must restore the physical footprint and inflation.
+
+lifecycle_manager_planner:
+  ros__parameters:
+    use_sim_time: false
+    autostart: true
+    bond_timeout: 0.0
+    node_names: ["planner_server"]
+merge_mapping_ws/src/merge_mapping_bringup/config/ground_3d_projection.yaml
+ground_3d_projection_node:
+  ros__parameters:
+    map_frame: map
+    canonical_map_frame: bimodal/map
+    resolution: 0.15
+    width_m: 50.0
+    height_m: 50.0
+    origin_x: -25.0
+    origin_y: -25.0
+    robot_clear_radius: 0.45
+    raycast_max_range: 12.0
+    obstacle_z_min: 0.08
+    obstacle_z_max: 1.80
+    free_z_min: -0.20
+    free_z_max: 1.20
+    occupied_value: 100
+    free_value: 0
+    unknown_value: -1
+    publish_rate_hz: 1.0
+    enable_raycast_clearing: true
+    enable_robot_footprint_clearing: true
+merge_mapping_ws/src/merge_mapping_bringup/config/bimodal_map_interface.yaml
+map3d_adapter_node:
+  ros__parameters:
+    native_local_cloud_topic: /cloud_registered
+    native_global_cloud_topic: /Laser_map
+    native_odom_topic: /aft_mapped_to_init
+    native_path_topic: /path
+    native_map_status_topic: /map_status
+    native_esdf_topic: /planning/esdf_map
+    native_frame: camera_init
+    canonical_map_frame: bimodal/map
+    assume_native_frame_equals_canonical: true
+    enable_local_cloud_global_fallback: true
+    save_dir: /home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/merge_mapping_runtime/maps
+merge_mapping_ws/src/merge_mapping_bringup/config/ground_mapping_bridge.yaml
+ground_tf_bridge_node:
+  ros__parameters:
+    native_odom_topic: /aft_mapped_to_init
+    publish_ground_odom_topic: /ground/odom
+    publish_compat_odom_topic: /odom
+    canonical_map_frame: bimodal/map
+    ground_odom_frame: ground/odom
+    ground_base_frame: ground/base_link
+    ground_base_footprint_frame: ground/base_footprint
+    compat_map_frame: map
+    compat_odom_frame: odom
+    compat_base_frame: base_link
+    compat_base_footprint_frame: base_footprint
+    publish_compat_frames: true
+    publish_canonical_frames: true
+    publish_tf: true
+    identity_map_to_odom: true
+    base_to_footprint_zero_tf: true
+merge_mapping_ws/src/merge_mapping_bringup/config/p4_nav2_shadow.yaml
+# Placeholder for P4C/P4D full Nav2 shadow mode. P4B planner-only validation
+# uses p4_nav2_planner_only_shadow.yaml and does not start any controller.
+p4_nav2_shadow:
+  ros__parameters:
+    cmd_vel_topic: /cmd_vel_nav_shadow
+    publish_cmd_vel: false
+merge_mapping_ws/src/merge_mapping_bringup/config/p3_ground_explore_safety.yaml
+p3_ground_explore_readonly:
+  ros__parameters:
+    source_mode: synthetic
+    publish_cmd_vel: false
+    start_nav2_full_stack: false
+    final_map_delivery_target: /bimodal/map_3d/pointcloud
+    derived_2d_map_for_nav: /map
+    derived_2d_map_is_final_delivery: false
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_fast_livo_topic_contract.yaml
+inputs:
+  required:
+    /aft_mapped_to_init: nav_msgs/msg/Odometry
+    /cloud_registered: sensor_msgs/msg/PointCloud2
+    /Laser_map: sensor_msgs/msg/PointCloud2
+    /map_status: std_msgs/msg/Int32MultiArray
+  optional:
+    /path: nav_msgs/msg/Path
+    /planning/esdf_map: std_msgs/msg/Float32MultiArray
+outputs:
+  required:
+    /bimodal/map_3d/pointcloud: sensor_msgs/msg/PointCloud2
+    /ground/odom: nav_msgs/msg/Odometry
+    /odom: nav_msgs/msg/Odometry
+    /map: nav_msgs/msg/OccupancyGrid
+    /ground/map_2d: nav_msgs/msg/OccupancyGrid
+
+merge_mapping_ws/src/merge_mapping_bringup/config/p3_explore_lite_readonly.yaml
+explore_node:
+  ros__parameters:
+    use_sim_time: false
+    robot_base_frame: base_link
+    return_to_init: false
+    costmap_topic: /map
+    costmap_updates_topic: /map_updates
+    visualize: true
+    planner_frequency: 0.5
+    progress_timeout: 20.0
+    potential_scale: 1.0
+    orientation_scale: 0.0
+    gain_scale: 1.0
+    transform_tolerance: 1.0
+    min_frontier_size: 0.2
+merge_mapping_ws/src/merge_mapping_bringup/config/p3_nav2_shadow.yaml
+navigate_to_pose_shadow_server_node:
+  ros__parameters:
+    action_name: /navigate_to_pose
+    map_topic: /map
+    odom_topic: /odom
+    goal_log_topic: /p3/nav2_shadow/goal
+    goal_status_topic: /p3/nav2_shadow/status
+    goal_count_topic: /p3/nav2_shadow/goal_count
+    goal_log_file: /home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/merge_mapping_analysis/p3_ground_explore_readonly/logs/nav2_shadow_goals.jsonl
+    hold_active_sec: 2.0
+    auto_succeed: true
+    reject_occupied_goal: true
+    reject_out_of_map_goal: true
+merge_mapping_ws/src/merge_mapping_bringup/config/p4_cmd_vel_safety.yaml
+p4_cmd_vel_safety:
+  ros__parameters:
+    real_cmd_vel_topic: /cmd_vel
+    shadow_cmd_vel_topic: /cmd_vel_nav_shadow
+    allow_shadow_cmd_vel: true
+    allow_real_cmd_vel: false
+merge_mapping_ws/src/merge_mapping_bringup/config/p5_rosbag_remap.yaml
+remaps:
+  aft_mapped_to_init: /aft_mapped_to_init
+  cloud_registered: /cloud_registered
+  laser_map: /Laser_map
+  map_status: /map_status
+  path: /path
+  esdf_map: /planning/esdf_map
+

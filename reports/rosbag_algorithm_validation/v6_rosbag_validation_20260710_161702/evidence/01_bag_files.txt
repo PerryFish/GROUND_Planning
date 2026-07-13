@@ -1,0 +1,4 @@
+bag_dir_exists=YES
+metadata.yaml	4009 bytes
+rosbag2_2026_06_26-11_03_11_0.db3	29682561024 bytes
+28G	/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11

@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+import argparse, json, math, sys, time
+
+def q_to_rpy(q):
+    x,y,z,w=float(q.x),float(q.y),float(q.z),float(q.w)
+    r=math.atan2(2*(w*x+y*z),1-2*(x*x+y*y))
+    s=max(-1.0,min(1.0,2*(w*y-z*x)))
+    p=math.asin(s)
+    yy=math.atan2(2*(w*z+x*y),1-2*(y*y+z*z))
+    return math.degrees(r),math.degrees(p),math.degrees(yy)
+
+def write(args,data):
+    with open(args.output_json,"w",encoding="utf-8") as f: f.write(json.dumps(data,indent=2,sort_keys=True)+"\n")
+    with open(args.output_md,"w",encoding="utf-8") as f:
+        f.write("# TF Sanity V8.3\n\n")
+        f.write(json.dumps(data,indent=2,sort_keys=True))
+        f.write("\n")
+    print(json.dumps(data,sort_keys=True))
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--check",action="append",default=[])
+    ap.add_argument("--duration-sec",type=float,default=20)
+    ap.add_argument("--min-success-count",type=int,default=3)
+    ap.add_argument("--max-z-abs",type=float,default=0.25)
+    ap.add_argument("--max-roll-abs-deg",type=float,default=5)
+    ap.add_argument("--max-pitch-abs-deg",type=float,default=5)
+    ap.add_argument("--max-xy-abs",type=float,default=20)
+    ap.add_argument("--output-json",required=True)
+    ap.add_argument("--output-md",required=True)
+    args=ap.parse_args()
+    checks=args.check or ["map:odom"]
+    try:
+        import rclpy
+        from rclpy.node import Node
+        from rclpy.duration import Duration
+        from rclpy.time import Time
+        import tf2_ros
+    except Exception as e:
+        write(args,{"overall_status":"FAIL","reason":"IMPORT_FAILED:%s"%e,"checks":{}})
+        return 2
+    class N(Node):
+        def __init__(self):
+            super().__init__("ground_explore_v8_3_tf_sanity")
+            self.buf=tf2_ros.Buffer()
+            self.lst=tf2_ros.TransformListener(self.buf,self)
+    rclpy.init(args=None)
+    node=N()
+    samples={c:[] for c in checks}
+    end=time.time()+args.duration_sec
+    while time.time()<end:
+        rclpy.spin_once(node,timeout_sec=0.1)
+        for c in checks:
+            parent,child=c.split(":",1)
+            try:
+                tf=node.buf.lookup_transform(parent,child,Time(),timeout=Duration(seconds=0.2))
+                t=tf.transform.translation
+                r,p,y=q_to_rpy(tf.transform.rotation)
+                samples[c].append({"x":float(t.x),"y":float(t.y),"z":float(t.z),"roll_deg":r,"pitch_deg":p,"yaw_deg":y})
+            except Exception:
+                pass
+        if all(len(samples[c])>=args.min_success_count for c in checks):
+            break
+    out={}
+    overall="PASS"
+    for c,arr in samples.items():
+        if len(arr)<args.min_success_count:
+            out[c]={"status":"FAIL","sample_count":len(arr),"reason":"INSUFFICIENT_SAMPLES"}
+            overall="FAIL"; continue
+        latest=arr[-1]
+        sane=abs(latest["x"])<=args.max_xy_abs and abs(latest["y"])<=args.max_xy_abs and abs(latest["z"])<=args.max_z_abs and abs(latest["roll_deg"])<=args.max_roll_abs_deg and abs(latest["pitch_deg"])<=args.max_pitch_abs_deg
+        out[c]={**latest,"status":"PASS" if sane else "FAIL","sample_count":len(arr)}
+        if not sane: overall="FAIL"
+    data={"overall_status":overall,"checks":out}
+    write(args,data)
+    node.destroy_node(); rclpy.shutdown()
+    return 0 if overall=="PASS" else 10
+
+if __name__=="__main__":
+    try: sys.exit(main())
+    except SystemExit: raise
+    except Exception as e:
+        class A: pass
+        a=A(); a.output_json="/tmp/tf_sanity_v8_3_error.json"; a.output_md="/tmp/tf_sanity_v8_3_error.md"
+        if "--output-json" in sys.argv: a.output_json=sys.argv[sys.argv.index("--output-json")+1]
+        if "--output-md" in sys.argv: a.output_md=sys.argv[sys.argv.index("--output-md")+1]
+        write(a,{"overall_status":"FAIL","reason":"UNHANDLED_ERROR:%s"%e,"checks":{}})
+        sys.exit(2)

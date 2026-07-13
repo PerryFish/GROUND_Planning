@@ -1,0 +1,36 @@
+bag_profile: fuel_planner_20260604_155925_map_cloud_odom_partial
+bag_path: /home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_155925
+qualification: PARTIAL
+pointcloud_topic: /mapping/global_cloud
+pointcloud_type: sensor_msgs/msg/PointCloud2
+pointcloud_classification: REGISTERED_FRAME_CLOUD
+odom_topic: /state_estimation
+pose_topic: NONE
+tf_topic: NONE
+tf_static_topic: NONE
+target_frame: map
+odom_frame: map
+base_frame: base_link
+sensor_frame: NONE_REGISTERED_MAP_FRAME_CLOUD
+pointcloud_remap: /mapping/global_cloud:=/bimodal/real/points
+odom_remap: /state_estimation:=/bimodal/real/odom
+pose_adapter_required: false
+tf_adapter_required: true
+static_extrinsic_required: false
+static_extrinsic_source: NOT_REQUIRED_FOR_REGISTERED_FRAME_CLOUD_BUT_REQUIRED_FOR_RAW_CHAIN
+sensor_extrinsic_available: false
+raw_sensor_chain_validation: BLOCKED
+use_sim_time: true
+expected_duration_sec: 11.700
+pointcloud_rate_hz: 1.966
+odom_rate_hz: 20.001
+known_limitations:
+  - no /tf in bag
+  - no /tf_static in bag
+  - no raw lidar pointcloud
+  - no sensor extrinsic
+  - duration below 180 seconds
+  - pointcloud rate below 5 Hz
+  - movement below 10 m
+  - turning not observed
+  - odometry covariance and twist are zero/empty

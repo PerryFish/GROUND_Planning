@@ -1,0 +1,33 @@
+SIGNAL role=rviz signal=INT pid=1710198 depth=0 pgid=1706852
+SIGNAL role=rviz signal=INT pid=1710197 depth=1 pgid=1706852
+CLEAN_EXIT role=rviz signal=INT
+SIGNAL role=explore_lite signal=INT pid=1712416 depth=0 pgid=1706852
+SIGNAL role=explore_lite signal=INT pid=1712409 depth=1 pgid=1706852
+SIGNAL role=explore_lite signal=INT pid=1712407 depth=2 pgid=1706852
+CLEAN_EXIT role=explore_lite signal=INT
+SIGNAL role=explore_goal_guard signal=INT pid=1712068 depth=0 pgid=1706852
+SIGNAL role=explore_goal_guard signal=INT pid=1712066 depth=1 pgid=1706852
+CLEAN_EXIT role=explore_goal_guard signal=INT
+SIGNAL role=planner_server signal=INT pid=1710628 depth=0 pgid=1706852
+SIGNAL role=planner_server signal=INT pid=1710621 depth=1 pgid=1706852
+SIGNAL role=planner_server signal=INT pid=1710619 depth=2 pgid=1706852
+CLEAN_EXIT role=planner_server signal=INT
+SIGNAL role=bag_play signal=INT pid=1709973 depth=0 pgid=1706852
+SIGNAL role=bag_play signal=INT pid=1709971 depth=1 pgid=1706852
+CLEAN_EXIT role=bag_play signal=INT
+SIGNAL role=bag_record signal=INT pid=1709782 depth=0 pgid=1706852
+SIGNAL role=bag_record signal=INT pid=1709780 depth=1 pgid=1706852
+CLEAN_EXIT role=bag_record signal=INT
+SIGNAL role=raytrace_projector signal=INT pid=1709550 depth=0 pgid=1706852
+SIGNAL role=raytrace_projector signal=INT pid=1709542 depth=1 pgid=1706852
+SIGNAL role=raytrace_projector signal=INT pid=1709540 depth=2 pgid=1706852
+CLEAN_EXIT role=raytrace_projector signal=INT
+SIGNAL role=planar_tf_bridge signal=INT pid=1709311 depth=0 pgid=1706852
+SIGNAL role=planar_tf_bridge signal=INT pid=1709309 depth=1 pgid=1706852
+CLEAN_EXIT role=planar_tf_bridge signal=INT
+SIGNAL role=runtime_monitor signal=INT pid=1708865 depth=0 pgid=1706852
+SIGNAL role=runtime_monitor signal=INT pid=1708863 depth=1 pgid=1706852
+CLEAN_EXIT role=runtime_monitor signal=INT
+SIGNAL role=cmd_vel_monitor signal=INT pid=1709066 depth=0 pgid=1706852
+SIGNAL role=cmd_vel_monitor signal=INT pid=1709064 depth=1 pgid=1706852
+CLEAN_EXIT role=cmd_vel_monitor signal=INT

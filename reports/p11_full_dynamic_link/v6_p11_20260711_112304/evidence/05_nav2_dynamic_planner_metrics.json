@@ -1,0 +1,25 @@
+{
+  "canonical_map_topic": "/map",
+  "canonical_map_source": "adapter_online_ground_3d_projection_from_accumulated_Laser_map",
+  "map_resolution_m": 0.15000000596046448,
+  "map_width": 333,
+  "map_height": 333,
+  "map_unknown_ratio": 0.8821884948011074,
+  "map_free_ratio": 0.048949850751652556,
+  "map_occupied_ratio": 0.06886165444724003,
+  "robot_free_component_cells": 4675,
+  "robot_free_component_area_m2": 105.1875083595516,
+  "frontier_cell_count": 772,
+  "footprint_radius_m": 0.3,
+  "valid_goal_count": 14,
+  "success_count": 1,
+  "success_rate": 0.07142857142857142,
+  "collision_path_count": 1,
+  "unknown_path_count": 0,
+  "out_of_bounds_path_count": 0,
+  "robot_pose": {
+    "x": -0.7075088812051149,
+    "y": 1.636797372209428,
+    "yaw": 0.776428684606197
+  }
+}

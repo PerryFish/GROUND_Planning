@@ -1,0 +1,19 @@
+{
+  "checker_insufficient_evidence_count": 3,
+  "exception_count": 0,
+  "forwarded_collision_path_count": 0,
+  "forwarded_goal_count": 3,
+  "forwarded_occupied_count": 0,
+  "forwarded_out_of_bounds_count": 0,
+  "forwarded_plannable_ratio": 1.0,
+  "forwarded_unknown_count": 0,
+  "goal_rejected_count": 0,
+  "goal_relocated_count": 3,
+  "guard_received_goal_count": 4,
+  "median_goal_hold_time_sec": 5.010218858718872,
+  "planner_call_count": 3,
+  "planner_failure_count": 0,
+  "planner_success_count": 3,
+  "raw_distinct_goal_count": 4,
+  "raw_goal_count": 4
+}

@@ -1,0 +1,1 @@
+ros2 run nav2_planner planner_server --ros-args --params-file /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13b_smoke_20260711_180504/config/p13_nav2_safe_planner_params.yaml 

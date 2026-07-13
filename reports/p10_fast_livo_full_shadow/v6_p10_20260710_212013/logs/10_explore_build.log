@@ -1,0 +1,299 @@
+Starting >>> explore_lite_msgs
+-- The C compiler identification is GNU 11.4.0
+[Processing: explore_lite_msgs]
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/build/explore_lite_msgs
+[  3%] Generating C code for ROS interfaces
+[  6%] Generating C++ code for ROS interfaces
+[  6%] Built target ament_cmake_python_symlink_explore_lite_msgs
+[  6%] Built target explore_lite_msgs__cpp
+[  9%] Building C object CMakeFiles/explore_lite_msgs__rosidl_generator_c.dir/rosidl_generator_c/explore_lite_msgs/msg/detail/explore_status__functions.c.o
+[ 12%] Generating C++ introspection for ROS interfaces
+[ 16%] Generating C++ type support for eProsima Fast-RTPS
+[ 19%] Generating C++ type support dispatch for ROS interfaces
+running egg_info
+creating explore_lite_msgs.egg-info
+writing explore_lite_msgs.egg-info/PKG-INFO
+writing dependency_links to explore_lite_msgs.egg-info/dependency_links.txt
+writing top-level names to explore_lite_msgs.egg-info/top_level.txt
+writing manifest file 'explore_lite_msgs.egg-info/SOURCES.txt'
+reading manifest file 'explore_lite_msgs.egg-info/SOURCES.txt'
+writing manifest file 'explore_lite_msgs.egg-info/SOURCES.txt'
+[ 22%] Linking C shared library libexplore_lite_msgs__rosidl_generator_c.so
+[ 22%] Built target ament_cmake_python_build_explore_lite_msgs_egg
+[ 25%] Building CXX object CMakeFiles/explore_lite_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/explore_lite_msgs/msg/detail/explore_status__type_support.cpp.o
+[ 29%] Building CXX object CMakeFiles/explore_lite_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/explore_lite_msgs/msg/detail/dds_fastrtps/explore_status__type_support.cpp.o
+[ 32%] Building CXX object CMakeFiles/explore_lite_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/explore_lite_msgs/msg/explore_status__type_support.cpp.o
+[ 32%] Built target explore_lite_msgs__rosidl_generator_c
+[ 35%] Generating C type support for eProsima Fast-RTPS
+[ 38%] Generating C type support dispatch for ROS interfaces
+[ 41%] Generating C introspection for ROS interfaces
+[ 45%] Linking CXX shared library libexplore_lite_msgs__rosidl_typesupport_cpp.so
+[ 45%] Built target explore_lite_msgs__rosidl_typesupport_cpp
+[ 48%] Linking CXX shared library libexplore_lite_msgs__rosidl_typesupport_introspection_cpp.so
+[ 51%] Linking CXX shared library libexplore_lite_msgs__rosidl_typesupport_fastrtps_cpp.so
+[ 51%] Built target explore_lite_msgs__rosidl_typesupport_introspection_cpp
+[ 51%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_cpp
+[ 54%] Building CXX object CMakeFiles/explore_lite_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/explore_lite_msgs/msg/explore_status__type_support.cpp.o
+[ 58%] Building CXX object CMakeFiles/explore_lite_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/explore_lite_msgs/msg/detail/explore_status__type_support_c.cpp.o
+[ 61%] Linking CXX shared library libexplore_lite_msgs__rosidl_typesupport_c.so
+[ 64%] Building C object CMakeFiles/explore_lite_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/explore_lite_msgs/msg/detail/explore_status__type_support.c.o
+[ 67%] Built target explore_lite_msgs__rosidl_typesupport_c
+[ 67%] Linking C shared library libexplore_lite_msgs__rosidl_typesupport_introspection_c.so
+[ 67%] Built target explore_lite_msgs__rosidl_typesupport_introspection_c
+[ 70%] Linking CXX shared library libexplore_lite_msgs__rosidl_typesupport_fastrtps_c.so
+[ 70%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_c
+[ 70%] Built target explore_lite_msgs
+[ 74%] Generating Python code for ROS interfaces
+[ 74%] Built target explore_lite_msgs__py
+[ 77%] Building C object CMakeFiles/explore_lite_msgs__rosidl_generator_py.dir/rosidl_generator_py/explore_lite_msgs/msg/_explore_status_s.c.o
+[ 80%] Linking C shared library rosidl_generator_py/explore_lite_msgs/libexplore_lite_msgs__rosidl_generator_py.so
+[ 80%] Built target explore_lite_msgs__rosidl_generator_py
+[ 83%] Building C object CMakeFiles/explore_lite_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_c.c.o
+[ 87%] Building C object CMakeFiles/explore_lite_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 90%] Building C object CMakeFiles/explore_lite_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 93%] Linking C shared library rosidl_generator_py/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[ 96%] Linking C shared library rosidl_generator_py/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[100%] Linking C shared library rosidl_generator_py/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[100%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target explore_lite_msgs__rosidl_typesupport_introspection_c__pyext
+[100%] Built target explore_lite_msgs__rosidl_typesupport_c__pyext
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/ament_index/resource_index/rosidl_interfaces/explore_lite_msgs
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__functions.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/library_path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/library_path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__builder.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__traits.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/pythonpath.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/pythonpath.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs-1.0.0-py3.10.egg-info/top_level.txt
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/__init__.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/libexplore_lite_msgs__rosidl_generator_py.so
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/msg/__init__.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/msg/_explore_status.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/msg/_explore_status_s.c
+-- Up-to-date symlink: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/msg/ExploreStatus.idl
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/msg/ExploreStatus.msg
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/ament_index/resource_index/package_run_dependencies/explore_lite_msgs
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/ament_index/resource_index/parent_prefix_path/explore_lite_msgs
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/ament_prefix_path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/ament_prefix_path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.bash
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.zsh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/ament_index/resource_index/packages/explore_lite_msgs
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgsConfig.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgsConfig-version.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.xml
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_generator_c.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_generator_c.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_c.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_c.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_cpp.so" to ""
+Listing '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs'...
+Compiling '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/__init__.py'...
+Listing '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/msg'...
+Compiling '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/msg/__init__.py'...
+Compiling '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/local/lib/python3.10/dist-packages/explore_lite_msgs/msg/_explore_status.py'...
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_generator_py.so
+-- Set runtime path of "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_generator_py.so" to ""
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_cExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_cppExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_pyExport.cmake
+-- Installing: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_pyExport-noconfig.cmake
+[Processing: explore_lite_msgs]
+Finished <<< explore_lite_msgs [1min 0s]
+Starting >>> explore_lite
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- BuilD for ROS2: humble
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+-- Found map_msgs: 2.1.0 (/opt/ros/humble/share/map_msgs/cmake)
+-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+-- Found nav2_costmap_2d: 1.1.20 (/opt/ros/humble/share/nav2_costmap_2d/cmake)
+-- Found explore_lite_msgs: 1.0.0 (/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/src/m-explore-ros2/explore/include;$<BUILD_INTERFACE:/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/src/m-explore-ros2/explore/include>
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/build/explore_lite
+[ 10%] Building CXX object CMakeFiles/explore.dir/src/explore.cpp.o
+[ 20%] Building CXX object CMakeFiles/explore.dir/src/costmap_client.cpp.o
+[ 30%] Building CXX object CMakeFiles/explore.dir/src/frontier_search.cpp.o
+[ 40%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 50%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 60%] Linking CXX static library libgtest_main.a
+[ 60%] Built target gtest_main
+[ 70%] Linking CXX static library libgtest.a
+[ 70%] Built target gtest
+[ 80%] Building CXX object CMakeFiles/test_explore.dir/test/test_explore.cpp.o
+[ 90%] Linking CXX executable test_explore
+[ 90%] Built target test_explore
+[100%] Linking CXX executable explore
+[100%] Built target explore
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/include/explore//costmap_client.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/include/explore//costmap_tools.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/include/explore//explore.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/include/explore//frontier_search.h
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/config/params.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/config/params_costmap.yaml
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/launch/explore.launch.py
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/lib/explore_lite/explore
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/ament_index/resource_index/package_run_dependencies/explore_lite
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/ament_index/resource_index/parent_prefix_path/explore_lite
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/environment/path.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/environment/path.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/local_setup.bash
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/local_setup.sh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/local_setup.zsh
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/local_setup.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/package.dsv
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/ament_index/resource_index/packages/explore_lite
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig-version.cmake
+-- Symlinking: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/p10_explore_ws/install/explore_lite/share/explore_lite/package.xml
+Finished <<< explore_lite [19.2s]
+
+Summary: 2 packages finished [1min 20s]

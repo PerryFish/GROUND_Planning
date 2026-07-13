@@ -1,0 +1,7 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.253s
+
+OK
+TEST_NODE_INIT_WITH_USE_SIM_TIME_OVERRIDE=PASS
+TEST_NO_DUPLICATE_PARAMETER_EXCEPTION=PASS

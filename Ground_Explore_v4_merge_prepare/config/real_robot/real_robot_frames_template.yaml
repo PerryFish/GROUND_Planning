@@ -1,0 +1,27 @@
+frames:
+  map: "map"
+  odom: "odom"
+  base_link: "base_link"
+  base_footprint: "base_footprint"
+  laser: "laser"
+  imu: "imu_link"
+
+required_tf:
+  - parent: "map"
+    child: "odom"
+    provider: "slam_toolbox_or_localization"
+  - parent: "odom"
+    child: "base_link_or_base_footprint"
+    provider: "base_driver_or_robot_localization"
+  - parent: "base_link"
+    child: "laser"
+    provider: "robot_state_publisher_or_static_tf"
+  - parent: "base_link"
+    child: "imu_link"
+    provider: "robot_state_publisher_or_static_tf_optional"
+
+validation:
+  require_odom_to_base: true
+  require_base_to_laser: true
+  require_tf_rate_check: true
+  max_tf_age_sec: 0.5

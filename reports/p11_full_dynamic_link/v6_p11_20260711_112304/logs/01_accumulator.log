@@ -1,0 +1,9 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-11 11:42:18.967 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-11 11:42:18.967 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-11 11:42:18.967 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783741339.014086861] [p11_registered_cloud_accumulator]: P11 accumulator: input=/cloud_registered, output=/validation/fast_livo/laser_map, contract=/Laser_map, voxel=0.15, max_range=120.0, max_voxels=800000
+[INFO] [1783742194.719340721] [p11_registered_cloud_accumulator]: saved final PCD: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p11_full_dynamic_link/v6_p11_20260711_112304/evidence/01_final_laser_map_0p5.pcd points=463145

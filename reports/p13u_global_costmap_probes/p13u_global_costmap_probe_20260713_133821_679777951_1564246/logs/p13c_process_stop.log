@@ -1,0 +1,17 @@
+SIGNAL role=planner_server signal=INT pid=1567093 depth=0 pgid=1564244
+SIGNAL role=planner_server signal=INT pid=1567085 depth=1 pgid=1564244
+SIGNAL role=planner_server signal=INT pid=1567083 depth=2 pgid=1564244
+CLEAN_EXIT role=planner_server signal=INT
+SIGNAL role=bag_play signal=INT pid=1566655 depth=0 pgid=1564244
+SIGNAL role=bag_play signal=INT pid=1566653 depth=1 pgid=1564244
+CLEAN_EXIT role=bag_play signal=INT
+SIGNAL role=raytrace_projector signal=INT pid=1566467 depth=0 pgid=1564244
+SIGNAL role=raytrace_projector signal=INT pid=1566455 depth=1 pgid=1564244
+SIGNAL role=raytrace_projector signal=INT pid=1566453 depth=2 pgid=1564244
+CLEAN_EXIT role=raytrace_projector signal=INT
+SIGNAL role=planar_tf_bridge signal=INT pid=1566256 depth=0 pgid=1564244
+SIGNAL role=planar_tf_bridge signal=INT pid=1566254 depth=1 pgid=1564244
+CLEAN_EXIT role=planar_tf_bridge signal=INT
+SIGNAL role=cmd_vel_monitor signal=INT pid=1566079 depth=0 pgid=1564244
+SIGNAL role=cmd_vel_monitor signal=INT pid=1566077 depth=1 pgid=1564244
+CLEAN_EXIT role=cmd_vel_monitor signal=INT

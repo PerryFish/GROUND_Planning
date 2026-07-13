@@ -1,0 +1,8 @@
+wall_time,stage,result,pid,detail,log_path
+"2026-07-12T15:16:52,390495900+08:00","STARTING_CMD_VEL_MONITOR","DRY_RUN","","no process started",""
+"2026-07-12T15:16:52,393189471+08:00","STARTING_TF_BRIDGE","DRY_RUN","","no process started",""
+"2026-07-12T15:16:52,396589223+08:00","STARTING_PROJECTOR","DRY_RUN","","no process started",""
+"2026-07-12T15:16:52,400142130+08:00","STARTING_BAG_PLAY","DRY_RUN","","no process started",""
+"2026-07-12T15:16:52,403543532+08:00","STARTING_PLANNER","DRY_RUN","","no process started",""
+"2026-07-12T15:16:52,406936360+08:00","STARTING_GUARD","DRY_RUN","","no process started",""
+"2026-07-12T15:16:52,410418572+08:00","STARTING_EXPLORE","DRY_RUN","","no process started",""

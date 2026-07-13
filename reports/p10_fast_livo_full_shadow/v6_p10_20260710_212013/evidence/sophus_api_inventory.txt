@@ -1,0 +1,100 @@
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:69:  // Covariance/Information matrix (6x6 for SE3)
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:88:inline Eigen::Matrix<double, 6, 1> LoopClosureErrorVector(const g2o::SE3Quat& measurement,
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:89:                                                         const g2o::SE3Quat& computed)
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:92:    const g2o::SE3Quat se3_error = measurement.inverse() * computed;
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:99:// Custom edge for loop closure constraints between two SE3Expmap poses.
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:101:class EdgeLoopClosure : public g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:113:        const g2o::VertexSE3Expmap* v_from = static_cast<const g2o::VertexSE3Expmap*>(_vertices[0]);
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:114:        const g2o::VertexSE3Expmap* v_to = static_cast<const g2o::VertexSE3Expmap*>(_vertices[1]);
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:116:        const g2o::SE3Quat T_from = v_from->estimate();
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:117:        const g2o::SE3Quat T_to = v_to->estimate();
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:118:        const g2o::SE3Quat se3_computed = T_from.inverse() * T_to;
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:125:        g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>::linearizeOplus();
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:130:// VertexPose rather than g2o::VertexSE3Expmap.
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:131:class EdgeLoopClosurePose : public g2o::BaseBinaryEdge<6, g2o::SE3Quat, VertexPose, VertexPose>
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:148:        const g2o::SE3Quat T_from(pose_from.Rwb, pose_from.twb);
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:149:        const g2o::SE3Quat T_to(pose_to.Rwb, pose_to.twb);
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:150:        const g2o::SE3Quat se3_computed = T_from.inverse() * T_to;
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:156:        g2o::BaseBinaryEdge<6, g2o::SE3Quat, VertexPose, VertexPose>::linearizeOplus();
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:286:   * @param bFixScale Whether to use SE3 (true) or Sim3 (false)
+fast_livo_reprocess_ws/src/fast_livo/include/LoopClosureOptimizer.h:309:   * @return 6x6 information matrix (SE3)
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:9: * - Math utilities for SO3 operations
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:53:// SO3 Math Utilities
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:56:/// Exponential map from so3 to SO3 (Rodrigues formula)
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:57:Eigen::Matrix3d ExpSO3(const double x, const double y, const double z);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:58:Eigen::Matrix3d ExpSO3(const Eigen::Vector3d& w);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:60:/// Logarithm map from SO3 to so3
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:61:Eigen::Vector3d LogSO3(const Eigen::Matrix3d& R);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:63:/// Right Jacobian of SO3 (for linearization)
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:64:Eigen::Matrix3d RightJacobianSO3(const Eigen::Vector3d& v);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:65:Eigen::Matrix3d RightJacobianSO3(const double x, const double y, const double z);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:67:/// Inverse Right Jacobian of SO3
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:68:Eigen::Matrix3d InverseRightJacobianSO3(const Eigen::Vector3d& v);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:69:Eigen::Matrix3d InverseRightJacobianSO3(const double x, const double y, const double z);
+fast_livo_reprocess_ws/src/fast_livo/include/G2oTypes_Core.h:130: * - Rotation: 3D tangent space (exponential map to SO3)
+fast_livo_reprocess_ws/src/fast_livo/include/utils/so3_math.h:1:#ifndef SO3_MATH_H
+fast_livo_reprocess_ws/src/fast_livo/include/utils/so3_math.h:2:#define SO3_MATH_H
+fast_livo_reprocess_ws/src/fast_livo/include/common_lib.h:22:#include <sophus/se3.hpp>
+fast_livo_reprocess_ws/src/fast_livo/include/vio_7.1.h:216:  void getWarpMatrixAffine(const vk::AbstractCamera &cam, const Vector2d &px_ref, const Vector3d &f_ref, const double depth_ref, const Sophus::SE3d &T_cur_ref,
+fast_livo_reprocess_ws/src/fast_livo/include/vio_7.1.h:220:                                     const V3D &xyz_ref, const V3D &normal_ref, const Sophus::SE3d &T_cur_ref, const int level_ref, Matrix2d &A_cur_ref);
+fast_livo_reprocess_ws/src/fast_livo/include/vio.h:217:  void getWarpMatrixAffine(const vk::AbstractCamera &cam, const Vector2d &px_ref, const Vector3d &f_ref, const double depth_ref, const Sophus::SE3d &T_cur_ref,
+fast_livo_reprocess_ws/src/fast_livo/include/vio.h:221:                                     const V3D &xyz_ref, const V3D &normal_ref, const Sophus::SE3d &T_cur_ref, const int level_ref, Matrix2d &A_cur_ref);
+fast_livo_reprocess_ws/src/fast_livo/include/BasicEdges.h:121:        _error.head<3>() = LogSO3(R_meas.transpose() * R_pred);
+fast_livo_reprocess_ws/src/fast_livo/include/frame.h:34:  Sophus::SE3d T_f_w_;       //!< Transform (f)rame from (w)orld.
+fast_livo_reprocess_ws/src/fast_livo/include/frame.h:35:  Sophus::SE3d T_f_w_prior_; //!< Transform (f)rame from (w)orld provided by the IMU prior.
+fast_livo_reprocess_ws/src/fast_livo/include/feature.h:36:  Sophus::SE3d T_f_w_;           //!< Pose of the frame where the patch feature was extracted.
+fast_livo_reprocess_ws/src/fast_livo/include/feature.h:42:  Feature(VisualPoint *_point, float *_patch, const Vector2d &_px, const Vector3d &_f, const Sophus::SE3d &_T_f_w, int _level)
+fast_livo_reprocess_ws/src/fast_livo/CMakeLists.txt:95:if(TARGET Sophus::Sophus)
+fast_livo_reprocess_ws/src/fast_livo/CMakeLists.txt:96:  list(APPEND Sophus_TARGETS Sophus::Sophus)
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:393:                                                  const Sophus::SE3d &T_cur_ref, const int level_ref, Matrix2d &A_cur_ref)
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:416:                                        const Sophus::SE3d &T_cur_ref, const int level_ref, const int pyramid_level, const int halfpatch_size,
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:853:        Sophus::SE3d T_cur_ref = new_frame_->T_f_w_ * ref_ftr->T_f_w_.inverse();
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:1093:  Sophus::SE3d pose_cur = new_frame_->T_f_w_;
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:1115:    Sophus::SE3d pose_ref = last_feature->T_f_w_;
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:1116:    Sophus::SE3d delta_pose = pose_ref * pose_cur.inverse();
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:1328:      Sophus::SE3d T_cur_ref = new_frame_->T_f_w_ * ref_ftr->T_f_w_.inverse();
+fast_livo_reprocess_ws/src/fast_livo/src/vio_7.1.cpp:1891:  new_frame_->T_f_w_ = Sophus::SE3d(Eigen::Quaterniond(Rcw).normalized().toRotationMatrix(), Pcw);
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:393:                                                  const Sophus::SE3d &T_cur_ref, const int level_ref, Matrix2d &A_cur_ref)
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:416:                                        const Sophus::SE3d &T_cur_ref, const int level_ref, const int pyramid_level, const int halfpatch_size,
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:853:        Sophus::SE3d T_cur_ref = new_frame_->T_f_w_ * ref_ftr->T_f_w_.inverse();
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:1096:  Sophus::SE3d pose_cur = new_frame_->T_f_w_;
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:1118:    Sophus::SE3d pose_ref = last_feature->T_f_w_;
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:1119:    Sophus::SE3d delta_pose = pose_ref * pose_cur.inverse();
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:1331:      Sophus::SE3d T_cur_ref = new_frame_->T_f_w_ * ref_ftr->T_f_w_.inverse();
+fast_livo_reprocess_ws/src/fast_livo/src/vio.cpp:1894:  new_frame_->T_f_w_ = Sophus::SE3d(Eigen::Quaterniond(Rcw).normalized().toRotationMatrix(), Pcw);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:55:    Rwb = Rwb * ExpSO3(ur);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:73:    Rwb = Rwb * ExpSO3(ur);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:102:    Eigen::Matrix3d Rwb = ExpSO3(w);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:118:    Eigen::Vector3d w = LogSO3(_estimate.Rwb);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:129:// SO3 Math Utilities
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:133: * @brief Exponential map from so3 (tangent space) to SO3 (rotation group)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:136:Eigen::Matrix3d ExpSO3(const Eigen::Vector3d& w)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:138:    return ExpSO3(w[0], w[1], w[2]);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:141:Eigen::Matrix3d ExpSO3(const double x, const double y, const double z)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:164: * @brief Logarithm map from SO3 to so3
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:167:Eigen::Vector3d LogSO3(const Eigen::Matrix3d& R)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:187: * @brief Right Jacobian of SO3 exponential map
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:190:Eigen::Matrix3d RightJacobianSO3(const Eigen::Vector3d& v)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:192:    return RightJacobianSO3(v[0], v[1], v[2]);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:195:Eigen::Matrix3d RightJacobianSO3(const double x, const double y, const double z)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:214: * @brief Inverse of Right Jacobian of SO3
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:216:Eigen::Matrix3d InverseRightJacobianSO3(const Eigen::Vector3d& v)
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:218:    return InverseRightJacobianSO3(v[0], v[1], v[2]);
+fast_livo_reprocess_ws/src/fast_livo/src/G2oTypes_Core.cpp:221:Eigen::Matrix3d InverseRightJacobianSO3(const double x, const double y, const double z)
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:4: * Uses system g2o (VertexSE3Expmap / SE3Quat) and local Eigen-only KeyFrame stub.
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:181:    g2o::VertexSE3Expmap* vSE3 = new g2o::VertexSE3Expmap();
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:183:    vSE3->setEstimate(g2o::SE3Quat(Rcw, tcw));
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:184:    vSE3->setId(static_cast<int>(pKF->mnId));
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:187:      vSE3->setFixed(true);
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:189:    optimizer.addVertex(vSE3);
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:232:    g2o::SE3Quat se3_meas(constraint.relative_pose.linear(),
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:269:    g2o::VertexSE3Expmap* vSE3 =
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:270:        static_cast<g2o::VertexSE3Expmap*>(optimizer.vertex(static_cast<int>(pKF->mnId)));
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:271:    if (!vSE3)
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:274:    g2o::SE3Quat SE3quat = vSE3->estimate();
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:275:    Eigen::Matrix3d Rcw = SE3quat.rotation().toRotationMatrix();
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:276:    Eigen::Vector3d tcw = SE3quat.translation();
+fast_livo_reprocess_ws/src/fast_livo/src/LoopClosureOptimizer.cpp:341:    g2o::SE3Quat se3_meas(constraint.relative_pose.linear(),
+fast_livo_reprocess_ws/src/vikit_ros/include/vikit/output_helper.h:16:#include <sophus/se3.hpp>
+fast_livo_reprocess_ws/src/vikit_ros/include/vikit/output_helper.h:29:publishTfTransform      (const Sophus::SE3<double>& T, const rclcpp::Time& stamp,
+fast_livo_reprocess_ws/src/vikit_ros/src/output_helper.cpp:17:publishTfTransform(const Sophus::SE3<double>& T, const rclcpp::Time& stamp,

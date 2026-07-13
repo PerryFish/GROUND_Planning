@@ -1,0 +1,141 @@
+/**:
+  ros__parameters:
+    # 下视相机参数（供 dual_camera_system 使用）
+    # 结构与 `dual_camera_integration.cpp` 中读取的 key 一致。
+
+    down_cam:
+      # ----- vikit 相机模型 (用于 cam->cam2world / world2cam) -----
+      # 如果使用鱼眼/Equidistant，请设置为 EquidistantCamera；否则使用 PinholeCamera
+      cam_model: EquidistantCamera
+      cam_width: 720
+      cam_height: 540
+      scale: 1.0
+      cam_fx: 351.31400364193297
+      cam_fy: 351.4911744656785
+      cam_cx: 367.8522793375995
+      cam_cy: 253.8402144980996
+      k1: -0.03696737352869157
+      k2: -0.008917880497032812
+      k3: 0.008912969593422046
+      k4: -0.0037685977496087313
+
+
+      left:
+        cam_model: EquidistantCamera
+        cam_width: 720
+        cam_height: 540
+        cam_fx: 351.31400364193297
+        cam_fy: 351.4911744656785
+        cam_cx: 367.8522793375995
+        cam_cy: 253.8402144980996
+        k1: -0.03696737352869157
+        k2: -0.008917880497032812
+        k3: 0.008912969593422046
+        k4: -0.0037685977496087313
+
+
+      right:
+        cam_model: EquidistantCamera
+        cam_width: 720
+        cam_height: 540
+        cam_fx: 352.6489794433894
+        cam_fy: 352.8586498571586
+        cam_cx: 347.8170010310082
+        cam_cy: 270.5806692485468
+        k1: -0.039086652082708805
+        k2: -0.005525347047415151
+        k3: 0.004398151558986798
+        k4: -0.0019701263170917808
+
+
+      # 左右目基线（米）
+      baseline: 0.10817339479208792
+
+      # 是否生成点云（仅看视差时可设为 false 减轻 CPU 负担）
+      enable_pointcloud: false
+
+      # 订阅的里程计话题（由 FAST-LIVO2 原始节点发布）
+      odom_topic: "/aft_mapped_to_init"
+
+      # Camera -> IMU (body) transform taken from Hilti calibration (cam0 T_cam_imu)
+      # T_cam_imu (row-major 4x4) from Hilti/calib_3_cam0-1-camchain-imucam.yaml
+      # R (3x3) and T (3x1) below represent p_imu = R * p_cam + T
+      extR: [ 0.006708021451800439, 0.9999264200621176, -0.01010727015365992,
+              0.002425643641803532, 0.010091197021688258, 0.9999461405473755,
+              0.9999745590269407, -0.00673217679702115, -0.0023577731969991467 ]
+      extT:
+        x: -0.04586422589354697
+        y: 0.012631813183337478
+        z: -0.05098782892861867
+
+      # ----- 点云过滤与下采样 -----
+      # NOTE: 参数键名应与 dual_camera_integration.cpp 中 loadConfiguration() 读取的键名保持一致
+      min_z: 0.0        # 最小深度 (m)
+      max_z: 150.0      # 最大深度 (m)
+      ground_filter: -1.0 # ground_filter < 0 表示禁用
+      downsample_res: 0.0
+      fx: 425.0         # 左目焦距（防止默认值0导致崩溃）
+      fy: 427.0         # 左目焦距（防止默认值0导致崩溃）
+      cx: 386.0         # 左目主点（防止默认值0导致崩溃）
+      cy: 242.0         # 左目主点（防止默认值0导致崩溃）
+      baseline: 0.259   # 基线长度（防止默认值0导致崩溃）
+
+      # ----- SGBM 参数（可根据相机/场景调整） -----
+      sgbm:
+        minDisparity: 0
+        numDisparities: 64
+        blockSize: 7
+        # P1/P2: penalty parameters for SGBM. If not set, defaults will be computed as:
+        #   P1 = 8 * channels * blockSize * blockSize
+        #   P2 = 32 * channels * blockSize * blockSize
+        # For grayscale (channels=1) these are typical defaults.
+        P1: 320
+        P2: 1280
+        uniquenessRatio: 15
+        disp12MaxDiff: 1
+        preFilterCap: 20
+        speckleWindowSize: 100
+        speckleRange: 1
+        # ----- WLS 平滑 (可选) -----
+        # 使用基于 ximgproc 的 WLS 视差平滑，可显著减少噪点和伪影。
+        # 启用前请确保 OpenCV 编译包含 ximgproc 模块（通常在 opencv-contrib 中）。
+        use_wls: true
+        wls_lambda: 8000.0
+        wls_sigma: 1.5
+        # ----- 左右一致性检验（LR-check） -----
+        # 启用后会在深度生成前剔除左右视差不一致的像素
+        use_lr_check: false
+        # 最大允许的不一致差值（像素）。常用范围 0.5 - 2.0
+        lr_max_diff: 4.0
+    
+        use_bilateral: true
+        bilateral_d: 5
+        bilateral_sigma_color: 25.0
+        bilateral_sigma_space: 25.0
+    
+        hole_fill_iterations: 4
+
+      # 处理率控制：只处理每 N 帧
+      frame_skip: 5
+
+      # 本摄像头命名空间下默认 topic（可在 launch 中 remap）
+      topics:
+        left: "/alphasense/cam0/image_raw"
+        right: "/alphasense/cam1/image_raw"
+        odom: "/aft_mapped_to_init"
+
+      # 发布相关（将点云 frame 默认与 FAST-LIVO2 地图 frame 对齐）
+      publish:
+        cloud_frame_id: "camera_init"   # 推荐使用与 FAST-LIVO2 相同的 map frame
+        cloud_topic: "down_cam/point_cloud"
+        odom_topic: "down_cam/odom"
+
+    # 兼容旧的顶层 topics/publish 键（保留为空以兼容旧 launch）
+    topics:
+      down_left: "/alphasense/cam0/image_raw"
+      down_right: "/alphasense/cam1/image_raw"
+
+    publish:
+      cloud_frame_id: "camera_init"
+      cloud_topic: "down_cam/point_cloud"
+      odom_topic: "down_cam/odom"

@@ -1,0 +1,78 @@
+# Generated P1 real robot dry-run profile. Do not use for active control.
+profile_name: real_robot_DRY_RUN
+generated_by: scripts/real_robot/generate_real_robot_profile_from_template_p1.py
+use_sim_time: false
+publish_cmd_vel: false
+start_nav2: false
+start_slam: false
+start_rviz: false
+active_control_enabled: false
+read_only_graph_check: true
+source_templates:
+  topic_mapping: /home/nuaa/ZHY/Ground_Explore_v4/config/real_robot/real_robot_topic_mapping_template.yaml
+  frames: /home/nuaa/ZHY/Ground_Explore_v4/config/real_robot/real_robot_frames_template.yaml
+  safety_limits: /home/nuaa/ZHY/Ground_Explore_v4/config/real_robot/real_robot_safety_limits_template.yaml
+robot:
+  name: CHANGE_ME
+  model: CHANGE_ME
+  base_frame: base_link
+  base_footprint_frame: base_footprint
+  odom_frame: odom
+  map_frame: map
+topics:
+  scan: /scan
+  odom: /odom
+  imu: /imu
+  cmd_vel_input: /cmd_vel_nav
+  cmd_vel_output: /cmd_vel
+  cmd_vel_mux_output: /cmd_vel
+  tf: /tf
+  tf_static: /tf_static
+  map: /map
+  map_updates: /map_updates
+drivers:
+  base_driver: CHANGE_ME
+  lidar_driver: CHANGE_ME
+  imu_driver: CHANGE_ME_OR_OPTIONAL
+  encoder_source: CHANGE_ME
+frames:
+  map: map
+  odom: odom
+  base_link: base_link
+  base_footprint: base_footprint
+  laser: laser
+  imu: imu_link
+required_tf:
+- parent: map
+  child: odom
+  provider: slam_toolbox_or_localization
+- parent: odom
+  child: base_link_or_base_footprint
+  provider: base_driver_or_robot_localization
+- parent: base_link
+  child: laser
+  provider: robot_state_publisher_or_static_tf
+- parent: base_link
+  child: imu_link
+  provider: robot_state_publisher_or_static_tf_optional
+safety:
+  active_control_enabled: false
+  require_hardware_estop: true
+  require_software_estop: true
+  require_cmd_vel_mux: true
+  require_deadman_switch: true
+  require_collision_monitor: true
+  require_low_speed_first_test: true
+velocity_limits_initial_test:
+  max_linear_x: 0.05
+  max_angular_z: 0.2
+stop_conditions:
+  lidar_obstacle_too_close_m: 0.3
+  odom_timeout_sec: 0.5
+  scan_timeout_sec: 0.5
+  tf_timeout_sec: 0.5
+  command_timeout_sec: 0.5
+notes:
+- Dry-run profile only.
+- Do not connect this profile to physical base motion.
+- Do not publish /cmd_vel in P1.

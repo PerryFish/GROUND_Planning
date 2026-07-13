@@ -1,0 +1,16 @@
+# Jetson Nano Real Profile Generation V1
+
+JETSON_NANO_REAL_PROFILE_GENERATION_V1
+profile_created=YES
+use_sim_time=false
+active_control_enabled=false
+publish_cmd_vel=false
+scan_topic=CHANGE_ME
+odom_topic=CHANGE_ME
+base_frame=CHANGE_ME
+laser_frame=CHANGE_ME
+cmd_vel_topic=CHANGE_ME
+ready_for_p3_slam_dry_run=NO
+missing_required_items=RUN_ON_JETSON_REQUIRED
+profile_generation_result=STATIC_PREPARED_NOT_RUN_ON_JETSON
+

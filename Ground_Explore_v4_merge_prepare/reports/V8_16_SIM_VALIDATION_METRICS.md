@@ -1,0 +1,23 @@
+# V8.16 Simulation Validation Metrics
+
+generated_at=2026-07-05T12:10:31+08:00
+
+GROUND_EXPLORE_V4_V8_16_SIM_VALIDATION_METRICS
+gazebo_started_once=UNKNOWN
+rviz_started=UNKNOWN
+stable_lock=UNKNOWN
+slam_started=UNKNOWN
+map_odom_ready=UNKNOWN
+nav2_ready=UNKNOWN
+manual_goal_test=UNKNOWN
+explore_lite_started=UNKNOWN
+frontier_or_goal_count=UNKNOWN
+path_count=UNKNOWN
+cmd_vel_nonzero_count=UNKNOWN
+explore_odom_distance_m=UNKNOWN
+explore_execution_result=UNKNOWN
+return_home_attempted=UNKNOWN
+return_home_result=UNKNOWN
+gazebo_failure_class=RESTRICTED_EXECUTION_ENVIRONMENT
+algorithm_validation_result=NOT_EVALUATED
+validation_result=ENVIRONMENT_BLOCKED

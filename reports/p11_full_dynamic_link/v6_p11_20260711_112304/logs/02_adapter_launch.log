@@ -1,0 +1,50 @@
+[INFO] [launch]: All log files can be found below /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p11_full_dynamic_link/v6_p11_20260711_112304/logs/ros_adapter/2026-07-11-11-42-18-977202-nuaa-dell-32
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map3d_adapter_node-1]: process started with pid [43]
+[INFO] [ground_tf_bridge_node-2]: process started with pid [45]
+[INFO] [ground_3d_projection_node-3]: process started with pid [47]
+[INFO] [localization_status_monitor_node-4]: process started with pid [49]
+[localization_status_monitor_node-4] getifaddrs: Operation not permitted
+[localization_status_monitor_node-4] getifaddrs: Operation not permitted
+[localization_status_monitor_node-4] getifaddrs: Operation not permitted
+[localization_status_monitor_node-4] getifaddrs: Operation not permitted
+[localization_status_monitor_node-4] [37;1m2026-07-11 11:42:19.231 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[localization_status_monitor_node-4] [37;1m2026-07-11 11:42:19.231 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[localization_status_monitor_node-4] [37;1m2026-07-11 11:42:19.231 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[ground_3d_projection_node-3] getifaddrs: Operation not permitted
+[ground_3d_projection_node-3] getifaddrs: Operation not permitted
+[ground_3d_projection_node-3] getifaddrs: Operation not permitted
+[ground_3d_projection_node-3] getifaddrs: Operation not permitted
+[ground_3d_projection_node-3] [37;1m2026-07-11 11:42:19.303 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[ground_3d_projection_node-3] [37;1m2026-07-11 11:42:19.303 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[ground_3d_projection_node-3] [37;1m2026-07-11 11:42:19.303 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[map3d_adapter_node-1] getifaddrs: Operation not permitted
+[map3d_adapter_node-1] getifaddrs: Operation not permitted
+[map3d_adapter_node-1] getifaddrs: Operation not permitted
+[map3d_adapter_node-1] getifaddrs: Operation not permitted
+[map3d_adapter_node-1] [37;1m2026-07-11 11:42:19.365 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[map3d_adapter_node-1] [37;1m2026-07-11 11:42:19.365 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[map3d_adapter_node-1] [37;1m2026-07-11 11:42:19.365 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[ground_tf_bridge_node-2] getifaddrs: Operation not permitted
+[ground_tf_bridge_node-2] getifaddrs: Operation not permitted
+[ground_tf_bridge_node-2] getifaddrs: Operation not permitted
+[ground_tf_bridge_node-2] getifaddrs: Operation not permitted
+[ground_tf_bridge_node-2] [37;1m2026-07-11 11:42:19.388 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[ground_tf_bridge_node-2] [37;1m2026-07-11 11:42:19.388 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[ground_tf_bridge_node-2] [37;1m2026-07-11 11:42:19.388 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[localization_status_monitor_node-4] [INFO] [1783741339.390760680] [localization_status_monitor_node]: localization_status_monitor_node contract: inputs /ground/odom, /aft_mapped_to_init, /map_status, /gnss/anomaly; outputs /bimodal/localization/status, /bimodal/localization/drift_warning, /bimodal/localization/source, explore/resume; does not publish velocity commands.
+[ground_3d_projection_node-3] [WARN] [1783741339.420448674] [ground_3d_projection_node]: /map is a DERIVED_2D_AUXILIARY_MAP; final delivery map is /bimodal/map_3d/pointcloud
+[ground_3d_projection_node-3] [INFO] [1783741339.420814678] [ground_3d_projection_node]: ground_3d_projection_node contract: inputs /bimodal/map_3d/local_registered, /bimodal/map_3d/pointcloud, /ground/odom; outputs /map, /ground/map_2d, /ground/projection_status; map_frame=map, canonical_map_frame=bimodal/map, resolution=0.15, size=(50.0m,50.0m), origin=(-25.0,-25.0)
+[ground_tf_bridge_node-2] [INFO] [1783741339.450443317] [ground_tf_bridge_node]: ground_tf_bridge_node contract: input /aft_mapped_to_init; outputs /ground/odom, /odom; canonical TF bimodal/map -> ground/odom -> ground/base_link -> ground/base_footprint; compat TF map -> odom -> base_link -> base_footprint; publish_tf=True, publish_compat_frames=True, publish_canonical_frames=True
+[ground_tf_bridge_node-2] [WARN] [1783741339.450867296] [ground_tf_bridge_node]: P1 bridge does not modify FAST-LIVO camera_init -> aft_mapped TF; it only publishes adapter TF.
+[map3d_adapter_node-1] [INFO] [1783741339.453678256] [map3d_adapter_node]: map3d_adapter_node contract: inputs local=/cloud_registered, global=/Laser_map, odom=/aft_mapped_to_init, path=/path, map_status=/map_status, esdf=/planning/esdf_map; outputs /bimodal/map_3d/local_registered, /bimodal/map_3d/pointcloud, /bimodal/map_3d/occupied, /bimodal/map_3d/status, /bimodal/localization/pose; frame native=camera_init, canonical=bimodal/map, assume_native_frame_equals_canonical=True, fallback_local_cloud_as_global=True
+[ground_tf_bridge_node-2] [WARN] [1783741340.434336308] [ground_tf_bridge_node]: No native odom received yet; bridge remains alive and publishes no dynamic odom TF
+[map3d_adapter_node-1] [WARN] [1783741360.028062148] [map3d_adapter_node]: FALLBACK_LOCAL_CLOUD_AS_GLOBAL_MAP: /Laser_map not received yet
+[localization_status_monitor_node-4] [WARN] [1783741362.374827386] [localization_status_monitor_node]: explore/resume=True due_to_localization_status=OK
+[localization_status_monitor_node-4] [WARN] [1783741463.876749850] [localization_status_monitor_node]: explore/resume=False due_to_localization_status=UNSTABLE
+[localization_status_monitor_node-4] [WARN] [1783741467.375594153] [localization_status_monitor_node]: explore/resume=True due_to_localization_status=OK
+[localization_status_monitor_node-4] [WARN] [1783741955.375431422] [localization_status_monitor_node]: explore/resume=False due_to_localization_status=UNSTABLE
+[localization_status_monitor_node-4] [WARN] [1783741957.874702453] [localization_status_monitor_node]: explore/resume=True due_to_localization_status=OK
+[localization_status_monitor_node-4] [WARN] [1783742016.875146959] [localization_status_monitor_node]: explore/resume=False due_to_localization_status=UNSTABLE
+[localization_status_monitor_node-4] [WARN] [1783742020.874077766] [localization_status_monitor_node]: explore/resume=True due_to_localization_status=OK
+[localization_status_monitor_node-4] [WARN] [1783742184.875432942] [localization_status_monitor_node]: explore/resume=False due_to_localization_status=UNSTABLE

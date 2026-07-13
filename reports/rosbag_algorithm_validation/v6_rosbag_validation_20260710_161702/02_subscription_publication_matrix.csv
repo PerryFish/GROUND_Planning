@@ -1,0 +1,6 @@
+node,package,input_topic,input_type,input_qos,output_topic,output_type,frame,use_sim_time_support,dependency
+map3d_adapter_node,bimodal_map_adapter,/cloud_registered,sensor_msgs/msg/PointCloud2,depth10,/bimodal/map_3d/local_registered,sensor_msgs/msg/PointCloud2,bimodal/map,implicit ROS param,hard for local cloud
+map3d_adapter_node,bimodal_map_adapter,/Laser_map,sensor_msgs/msg/PointCloud2,depth10,/bimodal/map_3d/pointcloud,sensor_msgs/msg/PointCloud2,bimodal/map,implicit ROS param,hard for global cloud
+map3d_adapter_node,bimodal_map_adapter,/aft_mapped_to_init,nav_msgs/msg/Odometry,depth10,/bimodal/localization/pose,geometry_msgs/msg/PoseStamped,bimodal/map,implicit ROS param,hard for pose
+ground_tf_bridge_node,ground_mapping_bridge,/aft_mapped_to_init,nav_msgs/msg/Odometry,depth10,/ground/odom; /odom,nav_msgs/msg/Odometry,ground/odom; odom,implicit ROS param,hard
+ground_3d_projection_node,ground_3d_projection,/bimodal/map_3d/pointcloud,sensor_msgs/msg/PointCloud2,depth10,/map; /ground/map_2d,nav_msgs/msg/OccupancyGrid,map,implicit ROS param,hard

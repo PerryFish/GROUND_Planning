@@ -1,0 +1,21 @@
+slam_real_robot_todo:
+  use_sim_time: false
+  scan_topic: "/scan"
+  odom_frame: "odom"
+  map_frame: "map"
+  base_frame: "base_link_or_base_footprint"
+  lidar:
+    frame_id: "laser"
+    min_range: "CHANGE_ME"
+    max_range: "CHANGE_ME"
+    expected_rate_hz: "CHANGE_ME"
+  tuning:
+    map_update_interval: "CHANGE_ME"
+    minimum_travel_distance: "CHANGE_ME"
+    minimum_travel_heading: "CHANGE_ME"
+    transform_timeout: "CHANGE_ME"
+  validation:
+    map_stable_when_robot_stationary: false
+    tf_tree_connected: false
+    odom_stable: false
+

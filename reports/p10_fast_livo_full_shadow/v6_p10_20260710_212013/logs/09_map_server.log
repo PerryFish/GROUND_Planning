@@ -1,0 +1,26 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:38:30.452 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:38:30.452 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:38:30.452 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783694310.471960329] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783694310.472089589] [map_server]: Creating
+[INFO] [1783694310.472436563] [map_server]: Configuring
+[INFO] [1783694310.472493975] [map_io]: Loading yaml file: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p10_fast_livo_full_shadow/v6_p10_20260710_212013/evidence/08_projection_map.yaml
+[INFO] [1783694310.472851303] [map_io]: resolution: 0.25
+[INFO] [1783694310.472871844] [map_io]: origin[0]: -28.7836
+[INFO] [1783694310.472880239] [map_io]: origin[1]: -28.7624
+[INFO] [1783694310.472887106] [map_io]: origin[2]: 0
+[INFO] [1783694310.472894565] [map_io]: free_thresh: 0.196
+[INFO] [1783694310.472901807] [map_io]: occupied_thresh: 0.65
+[INFO] [1783694310.472908948] [map_io]: mode: trinary
+[INFO] [1783694310.472916865] [map_io]: negate: 0
+[INFO] [1783694310.473142842] [map_io]: Loading image_file: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p10_fast_livo_full_shadow/v6_p10_20260710_212013/evidence/08_projection_map.pgm
+[INFO] [1783694310.481572780] [map_io]: Read map /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p10_fast_livo_full_shadow/v6_p10_20260710_212013/evidence/08_projection_map.pgm: 216 X 222 map @ 0.25 m/cell
+[INFO] [1783694310.501844037] [map_server]: Activating
+[INFO] [1783694310.502078456] [map_server]: Creating bond (map_server) to lifecycle manager.

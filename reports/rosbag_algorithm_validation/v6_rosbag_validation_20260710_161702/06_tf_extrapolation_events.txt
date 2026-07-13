@@ -1,0 +1,1 @@
+NOT_RUN: TF closure blocked before tf2_echo because /aft_mapped_to_init and /tf are absent from bag and no FAST-LIVO runtime exists in V6.

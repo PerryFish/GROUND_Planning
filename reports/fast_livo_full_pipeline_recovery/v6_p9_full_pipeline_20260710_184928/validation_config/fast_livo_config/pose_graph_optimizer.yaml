@@ -1,0 +1,147 @@
+/**:
+  ros__parameters:
+    pose_graph_optimizer:
+      # ========== 通用设置 ==========
+      en: true                          # 启用位姿图优化
+      verbose: true                     # 启用详细日志输出
+      max_iterations: 10                # g2o 优化最大迭代次数
+      min_constraints_to_optimize: 1    # 触发优化所需的最小约束数量
+      use_robust_kernels: true          # 使用鲁棒核函数处理外点
+
+      # ========== 回环检测设置 ==========
+      loop_closure:
+        en: true                        # 启用回环约束
+        backend: "both"         # 检测方法："orb" / "scan_context" / "both"
+        async_en: true                   # 回环检测/ICP验证放入后台线程, 避免阻塞EKF
+        async_queue_size: 5              # 后台队列最大关键帧数, 满了丢弃最老任务
+        detect_interval: 1               # 每N个关键帧做一次回环检测
+        icp_verify_en: true              # 是否用ICP二次验证ORB回环；排查崩溃时可临时设为false
+    
+        # 基于 ORB 的回环检测
+        orb:
+          en: true                     # 启用基于 ORB 词典的回环检测
+          vocab_file: "ORBvoc.txt"                # ORB 词典文件路径（为空则禁用）
+          nfeatures: 1500               # 提取的 ORB 特征数量
+          min_bow_score: 0.05           # 词袋相似度最小阈值
+          min_match_count: 80           # 最小描述子匹配数
+          min_inliers: 50               # RANSAC 最小内点数量
+          min_kf_separation: 30         # 跳过最近 N 个关键帧
+          ransac_reproj_th: 1.5         # RANSAC 重投影误差阈值（像素）
+    
+        # 基于 ScanContext++ 的回环检测
+        scan_context:
+          en: true                      # 启用 ScanContext++ 回环检测
+          num_rings: 20                 # 高程环数量
+          num_sectors: 60               # 方位扇区数量
+          max_range: 80.0               # 最大检测距离（米）
+      
+          # 候选帧检索参数
+          num_candidates: 10            # 待验证的 Top-N 候选帧数量
+          pc_score_threshold: 0.5       # 极坐标上下文相似度阈值 [0, 1]
+          min_scan_separation: 30       # 回环检测所需最小关键帧间隔
+      
+          # 回环验证参数
+          min_inliers_icp: 50           # ICP 确认回环所需最小内点数
+          icp_max_correspondence_dist: 0.5  # ICP 匹配距离阈值（米）
+          icp_max_iterations: 50        # ICP 最大迭代次数
+    
+        # 回环约束权重
+        rotation_information_scale: 1.0      # 旋转信息矩阵缩放系数
+        translation_information_scale: 1.0  # 平移信息矩阵缩放系数
+        outlier_threshold: 1.0              # 鲁棒核阈值（Huber/Cauchy）
+        rotation_weight: 1.0                # 旋转约束权重
+        translation_weight: 1.0             # 平移约束权重
+
+      # ========== GNSS 设置 ==========
+      gnss:
+        en: false                       # 启用 GNSS 位置约束
+        source: "fix"                   # GNSS来源: "pose" / "fix" / "both"
+        pose_topic: "/gnss/pose"        # 已转换到SLAM局部坐标系的GNSS位姿
+        fix_topic: "/mavros/global_position/raw/fix" # 原始经纬高Fix, 代码内转换ENU
+        anomaly_topic: "/gnss/anomaly"  # gnss_moniter输出, true=异常, false=正常
+        raw_anomaly_topic: "/gnss/anomaly_raw" # gnss_moniter单次检测结果, true=本次异常
+        use_monitor_gate: true          # 只有gnss_moniter判定正常时才向SLAM加入GNSS因子
+        use_raw_gate: true              # 即使防抖状态正常, 单次检测异常也拒绝本次GNSS因子
+        monitor_stale_timeout: 2.0      # 监测状态过期超时（秒）
+        max_time_diff: 0.5              # 关键帧和GNSS时间戳最大差值（秒）
+    
+        # GNSS 信号质量与可用性
+        min_signal_quality: 20          # 最小信号质量百分比 [0-100]
+        min_satellites: 5               # 最小可见卫星数
+        max_dilution_of_precision: 10.0 # 最大精度因子 DOP
+    
+        # GNSS 约束权重
+        information_scale: 1.0          # 信息矩阵缩放系数
+        outlier_threshold: 3.0          # 鲁棒核阈值（米）
+        use_covariance: true            # 使用接收机输出的协方差矩阵
+        quality_weighting: true         # 根据信号质量加权
+    
+        # 位置约束参数
+        min_position_update_distance: 0.1  # 最小水平更新距离（米）
+        min_time_between_constraints: 1.0  # 约束添加最小时间间隔（秒）
+    
+        # 外点剔除
+        enable_outlier_rejection: true  # 启用外点剔除
+        velocity_consistency_check: true  # 速度一致性检查
+        max_position_jump: 10.0         # 允许的最大位置跳变（米）
+
+      # ========== 相邻关键帧里程计链路 ==========
+      odometry:
+        en: false                       # 可选弱先验；默认不保护原始EKF轨迹
+        rotation_information_scale: 5.0
+        translation_information_scale: 5.0
+
+      # ========== 增量优化设置 ==========
+      incremental:
+        en: true                        # 启用增量优化
+        only_optimize_recent: true      # 仅优化带有近期约束的关键帧
+        recent_keyframe_window: 20      # 最近关键帧窗口大小
+
+      # ========== 因子图到ESKF低频反馈 ==========
+      ekf_feedback:
+        en: true                        # 将后端优化位姿作为低频Pose观测更新ESKF
+        position_sigma: 0.5             # 位置观测标准差（米）
+        rotation_sigma_deg: 5.0         # 姿态观测标准差（度）
+        max_position_residual: 2.0      # 超过则拒绝本次反馈（米）
+        max_rotation_residual_deg: 15.0 # 超过则拒绝本次反馈（度）
+
+      # ========== 运行时日志开关 ==========
+      logging:
+        optimizer_timing_en: true       # 输出因子图优化耗时
+        loop_timing_en: true            # 输出回环匹配/ICP验证耗时
+        keyframe_count_en: true         # 输出因子图关键帧数量
+
+      # ========== 优化求解器 ==========
+      solver:
+        type: "levenberg_marquardt"     # 求解器类型："levenberg_marquardt" / "gauss_newton"
+        linear_solver: "eigen"          # 线性求解器："eigen" / "cholmod" / "dense"
+        max_solver_time: 5.0            # 求解器最大运行时间（秒）
+        solver_tolerance: 1e-3          # 收敛精度阈值
+
+      # ========== 重定位设置 ==========
+      relocalization:
+        en: false                        # 总开关 - 启用重定位
+    
+        # 跟踪丢失检测参数
+        min_tracked_features: 50        # 特征数低于该值则判定跟踪丢失
+        loss_detection_frame_count: 3   # 连续 N 帧丢失则触发丢失判定
+        max_pose_velocity: 5.0          # 位姿跳变速度阈值（m/s）
+    
+        # 候选帧检索参数
+        pc_top_candidates: 5            # 极坐标上下文候选帧数量
+        bow_top_candidates: 5           # 词袋候选帧数量
+        pc_score_threshold: 0.4         # 极坐标上下文相似度阈值
+    
+        # 激光雷达 ICP 参数
+        icp_max_iterations: 20          # 快速模式，非穷尽迭代
+        icp_fitness_threshold: 0.5      # 平均残差大于该值则拒绝（米）
+    
+        # 视觉 PnP 参数
+        pnp_min_matches: 20             # 最小特征匹配数
+        pnp_inlier_ratio_threshold: 0.3 # 最小内点比例
+    
+        # 融合参数
+        vision_weight: 0.5              # 视觉模块权重
+        lidar_weight: 0.5               # 激光雷达模块权重
+        rotation_consistency_threshold: 10.0      # 旋转最大允许差异（度）
+        translation_consistency_threshold: 0.5   # 平移最大允许差异（米）

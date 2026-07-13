@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "/validation/fast_livo/laser_map_status": 833,
+    "/validation/fast_livo/laser_map_increment": 4015,
+    "/Laser_map": 833,
+    "/bimodal/localization/pose": 4118,
+    "/ground/projection_status": 844,
+    "/tf_static": 1,
+    "/bimodal/map_3d/local_registered": 4118,
+    "/bimodal/map_3d/pointcloud": 834,
+    "/bimodal/map_3d/status": 844,
+    "/odom": 4119,
+    "/ground/odom": 4119,
+    "/map": 844,
+    "/tf": 20595,
+    "/ground/map_2d": 844,
+    "/validation/fast_livo/laser_map": 832
+  },
+  "durations": {
+    "/validation/fast_livo/laser_map_status": 832.097678608,
+    "/validation/fast_livo/laser_map_increment": 823.346587973,
+    "/Laser_map": 832.1115794,
+    "/bimodal/localization/pose": 823.605813236,
+    "/ground/projection_status": 843.002291808,
+    "/tf_static": 0.0,
+    "/bimodal/map_3d/local_registered": 823.547477435,
+    "/bimodal/map_3d/pointcloud": 833.078031084,
+    "/bimodal/map_3d/status": 843.000653367,
+    "/odom": 823.604197951,
+    "/ground/odom": 823.604649713,
+    "/map": 843.002120549,
+    "/tf": 823.608004712,
+    "/ground/map_2d": 843.001983579,
+    "/validation/fast_livo/laser_map": 832.098287146
+  },
+  "adapter_output_duration_sec": 843.002291808,
+  "adapter_duration_coverage_ratio": 1.9834764644662164,
+  "ground_odom_coverage_ratio": 1.0,
+  "local_registered_coverage_ratio": 0.9997572226268512
+}

@@ -1,0 +1,1 @@
+ros2 run explore_lite explore --ros-args -p use_sim_time:=true -p robot_base_frame:=base_link -p global_frame:=map 

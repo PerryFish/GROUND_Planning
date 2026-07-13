@@ -1,0 +1,7 @@
+file,role,source
+host_runtime/p13/p13_host_preflight.sh,host preflight,P13
+host_runtime/p13/p13_run_derived_online.sh,derived online runtime,P13
+host_runtime/p13/p13_run_raw_end_to_end.sh,raw runtime entry,P13
+host_runtime/p13/tools/p13_nav2_online_goal_client.py,ComputePathToPose client,P13
+host_runtime/p13/tools/p13_explore_goal_guard.py,NavigateToPose shadow guard,P13
+merge_mapping_ws/src/p12_canonical_map_tools/p12_canonical_map_tools/p12_ground_raytrace_projector.py,live raytrace map publisher,P12

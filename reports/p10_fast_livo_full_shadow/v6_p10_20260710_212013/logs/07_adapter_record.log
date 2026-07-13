@@ -1,0 +1,26 @@
+stdin is not a terminal device. Keyboard handling disabled.getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:12:34.382 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:12:34.382 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:12:34.382 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783692754.393058687] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783692754.394776232] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p10_adapter_outputs_v6_p10_20260710_212013/rosbag2_v6_p10_adapter_outputs_v6_p10_20260710_212013_0.db3' for READ_WRITE.
+[INFO] [1783692754.395551241] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783692754.395589389] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783692754.398624429] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783692754.399659267] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1783692754.401524833] [rosbag2_recorder]: Subscribed to topic '/ground/odom'
+[INFO] [1783692754.402094575] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1783692754.402593126] [rosbag2_recorder]: Subscribed to topic '/ground/map_2d'
+[INFO] [1783692754.403638732] [rosbag2_recorder]: Subscribed to topic '/bimodal/map_3d/status'
+[INFO] [1783692754.404695227] [rosbag2_recorder]: Subscribed to topic '/bimodal/map_3d/pointcloud'
+[INFO] [1783692754.405206309] [rosbag2_recorder]: Subscribed to topic '/bimodal/map_3d/local_registered'
+[INFO] [1783692754.405761649] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1783692754.406455495] [rosbag2_recorder]: Subscribed to topic '/bimodal/localization/pose'
+[INFO] [1783692754.406551004] [rosbag2_recorder]: Recording...
+[INFO] [1783692754.407923983] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1783692847.092268570] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783692847.098459820] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783692847.098692748] [rosbag2_recorder]: Recording stopped

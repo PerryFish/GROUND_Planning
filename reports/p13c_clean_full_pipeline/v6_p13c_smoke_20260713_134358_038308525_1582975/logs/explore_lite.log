@@ -1,0 +1,1038 @@
+[DEBUG] [1783921500.469521216] [rclcpp]: signal handler installed
+[DEBUG] [1783921500.469575081] [rclcpp]: deferred_signal_handler(): waiting for SIGINT/SIGTERM or uninstall
+[DEBUG] [1783921500.469728829] [rcl]: Initializing node 'explore_node' in namespace ''
+[DEBUG] [1783921500.469769485] [rcl]: Using domain ID of '195'
+[DEBUG] [1783921500.481960531] [rcl]: Initializing publisher for topic name '/rosout'
+[DEBUG] [1783921500.482065172] [rcl]: Expanded and remapped topic name '/rosout'
+[DEBUG] [1783921500.488538074] [rcl]: Publisher initialized
+[DEBUG] [1783921500.488614369] [rcl]: Node initialized
+[DEBUG] [1783921500.489299826] [rcl]: Initializing service for service name 'explore_lite/get_parameters'
+[DEBUG] [1783921500.489343602] [rcl]: Expanded and remapped service name '/p13c/explore_lite/get_parameters'
+[DEBUG] [1783921500.491518291] [rmw_fastrtps_cpp]: ************ Service Details *********
+[DEBUG] [1783921500.491550274] [rmw_fastrtps_cpp]: Sub Topic rq/p13c/explore_lite/get_parametersRequest
+[DEBUG] [1783921500.491561928] [rmw_fastrtps_cpp]: Pub Topic rr/p13c/explore_lite/get_parametersReply
+[DEBUG] [1783921500.491569264] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921500.491712741] [rcl]: Service initialized
+[DEBUG] [1783921500.491785544] [rcl]: Initializing service for service name 'explore_lite/get_parameter_types'
+[DEBUG] [1783921500.491809053] [rcl]: Expanded and remapped service name '/p13c/explore_lite/get_parameter_types'
+[DEBUG] [1783921500.493014311] [rmw_fastrtps_cpp]: ************ Service Details *********
+[DEBUG] [1783921500.493041642] [rmw_fastrtps_cpp]: Sub Topic rq/p13c/explore_lite/get_parameter_typesRequest
+[DEBUG] [1783921500.493048977] [rmw_fastrtps_cpp]: Pub Topic rr/p13c/explore_lite/get_parameter_typesReply
+[DEBUG] [1783921500.493056234] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921500.493384298] [rcl]: Service initialized
+[DEBUG] [1783921500.493428127] [rcl]: Initializing service for service name 'explore_lite/set_parameters'
+[DEBUG] [1783921500.493449735] [rcl]: Expanded and remapped service name '/p13c/explore_lite/set_parameters'
+[DEBUG] [1783921500.494607944] [rmw_fastrtps_cpp]: ************ Service Details *********
+[DEBUG] [1783921500.494635577] [rmw_fastrtps_cpp]: Sub Topic rq/p13c/explore_lite/set_parametersRequest
+[DEBUG] [1783921500.494645267] [rmw_fastrtps_cpp]: Pub Topic rr/p13c/explore_lite/set_parametersReply
+[DEBUG] [1783921500.494653513] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921500.494765034] [rcl]: Service initialized
+[DEBUG] [1783921500.494801619] [rcl]: Initializing service for service name 'explore_lite/set_parameters_atomically'
+[DEBUG] [1783921500.494821963] [rcl]: Expanded and remapped service name '/p13c/explore_lite/set_parameters_atomically'
+[DEBUG] [1783921500.496919702] [rmw_fastrtps_cpp]: ************ Service Details *********
+[DEBUG] [1783921500.496954132] [rmw_fastrtps_cpp]: Sub Topic rq/p13c/explore_lite/set_parameters_atomicallyRequest
+[DEBUG] [1783921500.496964545] [rmw_fastrtps_cpp]: Pub Topic rr/p13c/explore_lite/set_parameters_atomicallyReply
+[DEBUG] [1783921500.496972851] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921500.497102272] [rcl]: Service initialized
+[DEBUG] [1783921500.497134981] [rcl]: Initializing service for service name 'explore_lite/describe_parameters'
+[DEBUG] [1783921500.497153341] [rcl]: Expanded and remapped service name '/p13c/explore_lite/describe_parameters'
+[DEBUG] [1783921500.498856692] [rmw_fastrtps_cpp]: ************ Service Details *********
+[DEBUG] [1783921500.498890209] [rmw_fastrtps_cpp]: Sub Topic rq/p13c/explore_lite/describe_parametersRequest
+[DEBUG] [1783921500.498901507] [rmw_fastrtps_cpp]: Pub Topic rr/p13c/explore_lite/describe_parametersReply
+[DEBUG] [1783921500.498910381] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921500.499137652] [rcl]: Service initialized
+[DEBUG] [1783921500.499173063] [rcl]: Initializing service for service name 'explore_lite/list_parameters'
+[DEBUG] [1783921500.499194486] [rcl]: Expanded and remapped service name '/p13c/explore_lite/list_parameters'
+[DEBUG] [1783921500.501197041] [rmw_fastrtps_cpp]: ************ Service Details *********
+[DEBUG] [1783921500.501253294] [rmw_fastrtps_cpp]: Sub Topic rq/p13c/explore_lite/list_parametersRequest
+[DEBUG] [1783921500.501262013] [rmw_fastrtps_cpp]: Pub Topic rr/p13c/explore_lite/list_parametersReply
+[DEBUG] [1783921500.501267101] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921500.501436136] [rcl]: Service initialized
+[DEBUG] [1783921500.501474026] [rcl]: Initializing publisher for topic name '/parameter_events'
+[DEBUG] [1783921500.501500875] [rcl]: Expanded and remapped topic name '/parameter_events'
+[DEBUG] [1783921500.503473534] [rcl]: Publisher initialized
+[DEBUG] [1783921500.503830490] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921500.504152823] [rcl]: Initializing subscription for topic name '/clock'
+[DEBUG] [1783921500.504176648] [rcl]: Expanded and remapped topic name '/clock'
+[DEBUG] [1783921500.505907511] [rcl]: Subscription initialized
+[DEBUG] [1783921500.506010862] [rcl]: Initializing subscription for topic name '/parameter_events'
+[DEBUG] [1783921500.506028069] [rcl]: Expanded and remapped topic name '/parameter_events'
+[DEBUG] [1783921500.507137404] [rcl]: Subscription initialized
+[DEBUG] [1783921500.507692893] [rcl]: Arg 1 (-r) is not a --param nor a -p flag.
+[DEBUG] [1783921500.507725450] [rcl]: Got remap rule : __node:=transform_listener_impl_5b4a76054b98
+
+[DEBUG] [1783921500.507743804] [rcl]: Initializing node '_' in namespace ''
+[DEBUG] [1783921500.507759292] [rcl]: Using domain ID of '195'
+[DEBUG] [1783921500.507895540] [rcl]: Initializing publisher for topic name '/rosout'
+[DEBUG] [1783921500.507914570] [rcl]: Expanded and remapped topic name '/rosout'
+[DEBUG] [1783921500.508616340] [rcl]: Publisher initialized
+[DEBUG] [1783921500.508634631] [rcl]: Node initialized
+[DEBUG] [1783921500.508838881] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921500.508961176] [rcl]: Initializing subscription for topic name '/clock'
+[DEBUG] [1783921500.508971250] [rcl]: Expanded and remapped topic name '/clock'
+[DEBUG] [1783921500.509533249] [rcl]: Subscription initialized
+[DEBUG] [1783921500.509572949] [rcl]: Initializing subscription for topic name '/parameter_events'
+[DEBUG] [1783921500.509594508] [rcl]: Expanded and remapped topic name '/parameter_events'
+[DEBUG] [1783921500.510884217] [rcl]: Subscription initialized
+[DEBUG] [1783921500.511069049] [rcl]: Initializing subscription for topic name '/tf'
+[DEBUG] [1783921500.511085208] [rcl]: Expanded and remapped topic name '/tf'
+[DEBUG] [1783921500.513041644] [rcl]: Subscription initialized
+[DEBUG] [1783921500.513114253] [rcl]: Initializing subscription for topic name '/tf_static'
+[DEBUG] [1783921500.513121906] [rcl]: Expanded and remapped topic name '/tf_static'
+[DEBUG] [1783921500.513466222] [rcl]: Subscription initialized
+[DEBUG] [1783921500.513497383] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921500.513819865] [rcl]: Initializing subscription for topic name '/map'
+[DEBUG] [1783921500.513839201] [rcl]: Expanded and remapped topic name '/map'
+[DEBUG] [1783921500.514827690] [rcl]: Subscription initialized
+[INFO] [1783921500.514882427] [p13c.explore_lite]: Waiting for costmap to become available, topic: /map
+[DEBUG] [1783921500.514951094] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921500.515016997] [rcl]: Subscription taking message
+[DEBUG] [1783921500.515057218] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921500.561782790] [rcl]: Subscription taking message
+[DEBUG] [1783921500.561997941] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921500.578301546] [rcl]: Subscription taking message
+[DEBUG] [1783921500.578362059] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921500.740565176] [rcl]: Subscription taking message
+[DEBUG] [1783921500.740645802] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921500.954136874] [rcl]: Subscription taking message
+[DEBUG] [1783921500.954223106] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.189843481] [rcl]: Subscription taking message
+[DEBUG] [1783921501.189961846] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.366532237] [rcl]: Subscription taking message
+[DEBUG] [1783921501.366618974] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.484883178] [rcl]: Subscription taking message
+[DEBUG] [1783921501.484926314] [rcl]: Subscription taking message
+[DEBUG] [1783921501.484963587] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.485005764] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.509892781] [rcl]: Subscription taking message
+[DEBUG] [1783921501.509908619] [rcl]: Subscription taking message
+[DEBUG] [1783921501.509980781] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.510034812] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.515201738] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921501.515397892] [rcl]: Subscription taking message
+[DEBUG] [1783921501.515438668] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.534881880] [rcl]: Subscription taking message
+[DEBUG] [1783921501.534902222] [rcl]: Subscription taking message
+[DEBUG] [1783921501.534953700] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.535004708] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.559930071] [rcl]: Subscription taking message
+[DEBUG] [1783921501.559943621] [rcl]: Subscription taking message
+[DEBUG] [1783921501.560000468] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.560064150] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.565394245] [rcl]: Subscription taking message
+[DEBUG] [1783921501.565475486] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.567067264] [rcl]: Subscription taking message
+[DEBUG] [1783921501.567122366] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.584898246] [rcl]: Subscription taking message
+[DEBUG] [1783921501.584925088] [rcl]: Subscription taking message
+[DEBUG] [1783921501.584968399] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.585020142] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.609879575] [rcl]: Subscription taking message
+[DEBUG] [1783921501.609909045] [rcl]: Subscription taking message
+[DEBUG] [1783921501.609939899] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.610003988] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.634879598] [rcl]: Subscription taking message
+[DEBUG] [1783921501.634916162] [rcl]: Subscription taking message
+[DEBUG] [1783921501.634938225] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.634993613] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.659884576] [rcl]: Subscription taking message
+[DEBUG] [1783921501.659908747] [rcl]: Subscription taking message
+[DEBUG] [1783921501.659946393] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.660012533] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.684864963] [rcl]: Subscription taking message
+[DEBUG] [1783921501.684875125] [rcl]: Subscription taking message
+[DEBUG] [1783921501.684922386] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.684969439] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.709874279] [rcl]: Subscription taking message
+[DEBUG] [1783921501.709891153] [rcl]: Subscription taking message
+[DEBUG] [1783921501.709939557] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.710000099] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.734898769] [rcl]: Subscription taking message
+[DEBUG] [1783921501.734925851] [rcl]: Subscription taking message
+[DEBUG] [1783921501.734972139] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.735041921] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.742282074] [rcl]: Subscription taking message
+[DEBUG] [1783921501.742395780] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.743971039] [rcl]: Subscription taking message
+[DEBUG] [1783921501.744035052] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.759900097] [rcl]: Subscription taking message
+[DEBUG] [1783921501.759923439] [rcl]: Subscription taking message
+[DEBUG] [1783921501.759962357] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.760016174] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.784860667] [rcl]: Subscription taking message
+[DEBUG] [1783921501.784874597] [rcl]: Subscription taking message
+[DEBUG] [1783921501.784922257] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.784967900] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.809853452] [rcl]: Subscription taking message
+[DEBUG] [1783921501.809873325] [rcl]: Subscription taking message
+[DEBUG] [1783921501.809909981] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.809957328] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.834860501] [rcl]: Subscription taking message
+[DEBUG] [1783921501.834878147] [rcl]: Subscription taking message
+[DEBUG] [1783921501.834910570] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.834959447] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.859875621] [rcl]: Subscription taking message
+[DEBUG] [1783921501.859883601] [rcl]: Subscription taking message
+[DEBUG] [1783921501.859936975] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.859970865] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.884897210] [rcl]: Subscription taking message
+[DEBUG] [1783921501.884907180] [rcl]: Subscription taking message
+[DEBUG] [1783921501.884961733] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.884997468] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.909919611] [rcl]: Subscription taking message
+[DEBUG] [1783921501.909928081] [rcl]: Subscription taking message
+[DEBUG] [1783921501.909978886] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.910028024] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.934895476] [rcl]: Subscription taking message
+[DEBUG] [1783921501.934905118] [rcl]: Subscription taking message
+[DEBUG] [1783921501.934960131] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.935008896] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.959923679] [rcl]: Subscription taking message
+[DEBUG] [1783921501.959932810] [rcl]: Subscription taking message
+[DEBUG] [1783921501.959986738] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.960020443] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.982369782] [rcl]: Subscription taking message
+[DEBUG] [1783921501.982433442] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.983888895] [rcl]: Subscription taking message
+[DEBUG] [1783921501.983947159] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.984890048] [rcl]: Subscription taking message
+[DEBUG] [1783921501.984891231] [rcl]: Subscription taking message
+[DEBUG] [1783921501.984930376] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921501.984986179] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.009893496] [rcl]: Subscription taking message
+[DEBUG] [1783921502.009904398] [rcl]: Subscription taking message
+[DEBUG] [1783921502.009963192] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.009995992] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.034840240] [rcl]: Subscription taking message
+[DEBUG] [1783921502.034899790] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.034910605] [rcl]: Subscription taking message
+[DEBUG] [1783921502.035011594] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.059900157] [rcl]: Subscription taking message
+[DEBUG] [1783921502.059925156] [rcl]: Subscription taking message
+[DEBUG] [1783921502.059963924] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.059994354] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.084909251] [rcl]: Subscription taking message
+[DEBUG] [1783921502.084937330] [rcl]: Subscription taking message
+[DEBUG] [1783921502.085046701] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.085091514] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.109843086] [rcl]: Subscription taking message
+[DEBUG] [1783921502.109864377] [rcl]: Subscription taking message
+[DEBUG] [1783921502.109908462] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.109970069] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.134906714] [rcl]: Subscription taking message
+[DEBUG] [1783921502.134944911] [rcl]: Subscription taking message
+[DEBUG] [1783921502.134967167] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.135022496] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.159926035] [rcl]: Subscription taking message
+[DEBUG] [1783921502.159925722] [rcl]: Subscription taking message
+[DEBUG] [1783921502.159996192] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.160048203] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.163276379] [rcl]: Subscription taking message
+[DEBUG] [1783921502.163354077] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.164630425] [rcl]: Subscription taking message
+[DEBUG] [1783921502.164706588] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.184857338] [rcl]: Subscription taking message
+[DEBUG] [1783921502.184860372] [rcl]: Subscription taking message
+[DEBUG] [1783921502.184915688] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.184956582] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.209848691] [rcl]: Subscription taking message
+[DEBUG] [1783921502.209910312] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.210733719] [rcl]: Subscription taking message
+[DEBUG] [1783921502.210786421] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.235849318] [rcl]: Subscription taking message
+[DEBUG] [1783921502.235898855] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.236733557] [rcl]: Subscription taking message
+[DEBUG] [1783921502.236796819] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.259903334] [rcl]: Subscription taking message
+[DEBUG] [1783921502.259958517] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.261092191] [rcl]: Subscription taking message
+[DEBUG] [1783921502.261175694] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.284867657] [rcl]: Subscription taking message
+[DEBUG] [1783921502.284910237] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.284887033] [rcl]: Subscription taking message
+[DEBUG] [1783921502.286629942] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.309850159] [rcl]: Subscription taking message
+[DEBUG] [1783921502.309869915] [rcl]: Subscription taking message
+[DEBUG] [1783921502.309923447] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.309964216] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.334867230] [rcl]: Subscription taking message
+[DEBUG] [1783921502.334922341] [rcl]: Subscription taking message
+[DEBUG] [1783921502.334923183] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.334976561] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.352712418] [rcl]: Subscription taking message
+[DEBUG] [1783921502.352805704] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.355113598] [rcl]: Subscription taking message
+[DEBUG] [1783921502.355192457] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.359890944] [rcl]: Subscription taking message
+[DEBUG] [1783921502.359911033] [rcl]: Subscription taking message
+[DEBUG] [1783921502.359952656] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.360010855] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.384880233] [rcl]: Subscription taking message
+[DEBUG] [1783921502.384931813] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.384981844] [rcl]: Subscription taking message
+[DEBUG] [1783921502.384997380] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.409834675] [rcl]: Subscription taking message
+[DEBUG] [1783921502.409865042] [rcl]: Subscription taking message
+[DEBUG] [1783921502.409880191] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.409912826] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.434881308] [rcl]: Subscription taking message
+[DEBUG] [1783921502.434946470] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.435918281] [rcl]: Subscription taking message
+[DEBUG] [1783921502.436005508] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.459869450] [rcl]: Subscription taking message
+[DEBUG] [1783921502.459878031] [rcl]: Subscription taking message
+[DEBUG] [1783921502.459929791] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.459979893] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.484909273] [rcl]: Subscription taking message
+[DEBUG] [1783921502.484980515] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.485300531] [rcl]: Subscription taking message
+[DEBUG] [1783921502.485349341] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.510575701] [rcl]: Subscription taking message
+[DEBUG] [1783921502.510583942] [rcl]: Subscription taking message
+[DEBUG] [1783921502.510686546] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.510652553] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.515561262] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921502.515707290] [rcl]: Subscription taking message
+[DEBUG] [1783921502.515748891] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.534888689] [rcl]: Subscription taking message
+[DEBUG] [1783921502.534906482] [rcl]: Subscription taking message
+[DEBUG] [1783921502.534957050] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.534984535] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.559911334] [rcl]: Subscription taking message
+[DEBUG] [1783921502.559919524] [rcl]: Subscription taking message
+[DEBUG] [1783921502.559987119] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.560014429] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.569798025] [rcl]: Subscription taking message
+[DEBUG] [1783921502.569862899] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.571966277] [rcl]: Subscription taking message
+[DEBUG] [1783921502.572030456] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.584910431] [rcl]: Subscription taking message
+[DEBUG] [1783921502.584911036] [rcl]: Subscription taking message
+[DEBUG] [1783921502.584983765] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.585053409] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.609950615] [rcl]: Subscription taking message
+[DEBUG] [1783921502.609967853] [rcl]: Subscription taking message
+[DEBUG] [1783921502.610026336] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.610075880] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.634974378] [rcl]: Subscription taking message
+[DEBUG] [1783921502.634992937] [rcl]: Subscription taking message
+[DEBUG] [1783921502.635066536] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.635107543] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.659909658] [rcl]: Subscription taking message
+[DEBUG] [1783921502.659922313] [rcl]: Subscription taking message
+[DEBUG] [1783921502.659968529] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.660009033] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.684905199] [rcl]: Subscription taking message
+[DEBUG] [1783921502.684914427] [rcl]: Subscription taking message
+[DEBUG] [1783921502.684956742] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.684993180] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.709923091] [rcl]: Subscription taking message
+[DEBUG] [1783921502.709942835] [rcl]: Subscription taking message
+[DEBUG] [1783921502.709975338] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.710024502] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.734927927] [rcl]: Subscription taking message
+[DEBUG] [1783921502.734928884] [rcl]: Subscription taking message
+[DEBUG] [1783921502.734960703] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.734972316] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.750119173] [rcl]: Subscription taking message
+[DEBUG] [1783921502.750178053] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.751808630] [rcl]: Subscription taking message
+[DEBUG] [1783921502.751865442] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.760033075] [rcl]: Subscription taking message
+[DEBUG] [1783921502.760094571] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.760048731] [rcl]: Subscription taking message
+[DEBUG] [1783921502.760174284] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.784943025] [rcl]: Subscription taking message
+[DEBUG] [1783921502.784943351] [rcl]: Subscription taking message
+[DEBUG] [1783921502.785008950] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.785040178] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.809906934] [rcl]: Subscription taking message
+[DEBUG] [1783921502.809916804] [rcl]: Subscription taking message
+[DEBUG] [1783921502.809958947] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.809974540] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.834977067] [rcl]: Subscription taking message
+[DEBUG] [1783921502.834979450] [rcl]: Subscription taking message
+[DEBUG] [1783921502.835020583] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.835069181] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.859912631] [rcl]: Subscription taking message
+[DEBUG] [1783921502.859913543] [rcl]: Subscription taking message
+[DEBUG] [1783921502.859966452] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.860006357] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.884944321] [rcl]: Subscription taking message
+[DEBUG] [1783921502.884944430] [rcl]: Subscription taking message
+[DEBUG] [1783921502.884994711] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.885017950] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.909902780] [rcl]: Subscription taking message
+[DEBUG] [1783921502.909969533] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.909903434] [rcl]: Subscription taking message
+[DEBUG] [1783921502.910024430] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.934903518] [rcl]: Subscription taking message
+[DEBUG] [1783921502.934911527] [rcl]: Subscription taking message
+[DEBUG] [1783921502.934995683] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.935064978] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.956586952] [rcl]: Subscription taking message
+[DEBUG] [1783921502.956716693] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.958094135] [rcl]: Subscription taking message
+[DEBUG] [1783921502.958160210] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.959879436] [rcl]: Subscription taking message
+[DEBUG] [1783921502.959896290] [rcl]: Subscription taking message
+[DEBUG] [1783921502.959939427] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.960005188] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.984919234] [rcl]: Subscription taking message
+[DEBUG] [1783921502.984942102] [rcl]: Subscription taking message
+[DEBUG] [1783921502.984994191] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921502.985015628] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.009901887] [rcl]: Subscription taking message
+[DEBUG] [1783921503.009933793] [rcl]: Subscription taking message
+[DEBUG] [1783921503.010011444] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.009993034] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.034894442] [rcl]: Subscription taking message
+[DEBUG] [1783921503.034899250] [rcl]: Subscription taking message
+[DEBUG] [1783921503.034978693] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.035014338] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.059874231] [rcl]: Subscription taking message
+[DEBUG] [1783921503.059874239] [rcl]: Subscription taking message
+[DEBUG] [1783921503.059929999] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.059959887] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.084855817] [rcl]: Subscription taking message
+[DEBUG] [1783921503.084861067] [rcl]: Subscription taking message
+[DEBUG] [1783921503.084914435] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.084928359] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.109887793] [rcl]: Subscription taking message
+[DEBUG] [1783921503.109928158] [rcl]: Subscription taking message
+[DEBUG] [1783921503.109947251] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.109996748] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.134895373] [rcl]: Subscription taking message
+[DEBUG] [1783921503.134905111] [rcl]: Subscription taking message
+[DEBUG] [1783921503.134965607] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.135012137] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.144648996] [rcl]: Subscription taking message
+[DEBUG] [1783921503.144738280] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.146186147] [rcl]: Subscription taking message
+[DEBUG] [1783921503.146237829] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.159965375] [rcl]: Subscription taking message
+[DEBUG] [1783921503.159985799] [rcl]: Subscription taking message
+[DEBUG] [1783921503.160034529] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.160088498] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.184925991] [rcl]: Subscription taking message
+[DEBUG] [1783921503.184949351] [rcl]: Subscription taking message
+[DEBUG] [1783921503.184983662] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.185046962] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.209924175] [rcl]: Subscription taking message
+[DEBUG] [1783921503.209927281] [rcl]: Subscription taking message
+[DEBUG] [1783921503.209992348] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.210055621] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.234930333] [rcl]: Subscription taking message
+[DEBUG] [1783921503.234995604] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.234942043] [rcl]: Subscription taking message
+[DEBUG] [1783921503.235082127] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.259893839] [rcl]: Subscription taking message
+[DEBUG] [1783921503.259905434] [rcl]: Subscription taking message
+[DEBUG] [1783921503.259959698] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.260010607] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.284907574] [rcl]: Subscription taking message
+[DEBUG] [1783921503.284913309] [rcl]: Subscription taking message
+[DEBUG] [1783921503.284973641] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.285026245] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.309879273] [rcl]: Subscription taking message
+[DEBUG] [1783921503.309879434] [rcl]: Subscription taking message
+[DEBUG] [1783921503.309946606] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.309988605] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.334891186] [rcl]: Subscription taking message
+[DEBUG] [1783921503.334901443] [rcl]: Subscription taking message
+[DEBUG] [1783921503.334963488] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.334992628] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.350362851] [rcl]: Subscription taking message
+[DEBUG] [1783921503.350417928] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.351394527] [rcl]: Subscription taking message
+[DEBUG] [1783921503.351435551] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.359863038] [rcl]: Subscription taking message
+[DEBUG] [1783921503.359865126] [rcl]: Subscription taking message
+[DEBUG] [1783921503.359916212] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.360017690] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.384917426] [rcl]: Subscription taking message
+[DEBUG] [1783921503.384920205] [rcl]: Subscription taking message
+[DEBUG] [1783921503.384987099] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.385012462] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.409911128] [rcl]: Subscription taking message
+[DEBUG] [1783921503.409919469] [rcl]: Subscription taking message
+[DEBUG] [1783921503.409981392] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.410025832] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.434888882] [rcl]: Subscription taking message
+[DEBUG] [1783921503.434893435] [rcl]: Subscription taking message
+[DEBUG] [1783921503.434950412] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.434993242] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.459869222] [rcl]: Subscription taking message
+[DEBUG] [1783921503.459875999] [rcl]: Subscription taking message
+[DEBUG] [1783921503.459929853] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.459981263] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.484888306] [rcl]: Subscription taking message
+[DEBUG] [1783921503.484892999] [rcl]: Subscription taking message
+[DEBUG] [1783921503.484953917] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.484997407] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.509826496] [rcl]: Subscription taking message
+[DEBUG] [1783921503.509843314] [rcl]: Subscription taking message
+[DEBUG] [1783921503.509876760] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.509918216] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.515870057] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921503.515959702] [rcl]: Subscription taking message
+[DEBUG] [1783921503.515992337] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.516026088] [rcl]: Subscription taking message
+[DEBUG] [1783921503.516242088] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.516272737] [p13c.explore_lite]: received full new map, resizing to: 270, 278
+[DEBUG] [1783921503.516417625] [p13c.explore_lite]: full map update, 75060 values
+[DEBUG] [1783921503.520988689] [p13c.explore_lite]: map updated, written 75060 values
+[DEBUG] [1783921503.534847554] [rcl]: Subscription taking message
+[DEBUG] [1783921503.534856736] [rcl]: Subscription taking message
+[DEBUG] [1783921503.534891554] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.534907647] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.559872251] [rcl]: Subscription taking message
+[DEBUG] [1783921503.559882809] [rcl]: Subscription taking message
+[DEBUG] [1783921503.559927456] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.559967954] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.561999691] [rcl]: Subscription taking message
+[DEBUG] [1783921503.562097160] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.563311730] [rcl]: Subscription taking message
+[DEBUG] [1783921503.563351041] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.584938260] [rcl]: Subscription taking message
+[DEBUG] [1783921503.584942858] [rcl]: Subscription taking message
+[DEBUG] [1783921503.585014346] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.585038611] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.609915105] [rcl]: Subscription taking message
+[DEBUG] [1783921503.609932597] [rcl]: Subscription taking message
+[DEBUG] [1783921503.727589184] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.727513832] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.734929838] [rcl]: Subscription taking message
+[DEBUG] [1783921503.734983359] [rcl]: Subscription taking message
+[DEBUG] [1783921503.734993063] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.735026794] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.738987699] [rcl]: Subscription taking message
+[DEBUG] [1783921503.739084210] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.740899176] [rcl]: Subscription taking message
+[DEBUG] [1783921503.740946495] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.759921537] [rcl]: Subscription taking message
+[DEBUG] [1783921503.759943248] [rcl]: Subscription taking message
+[DEBUG] [1783921503.760013560] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.760054027] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.784957810] [rcl]: Subscription taking message
+[DEBUG] [1783921503.785024046] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.785086375] [rcl]: Subscription taking message
+[DEBUG] [1783921503.785104858] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.809993804] [rcl]: Subscription taking message
+[DEBUG] [1783921503.810024209] [rcl]: Subscription taking message
+[DEBUG] [1783921503.810046970] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.810095763] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.834906086] [rcl]: Subscription taking message
+[DEBUG] [1783921503.834938121] [rcl]: Subscription taking message
+[DEBUG] [1783921503.834957668] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.835014886] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.859896893] [rcl]: Subscription taking message
+[DEBUG] [1783921503.859938346] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.859956326] [rcl]: Subscription taking message
+[DEBUG] [1783921503.860027639] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.884904791] [rcl]: Subscription taking message
+[DEBUG] [1783921503.884930883] [rcl]: Subscription taking message
+[DEBUG] [1783921503.884985033] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.885040824] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.909878567] [rcl]: Subscription taking message
+[DEBUG] [1783921503.909938452] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.909901778] [rcl]: Subscription taking message
+[DEBUG] [1783921503.910029825] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.934897438] [rcl]: Subscription taking message
+[DEBUG] [1783921503.934904344] [rcl]: Subscription taking message
+[DEBUG] [1783921503.934975555] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.935022929] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.958847560] [rcl]: Subscription taking message
+[DEBUG] [1783921503.958902235] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.959908580] [rcl]: Subscription taking message
+[DEBUG] [1783921503.959925926] [rcl]: Subscription taking message
+[DEBUG] [1783921503.959968402] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.960025014] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.960571928] [rcl]: Subscription taking message
+[DEBUG] [1783921503.960627966] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.984855907] [rcl]: Subscription taking message
+[DEBUG] [1783921503.984856452] [rcl]: Subscription taking message
+[DEBUG] [1783921503.984913231] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921503.984938450] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.009811319] [rcl]: Subscription taking message
+[DEBUG] [1783921504.009818012] [rcl]: Subscription taking message
+[DEBUG] [1783921504.009859678] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.009882509] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.034857411] [rcl]: Subscription taking message
+[DEBUG] [1783921504.034885570] [rcl]: Subscription taking message
+[DEBUG] [1783921504.034892128] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.034942154] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.059891038] [rcl]: Subscription taking message
+[DEBUG] [1783921504.059917502] [rcl]: Subscription taking message
+[DEBUG] [1783921504.059938563] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.059995991] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.084869924] [rcl]: Subscription taking message
+[DEBUG] [1783921504.084895818] [rcl]: Subscription taking message
+[DEBUG] [1783921504.084913743] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.084964866] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.109881113] [rcl]: Subscription taking message
+[DEBUG] [1783921504.109926014] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.109938672] [rcl]: Subscription taking message
+[DEBUG] [1783921504.110010396] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.134872716] [rcl]: Subscription taking message
+[DEBUG] [1783921504.134921989] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.134935652] [rcl]: Subscription taking message
+[DEBUG] [1783921504.135014045] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.159887777] [rcl]: Subscription taking message
+[DEBUG] [1783921504.159904512] [rcl]: Subscription taking message
+[DEBUG] [1783921504.159930414] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.159992129] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.184855378] [rcl]: Subscription taking message
+[DEBUG] [1783921504.184884677] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.184941159] [rcl]: Subscription taking message
+[DEBUG] [1783921504.185009543] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.209922393] [rcl]: Subscription taking message
+[DEBUG] [1783921504.209940573] [rcl]: Subscription taking message
+[DEBUG] [1783921504.209988015] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.210047030] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.234913278] [rcl]: Subscription taking message
+[DEBUG] [1783921504.234924822] [rcl]: Subscription taking message
+[DEBUG] [1783921504.234990867] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.235051747] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.259981511] [rcl]: Subscription taking message
+[DEBUG] [1783921504.259982141] [rcl]: Subscription taking message
+[DEBUG] [1783921504.260050821] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.260099480] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.284855588] [rcl]: Subscription taking message
+[DEBUG] [1783921504.284859133] [rcl]: Subscription taking message
+[DEBUG] [1783921504.284920507] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.284954667] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.292493726] [rcl]: Subscription taking message
+[DEBUG] [1783921504.292547793] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.294168488] [rcl]: Subscription taking message
+[DEBUG] [1783921504.294213298] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.309855933] [rcl]: Subscription taking message
+[DEBUG] [1783921504.309872661] [rcl]: Subscription taking message
+[DEBUG] [1783921504.309909685] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.309963022] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.334860490] [rcl]: Subscription taking message
+[DEBUG] [1783921504.334860596] [rcl]: Subscription taking message
+[DEBUG] [1783921504.334927932] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.334961326] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.359868161] [rcl]: Subscription taking message
+[DEBUG] [1783921504.359872080] [rcl]: Subscription taking message
+[DEBUG] [1783921504.359921196] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.359954658] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.382192289] [rcl]: Subscription taking message
+[DEBUG] [1783921504.382261798] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.383626675] [rcl]: Subscription taking message
+[DEBUG] [1783921504.383700810] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.384858462] [rcl]: Subscription taking message
+[DEBUG] [1783921504.384891290] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.384874562] [rcl]: Subscription taking message
+[DEBUG] [1783921504.384988719] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.409886291] [rcl]: Subscription taking message
+[DEBUG] [1783921504.409905415] [rcl]: Subscription taking message
+[DEBUG] [1783921504.409952123] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.409981836] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.434899501] [rcl]: Subscription taking message
+[DEBUG] [1783921504.434900487] [rcl]: Subscription taking message
+[DEBUG] [1783921504.434941495] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.434995716] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.459861935] [rcl]: Subscription taking message
+[DEBUG] [1783921504.459868541] [rcl]: Subscription taking message
+[DEBUG] [1783921504.459919635] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.459950393] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.484853205] [rcl]: Subscription taking message
+[DEBUG] [1783921504.484862328] [rcl]: Subscription taking message
+[DEBUG] [1783921504.484901495] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.484954568] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.509862947] [rcl]: Subscription taking message
+[DEBUG] [1783921504.509865388] [rcl]: Subscription taking message
+[DEBUG] [1783921504.509926540] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.509973568] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.521202669] [rcl]: Initializing subscription for topic name '/map_updates'
+[DEBUG] [1783921504.521254018] [rcl]: Expanded and remapped topic name '/map_updates'
+[DEBUG] [1783921504.524893065] [rcl]: Subscription initialized
+[DEBUG] [1783921504.525811910] [rcl_action]: Initializing client for action name '/navigate_to_pose'
+[DEBUG] [1783921504.525861976] [rcl]: Initializing client for service name '/navigate_to_pose/_action/send_goal'
+[DEBUG] [1783921504.525883975] [rcl]: Expanded and remapped service name '/navigate_to_pose/_action/send_goal'
+[DEBUG] [1783921504.528215927] [rmw_fastrtps_cpp]: ************ Client Details *********
+[DEBUG] [1783921504.528256099] [rmw_fastrtps_cpp]: Sub Topic rr/navigate_to_pose/_action/send_goalReply
+[DEBUG] [1783921504.528271858] [rmw_fastrtps_cpp]: Pub Topic rq/navigate_to_pose/_action/send_goalRequest
+[DEBUG] [1783921504.528284737] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921504.528572976] [rcl]: Client initialized
+[DEBUG] [1783921504.528599561] [rcl]: Initializing client for service name '/navigate_to_pose/_action/cancel_goal'
+[DEBUG] [1783921504.528618603] [rcl]: Expanded and remapped service name '/navigate_to_pose/_action/cancel_goal'
+[DEBUG] [1783921504.530180365] [rmw_fastrtps_cpp]: ************ Client Details *********
+[DEBUG] [1783921504.530217947] [rmw_fastrtps_cpp]: Sub Topic rr/navigate_to_pose/_action/cancel_goalReply
+[DEBUG] [1783921504.530227777] [rmw_fastrtps_cpp]: Pub Topic rq/navigate_to_pose/_action/cancel_goalRequest
+[DEBUG] [1783921504.530235372] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921504.530448768] [rcl]: Client initialized
+[DEBUG] [1783921504.530477077] [rcl]: Initializing client for service name '/navigate_to_pose/_action/get_result'
+[DEBUG] [1783921504.530502067] [rcl]: Expanded and remapped service name '/navigate_to_pose/_action/get_result'
+[DEBUG] [1783921504.531621871] [rmw_fastrtps_cpp]: ************ Client Details *********
+[DEBUG] [1783921504.531654530] [rmw_fastrtps_cpp]: Sub Topic rr/navigate_to_pose/_action/get_resultReply
+[DEBUG] [1783921504.531663513] [rmw_fastrtps_cpp]: Pub Topic rq/navigate_to_pose/_action/get_resultRequest
+[DEBUG] [1783921504.531670894] [rmw_fastrtps_cpp]: ***********
+[DEBUG] [1783921504.531903396] [rcl]: Client initialized
+[DEBUG] [1783921504.531935223] [rcl]: Initializing subscription for topic name '/navigate_to_pose/_action/feedback'
+[DEBUG] [1783921504.531952981] [rcl]: Expanded and remapped topic name '/navigate_to_pose/_action/feedback'
+[DEBUG] [1783921504.534999009] [rcl]: Subscription initialized
+[DEBUG] [1783921504.535078839] [rcl]: Subscription taking message
+[DEBUG] [1783921504.535065087] [rcl]: Subscription taking message
+[DEBUG] [1783921504.535085321] [rcl]: Initializing subscription for topic name '/navigate_to_pose/_action/status'
+[DEBUG] [1783921504.535218967] [rcl]: Expanded and remapped topic name '/navigate_to_pose/_action/status'
+[DEBUG] [1783921504.535198137] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.535154664] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.536050149] [rcl]: Subscription initialized
+[DEBUG] [1783921504.536068981] [rcl_action]: Action client initialized
+[DEBUG] [1783921504.536120615] [rcl]: Initializing publisher for topic name 'explore/frontiers'
+[DEBUG] [1783921504.536132390] [rcl]: Expanded and remapped topic name '/p13c/explore/frontiers'
+[DEBUG] [1783921504.538013433] [rcl]: Publisher initialized
+[DEBUG] [1783921504.538076564] [rcl]: Initializing publisher for topic name 'explore/status'
+[DEBUG] [1783921504.538088791] [rcl]: Expanded and remapped topic name '/p13c/explore/status'
+[DEBUG] [1783921504.538794940] [rcl]: Publisher initialized
+[DEBUG] [1783921504.538869144] [rcl]: Initializing subscription for topic name 'explore/resume'
+[DEBUG] [1783921504.538883139] [rcl]: Expanded and remapped topic name '/p13c/explore/resume'
+[DEBUG] [1783921504.539501923] [rcl]: Subscription initialized
+[INFO] [1783921504.539543604] [p13c.explore_lite]: Waiting to connect to move_base nav2 server
+[INFO] [1783921504.539662477] [p13c.explore_lite]: Connected to move_base nav2 server
+[DEBUG] [1783921504.539691591] [rcl]: Initializing timer with period: 5000000000ns
+[DEBUG] [1783921504.549254635] [rcl]: Subscription taking message
+[DEBUG] [1783921504.549307455] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.550452516] [rcl]: Subscription taking message
+[DEBUG] [1783921504.550510119] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.559896631] [rcl]: Subscription taking message
+[DEBUG] [1783921504.559984982] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.559901747] [rcl]: Subscription taking message
+[DEBUG] [1783921504.560138741] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.584945753] [rcl]: Subscription taking message
+[DEBUG] [1783921504.584997569] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.585014312] [rcl]: Subscription taking message
+[DEBUG] [1783921504.585072565] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.609898869] [rcl]: Subscription taking message
+[DEBUG] [1783921504.609928276] [rcl]: Subscription taking message
+[DEBUG] [1783921504.609948464] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.610007327] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.634918510] [rcl]: Subscription taking message
+[DEBUG] [1783921504.634958931] [rcl]: Subscription taking message
+[DEBUG] [1783921504.634972231] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.635022582] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.659871483] [rcl]: Subscription taking message
+[DEBUG] [1783921504.659896265] [rcl]: Subscription taking message
+[DEBUG] [1783921504.659919657] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.659958499] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.684850975] [rcl]: Subscription taking message
+[DEBUG] [1783921504.684870825] [rcl]: Subscription taking message
+[DEBUG] [1783921504.684891692] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.684935582] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.709788187] [rcl]: Subscription taking message
+[DEBUG] [1783921504.709798528] [rcl]: Subscription taking message
+[DEBUG] [1783921504.709813923] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.709824418] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.734845626] [rcl]: Subscription taking message
+[DEBUG] [1783921504.734867772] [rcl]: Subscription taking message
+[DEBUG] [1783921504.734888914] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.734943613] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.759626321] [rcl]: Subscription taking message
+[DEBUG] [1783921504.759687051] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.759946110] [rcl]: Subscription taking message
+[DEBUG] [1783921504.759967090] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.759973803] [rcl]: Subscription taking message
+[DEBUG] [1783921504.760039537] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.761803426] [rcl]: Subscription taking message
+[DEBUG] [1783921504.761843999] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.785001975] [rcl]: Subscription taking message
+[DEBUG] [1783921504.785002960] [rcl]: Subscription taking message
+[DEBUG] [1783921504.785106662] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.785161926] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.809949991] [rcl]: Subscription taking message
+[DEBUG] [1783921504.809971513] [rcl]: Subscription taking message
+[DEBUG] [1783921504.810036405] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.810086195] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.834935514] [rcl]: Subscription taking message
+[DEBUG] [1783921504.834942727] [rcl]: Subscription taking message
+[DEBUG] [1783921504.835015657] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.835087181] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.859930536] [rcl]: Subscription taking message
+[DEBUG] [1783921504.859960039] [rcl]: Subscription taking message
+[DEBUG] [1783921504.860021288] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.860082267] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.884924067] [rcl]: Subscription taking message
+[DEBUG] [1783921504.884945445] [rcl]: Subscription taking message
+[DEBUG] [1783921504.884975935] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.885024797] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.909948252] [rcl]: Subscription taking message
+[DEBUG] [1783921504.909974725] [rcl]: Subscription taking message
+[DEBUG] [1783921504.909998714] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.910037579] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.935178048] [rcl]: Subscription taking message
+[DEBUG] [1783921504.935205111] [rcl]: Subscription taking message
+[DEBUG] [1783921504.935247397] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.935271728] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.959930588] [rcl]: Subscription taking message
+[DEBUG] [1783921504.959937838] [rcl]: Subscription taking message
+[DEBUG] [1783921504.960000462] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.960025548] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.968198059] [rcl]: Subscription taking message
+[DEBUG] [1783921504.968277240] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.970388579] [rcl]: Subscription taking message
+[DEBUG] [1783921504.970458796] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.985011701] [rcl]: Subscription taking message
+[DEBUG] [1783921504.985055851] [rcl]: Subscription taking message
+[DEBUG] [1783921504.985088090] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921504.985112769] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.010104061] [rcl]: Subscription taking message
+[DEBUG] [1783921505.010153004] [rcl]: Subscription taking message
+[DEBUG] [1783921505.010264082] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.010203847] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.034903866] [rcl]: Subscription taking message
+[DEBUG] [1783921505.034995797] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.035083129] [rcl]: Subscription taking message
+[DEBUG] [1783921505.035112890] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.059981219] [rcl]: Subscription taking message
+[DEBUG] [1783921505.060063744] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.060151696] [rcl]: Subscription taking message
+[DEBUG] [1783921505.060214614] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.084968448] [rcl]: Subscription taking message
+[DEBUG] [1783921505.084980568] [rcl]: Subscription taking message
+[DEBUG] [1783921505.085046620] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.085101678] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.109916331] [rcl]: Subscription taking message
+[DEBUG] [1783921505.109928478] [rcl]: Subscription taking message
+[DEBUG] [1783921505.109994316] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.110049100] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.134913259] [rcl]: Subscription taking message
+[DEBUG] [1783921505.134976580] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.135735408] [rcl]: Subscription taking message
+[DEBUG] [1783921505.135809689] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.157900016] [rcl]: Subscription taking message
+[DEBUG] [1783921505.157983425] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.159720638] [rcl]: Subscription taking message
+[DEBUG] [1783921505.159788485] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.159951953] [rcl]: Subscription taking message
+[DEBUG] [1783921505.159958134] [rcl]: Subscription taking message
+[DEBUG] [1783921505.159999345] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.160027118] [rcl]: Subscription take succeeded: true
+[ERROR] [1783921505.166360915] [p13c.explore_lite]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691529.224364 but the latest data is at time 1782443010.500593, when looking up transform from frame [base_footprint] to frame [map]
+
+[DEBUG] [1783921505.184954603] [rcl]: Subscription taking message
+[DEBUG] [1783921505.184965918] [rcl]: Subscription taking message
+[DEBUG] [1783921505.185014546] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.185078219] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.186887014] [p13c.explore_lite]: found 20 frontiers
+[DEBUG] [1783921505.186961364] [p13c.explore_lite]: frontier 0 cost: -36.999070
+[DEBUG] [1783921505.186981101] [p13c.explore_lite]: frontier 1 cost: -20.199821
+[DEBUG] [1783921505.187003507] [p13c.explore_lite]: frontier 2 cost: -14.198291
+[DEBUG] [1783921505.187015072] [p13c.explore_lite]: frontier 3 cost: -7.799236
+[DEBUG] [1783921505.187025929] [p13c.explore_lite]: frontier 4 cost: -5.998980
+[DEBUG] [1783921505.187035961] [p13c.explore_lite]: frontier 5 cost: -4.599026
+[DEBUG] [1783921505.187054231] [p13c.explore_lite]: frontier 6 cost: -4.197588
+[DEBUG] [1783921505.187065174] [p13c.explore_lite]: frontier 7 cost: -3.998669
+[DEBUG] [1783921505.187074446] [p13c.explore_lite]: frontier 8 cost: -3.398321
+[DEBUG] [1783921505.187083408] [p13c.explore_lite]: frontier 9 cost: -3.198257
+[DEBUG] [1783921505.187092927] [p13c.explore_lite]: frontier 10 cost: -2.599368
+[DEBUG] [1783921505.187102454] [p13c.explore_lite]: frontier 11 cost: -2.597313
+[DEBUG] [1783921505.187120025] [p13c.explore_lite]: frontier 12 cost: -2.597266
+[DEBUG] [1783921505.187129484] [p13c.explore_lite]: frontier 13 cost: -2.196616
+[DEBUG] [1783921505.187138657] [p13c.explore_lite]: frontier 14 cost: -2.196205
+[DEBUG] [1783921505.187147583] [p13c.explore_lite]: frontier 15 cost: -1.997119
+[DEBUG] [1783921505.187156436] [p13c.explore_lite]: frontier 16 cost: -1.996383
+[DEBUG] [1783921505.187165454] [p13c.explore_lite]: frontier 17 cost: -1.598729
+[DEBUG] [1783921505.187183843] [p13c.explore_lite]: frontier 18 cost: -1.197359
+[DEBUG] [1783921505.187192854] [p13c.explore_lite]: frontier 19 cost: -0.597831
+[DEBUG] [1783921505.187203618] [p13c.explore_lite]: visualising 20 frontiers
+[DEBUG] [1783921505.187757506] [p13c.explore_lite]: Sending goal to move base nav2
+[DEBUG] [1783921505.187838188] [rcl_action]: Sending action goal request
+[DEBUG] [1783921505.187851257] [rcl]: Client sending service request
+[DEBUG] [1783921505.187951022] [rcl_action]: Action goal request sent
+[DEBUG] [1783921505.188009114] [rcl]: Initializing wait set with '0' subscriptions, '2' guard conditions, '0' timers, '0' clients, '0' services
+[DEBUG] [1783921505.188187705] [rcl]: Subscription taking message
+[DEBUG] [1783921505.188216442] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.188240390] [rcl]: Subscription taking message
+[DEBUG] [1783921505.188334463] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.188352940] [p13c.explore_lite]: received full new map, resizing to: 270, 278
+[DEBUG] [1783921505.188407792] [p13c.explore_lite]: full map update, 75060 values
+[DEBUG] [1783921505.191321204] [p13c.explore_lite]: map updated, written 75060 values
+[DEBUG] [1783921505.191431362] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191450928] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191473980] [rcl_action]: Taking action goal response
+[DEBUG] [1783921505.191482993] [rcl]: Client taking service response
+[DEBUG] [1783921505.191527155] [rcl]: Client take response succeeded: true
+[DEBUG] [1783921505.191533476] [rcl_action]: Action goal response taken
+[DEBUG] [1783921505.191580713] [p13c.explore_lite]: Goal ACCEPTED, uuid: d5c0c661be318c17cd24e1f2bbd7cfbc
+[DEBUG] [1783921505.191603897] [rcl_action]: Sending action result request
+[DEBUG] [1783921505.191609847] [rcl]: Client sending service request
+[DEBUG] [1783921505.191647364] [rcl_action]: Action result request sent
+[DEBUG] [1783921505.191713934] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191734168] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191764235] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191772996] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191784558] [rcl_action]: Taking action status
+[DEBUG] [1783921505.191792379] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191827686] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191833789] [rcl_action]: Action status taken
+[DEBUG] [1783921505.191880671] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191891249] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191900361] [rcl_action]: Taking action status
+[DEBUG] [1783921505.191905608] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191913396] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191918531] [rcl_action]: Action status taken
+[DEBUG] [1783921505.191942988] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191952294] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.191974155] [rcl]: Subscription taking message
+[DEBUG] [1783921505.191982428] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.192007007] [rcl]: Subscription taking message
+[DEBUG] [1783921505.192019609] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.192043830] [rcl]: Subscription taking message
+[DEBUG] [1783921505.192052381] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.192073440] [rcl]: Subscription taking message
+[DEBUG] [1783921505.192093640] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.192107594] [rcl]: Subscription taking message
+[DEBUG] [1783921505.192113170] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.192127638] [rcl]: Subscription taking message
+[DEBUG] [1783921505.192133119] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.192146901] [rcl]: Subscription taking message
+[DEBUG] [1783921505.192153494] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.210117330] [rcl]: Subscription taking message
+[DEBUG] [1783921505.210153933] [rcl]: Subscription taking message
+[DEBUG] [1783921505.210181435] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.210250776] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.234846861] [rcl]: Subscription taking message
+[DEBUG] [1783921505.234885448] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.234886620] [rcl]: Subscription taking message
+[DEBUG] [1783921505.234959442] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.259814353] [rcl]: Subscription taking message
+[DEBUG] [1783921505.259868075] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.259848166] [rcl]: Subscription taking message
+[DEBUG] [1783921505.259942090] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.284801425] [rcl]: Subscription taking message
+[DEBUG] [1783921505.284827425] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.284828978] [rcl]: Subscription taking message
+[DEBUG] [1783921505.284885865] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.309779890] [rcl]: Subscription taking message
+[DEBUG] [1783921505.309806402] [rcl]: Subscription taking message
+[DEBUG] [1783921505.309806811] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.309844783] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.334604841] [rcl]: Subscription taking message
+[DEBUG] [1783921505.334659953] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.334884581] [rcl]: Subscription taking message
+[DEBUG] [1783921505.334893411] [rcl]: Subscription taking message
+[DEBUG] [1783921505.334935812] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.334966637] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.336490061] [rcl]: Subscription taking message
+[DEBUG] [1783921505.336527372] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.359865536] [rcl]: Subscription taking message
+[DEBUG] [1783921505.359892824] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.359865373] [rcl]: Subscription taking message
+[DEBUG] [1783921505.359968687] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.384831269] [rcl]: Subscription taking message
+[DEBUG] [1783921505.384858481] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.384941761] [rcl]: Subscription taking message
+[DEBUG] [1783921505.385023114] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.409814498] [rcl]: Subscription taking message
+[DEBUG] [1783921505.409838926] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.409919672] [rcl]: Subscription taking message
+[DEBUG] [1783921505.409992681] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.434811674] [rcl]: Subscription taking message
+[DEBUG] [1783921505.434834186] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.434858898] [rcl]: Subscription taking message
+[DEBUG] [1783921505.434932992] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.459883744] [rcl]: Subscription taking message
+[DEBUG] [1783921505.459981790] [rcl]: Subscription take succeeded: true
+[DEBUG] [1783921505.460113829] [rcl]: Subscription taking message
+[DEBUG] [1783921505.460154347] [rcl]: Subscription take succeeded: true
+[INFO] [1783921505.481506099] [rclcpp]: signal_handler(signum=2)
+[DEBUG] [1783921505.481577793] [rclcpp]: signal_handler(): notifying deferred signal handler
+[DEBUG] [1783921505.481611634] [rclcpp]: deferred_signal_handler(): woken up due to SIGINT/SIGTERM or uninstall
+[DEBUG] [1783921505.481639294] [rclcpp]: deferred_signal_handler(): shutting down
+[DEBUG] [1783921505.481731090] [rclcpp]: deferred_signal_handler(): shutting down rclcpp::Context @ 0x5b4a7604e750, because it had shutdown_on_signal == true
+[DEBUG] [1783921505.481752720] [rcl]: Shutting down ROS client library, for context at address: 0x5b4a7604ee70
+[DEBUG] [1783921505.481808133] [rcl]: Finalizing publisher
+[INFO] [1783921505.481920192] [p13c.explore_lite]: Exploration stopped.
+[DEBUG] [1783921505.481981282] [rcl_action]: Sending action cancel request
+[DEBUG] [1783921505.481991809] [rcl]: Client sending service request
+[DEBUG] [1783921505.482109804] [rcl_action]: Action cancel request sent
+[DEBUG] [1783921505.482131021] [rcl]: Timer canceled
+[DEBUG] [1783921505.482187685] [rcl]: Finalizing event
+[DEBUG] [1783921505.482198636] [rcl]: Event finalized
+[DEBUG] [1783921505.482224443] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.482987325] [rcl]: Publisher finalized
+[DEBUG] [1783921505.483013752] [rcl]: Finalizing publisher
+[DEBUG] [1783921505.483622100] [rcl]: Subscription finalized
+[DEBUG] [1783921505.483645185] [rcl]: Timer canceled
+[DEBUG] [1783921505.483687636] [rcl]: Timer canceled
+[DEBUG] [1783921505.483805504] [rcl_action]: Finalizing action client
+[DEBUG] [1783921505.483824364] [rcl]: Finalizing client
+[DEBUG] [1783921505.484179326] [rcl]: Publisher finalized
+[DEBUG] [1783921505.484255630] [rclcpp]: deferred_signal_handler(): waiting for SIGINT/SIGTERM or uninstall
+[DEBUG] [1783921505.485058388] [rcl]: Client finalized
+[DEBUG] [1783921505.485081390] [rcl]: Finalizing client
+[DEBUG] [1783921505.486108261] [rcl]: Client finalized
+[DEBUG] [1783921505.486131782] [rcl]: Finalizing client
+[DEBUG] [1783921505.487241137] [rcl]: Client finalized
+[DEBUG] [1783921505.487276028] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.487978871] [rcl]: Subscription finalized
+[DEBUG] [1783921505.488002915] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.488610540] [rcl]: Subscription finalized
+[DEBUG] [1783921505.488626699] [rcl_action]: Action client finalized
+[DEBUG] [1783921505.488669183] [rcl]: Finalizing event
+[DEBUG] [1783921505.488696440] [rcl]: Event finalized
+[DEBUG] [1783921505.488707190] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.489389881] [rcl]: Subscription finalized
+[DEBUG] [1783921505.489433053] [rcl]: Finalizing event
+[DEBUG] [1783921505.489441877] [rcl]: Event finalized
+[DEBUG] [1783921505.489451035] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.490219347] [rcl]: Subscription finalized
+[DEBUG] [1783921505.490293594] [rcl]: Finalizing event
+[DEBUG] [1783921505.490300888] [rcl]: Event finalized
+[DEBUG] [1783921505.490307312] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.490981652] [rcl]: Subscription finalized
+[DEBUG] [1783921505.491011662] [rcl]: Finalizing event
+[DEBUG] [1783921505.491017653] [rcl]: Event finalized
+[DEBUG] [1783921505.491023501] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.491850101] [rcl]: Subscription finalized
+[DEBUG] [1783921505.491937352] [rcl]: Finalizing event
+[DEBUG] [1783921505.491950007] [rcl]: Event finalized
+[DEBUG] [1783921505.491960732] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.492615223] [rcl]: Subscription finalized
+[DEBUG] [1783921505.492652044] [rcl]: Finalizing event
+[DEBUG] [1783921505.492734083] [rcl]: Event finalized
+[DEBUG] [1783921505.492745986] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.493464065] [rcl]: Subscription finalized
+[DEBUG] [1783921505.493553116] [rcl]: Finalizing node
+[DEBUG] [1783921505.493786854] [rcl]: Node finalized
+[DEBUG] [1783921505.493869252] [rcl]: Finalizing event
+[DEBUG] [1783921505.493881394] [rcl]: Event finalized
+[DEBUG] [1783921505.493890483] [rcl]: Finalizing publisher
+[DEBUG] [1783921505.494432175] [rcl]: Publisher finalized
+[DEBUG] [1783921505.494459536] [rcl]: Finalizing event
+[DEBUG] [1783921505.494467567] [rcl]: Event finalized
+[DEBUG] [1783921505.494473398] [rcl]: Finalizing publisher
+[DEBUG] [1783921505.495124688] [rcl]: Publisher finalized
+[DEBUG] [1783921505.495171419] [rcl]: Finalizing event
+[DEBUG] [1783921505.495180594] [rcl]: Event finalized
+[DEBUG] [1783921505.495188239] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.495711502] [rcl]: Subscription finalized
+[DEBUG] [1783921505.495741429] [rcl]: Finalizing event
+[DEBUG] [1783921505.495747525] [rcl]: Event finalized
+[DEBUG] [1783921505.495752268] [rcl]: Finalizing subscription
+[DEBUG] [1783921505.496236543] [rcl]: Subscription finalized
+[DEBUG] [1783921505.496276922] [rcl]: Finalizing service
+[DEBUG] [1783921505.497065681] [rcl]: Service finalized
+[DEBUG] [1783921505.497089947] [rcl]: Finalizing service
+[DEBUG] [1783921505.497857969] [rcl]: Service finalized
+[DEBUG] [1783921505.497874474] [rcl]: Finalizing service
+[DEBUG] [1783921505.498353656] [rcl]: Service finalized
+[DEBUG] [1783921505.498365899] [rcl]: Finalizing service
+[DEBUG] [1783921505.498785235] [rcl]: Service finalized
+[DEBUG] [1783921505.498798960] [rcl]: Finalizing service
+[DEBUG] [1783921505.499199076] [rcl]: Service finalized
+[DEBUG] [1783921505.499209011] [rcl]: Finalizing service
+[DEBUG] [1783921505.499606575] [rcl]: Service finalized
+[DEBUG] [1783921505.499620591] [rcl]: Finalizing event
+[DEBUG] [1783921505.499634020] [rcl]: Event finalized
+[DEBUG] [1783921505.499637446] [rcl]: Finalizing publisher
+[DEBUG] [1783921505.499973383] [rcl]: Publisher finalized
+[DEBUG] [1783921505.500127173] [rcl]: Finalizing node
+[DEBUG] [1783921505.503377095] [rcl]: Node finalized
+[DEBUG] [1783921505.503414318] [rclcpp]: SignalHandler::uninstall(): notifying deferred signal handler
+[DEBUG] [1783921505.503437648] [rclcpp]: deferred_signal_handler(): woken up due to SIGINT/SIGTERM or uninstall
+[DEBUG] [1783921505.503453882] [rclcpp]: deferred_signal_handler(): signal handling uninstalled
+[DEBUG] [1783921505.503554760] [rclcpp]: signal handler uninstalled

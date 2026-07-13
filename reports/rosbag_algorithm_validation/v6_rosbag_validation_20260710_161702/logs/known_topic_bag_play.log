@@ -1,0 +1,18 @@
+stdin is not a terminal device. Keyboard handling disabled.getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 16:41:52.121 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 16:41:52.121 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 16:41:52.121 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783672912.145453526] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+[INFO] [1783672912.145546640] [rosbag2_player]: Set rate to 1
+[INFO] [1783672912.158908629] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1783672912.158966657] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1783672912.158983415] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1783672912.158996374] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1783672912.159007920] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1783672912.159533787] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+[INFO] [1783672944.595853547] [rclcpp]: signal_handler(signum=15)
+[ERROR] [1783672944.596912801] [rosbag2_player]: Failed to publish message on '/usb_cam/left/image_raw' topic. 
+Error: %sfailed to publish serialized message: publisher's context is invalid, at ./src/rcl/publisher.c:389

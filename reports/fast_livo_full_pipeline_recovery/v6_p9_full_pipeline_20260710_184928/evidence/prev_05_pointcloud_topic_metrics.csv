@@ -1,0 +1,4 @@
+topic,message_count,nonempty_ratio,median_points,frame_id,bbox_x_m,bbox_y_m,bbox_z_m,status
+/cloud_registered,0,,,,,,,ABSENT_IN_BAG_OR_NO_OUTPUT
+/Laser_map,0,,,,,,,ABSENT_IN_BAG_OR_NO_OUTPUT
+/bimodal/map_3d/pointcloud,0,,,,,,,ABSENT_IN_BAG_OR_NO_OUTPUT

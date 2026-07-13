@@ -1,0 +1,42 @@
+# P7A1 Git State
+
+custom_git_dir_used=PASS
+git_branch_before=dev/p7a-real-bag-mapping-planning-shadow-test-20260706_163631
+git_commit_before=6d8c5f169c7a387f18b2fa0b42f9cbcec629f429
+
+## status
+位于分支 dev/p7a-real-bag-mapping-planning-shadow-test-20260706_163631
+未跟踪的文件:
+  （使用 "git add <文件>..." 以包含要提交的内容）
+	latest_p6f0_audit_only_visual_mapping_review.md
+
+提交为空，但是存在尚未跟踪的文件（使用 "git add" 建立跟踪）
+
+## status_short
+?? latest_p6f0_audit_only_visual_mapping_review.md
+
+## log
+* 6d8c5f1 (HEAD -> dev/p7a-real-bag-mapping-planning-shadow-test-20260706_163631) P7A real bag mapping planning shadow test
+* a903224 (dev/p6f-jetson-on-device-build-runtime-20260706_153741) P6F Jetson on-device build and runtime dry-run for P6F6B baseline
+* 5a08772 (dev/p6f6b-display-rviz-presentation-preset-20260706_151008) P6F6B display RViz visual acceptance and presentation preset
+* f55b880 (dev/p6f5b-live-demo-startup-status-fix-20260706_115448) P6F5B fix semantic live demo startup and status check
+* 0d18f35 (dev/p6f5-free-unknown-occupied-semantic-layers-20260706_101636) P6F5 free unknown occupied semantic layers
+* 28d1f30 (dev/p6f4b-pose-synchronized-reveal-fix-20260705_203421) P6F4B pose synchronized reveal fix
+* 6e1219e (dev/p6f4a-map-frame-pointcloud-ingestion-semantic-fix-20260705_190753) P6F4A map frame pointcloud ingestion semantic fix
+* 1e0c727 (dev/p6f2b-runtime-publisher-supervision-tf-fix-20260705_104539) P6F2B runtime publisher supervision and TF startup fix
+* 77e763a (dev/p6f2-fuel-tare-logic-alignment-collision-safe-planning-20260705_094051) P6F2 FUEL TARE logic alignment and collision safe planning
+* 4ab148e (dev/p6f1-visual-cleanup-only-20260704_233916) P6F1 visual cleanup only for modal unknown exploration demo
+* c33e9f7 (tag: p6e-stable-modal-unknown-exploration-20260704, dev/p6e-final-modal-exploration-stability-20260702_215344) P6E final modal exploration stability and performance acceptance
+* a3b01e8 (dev/p6d-modal-unknown-exploration-acceptance-20260702_212829) P6D modal unknown environment exploration acceptance
+* 7e73d25 (dev/p6c-real-sensor-modal-input-dry-run-20260702_204443) P6C real sensor modal input dry-run
+* 2b4df63 (dev/p6b-modal-interface-algorithm-selector-20260702_173454) P6B modal interface and algorithm selector
+* eb46476 (tag: p6a-jetson-deployment-prep-20260702, origin/p6a-deployment-baseline-20260702, dev/p6a-jetson-deployment-prep-20260702_164031) P6A Jetson deployment prep and runtime hardening
+* 35d1450 (tag: p5c-sensor-interface-freeze-20260702, origin/p5b-p5c-final-baseline, origin/dev/p5c-sensor-interface-freeze-20260702_160737, dev/p5c-sensor-interface-freeze-20260702_160737) P5C sensor input interface freeze and manual backup prep
+* 4882bd1 (dev/p5b-visual-explainability-20260702_150051) P5B visual explainability and realistic scene demo
+* 5752963 (tag: p5a-final-baseline-20260702, dev/p5a-full-bimodal-demo-20260702_124911) Document P5A final baseline reproduction
+* 1e13b38 P5A full bimodal exploration demo acceptance gate
+* f9dd874 (dev/p4b-ground-3d-quality-20260702_111725) P4B Ground 3D wrapper quality optimization
+
+## remote
+origin	https://github.com/PerryFish/3DPlanner_FULL.git (fetch)
+origin	https://github.com/PerryFish/3DPlanner_FULL.git (push)

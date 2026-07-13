@@ -1,0 +1,16 @@
+
+Files:             rosbag2_2026_06_26-11_03_11_0.db3
+Bag size:          27.6 GiB
+Storage id:        sqlite3
+Duration:          412.361266549s
+Start:             Jun 26 2026 11:03:12.162757363 (1782442992.162757363)
+End:               Jun 26 2026 11:10:04.524023912 (1782443404.524023912)
+Messages:          114603
+Topic information: Topic: /usb_cam/left/image_raw | Type: sensor_msgs/msg/Image | Count: 10111 | Serialization Format: cdr
+                   Topic: /mavros/global_position/raw/satellites | Type: std_msgs/msg/UInt32 | Count: 1929 | Serialization Format: cdr
+                   Topic: /mavros/global_position/raw/gps_vel | Type: geometry_msgs/msg/TwistStamped | Count: 1941 | Serialization Format: cdr
+                   Topic: /mavros/global_position/raw/fix | Type: sensor_msgs/msg/NavSatFix | Count: 1965 | Serialization Format: cdr
+                   Topic: /livox/lidar | Type: livox_ros_driver2/msg/CustomMsg | Count: 4123 | Serialization Format: cdr
+                   Topic: /localization/pose | Type: geometry_msgs/msg/PoseStamped | Count: 12060 | Serialization Format: cdr
+                   Topic: /livox/imu | Type: sensor_msgs/msg/Imu | Count: 82474 | Serialization Format: cdr
+

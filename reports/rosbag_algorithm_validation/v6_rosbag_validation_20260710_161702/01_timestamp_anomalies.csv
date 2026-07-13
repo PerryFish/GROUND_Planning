@@ -1,0 +1,4 @@
+topic,timestamp_reverse_count,gaps_over_5x_median,max_gap_sec,median_gap_sec
+/livox/imu,0,18,0.054622507,0.004913903
+/localization/pose,0,316,0.401390967,0.033194102
+/usb_cam/left/image_raw,0,1,0.257876683,0.0365137425

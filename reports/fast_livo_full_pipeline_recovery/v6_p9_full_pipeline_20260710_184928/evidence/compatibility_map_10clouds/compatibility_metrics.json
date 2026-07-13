@@ -1,0 +1,57 @@
+{
+  "localization_source": "/localization/pose",
+  "lidar_source": "/livox/lidar",
+  "mapping_backend": "REAL_BAG_POSE_CLOUD_COMPATIBILITY_BACKEND",
+  "extrinsic_source": "fast_livo/config/mid360.yaml extrin_calib extrinsic_T/extrinsic_R",
+  "extrinsic_T": [
+    0.04165,
+    0.02326,
+    -0.0284
+  ],
+  "extrinsic_R": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "selected_segment_start": 1782443191.5507421,
+  "selected_segment_end": 1782443343.3142118,
+  "selected_segment_duration_sec": 151.76346969604492,
+  "selected_segment_pose_count": 4548,
+  "selected_segment_path_length_m": 261.0785155526683,
+  "reset_event_count": 25,
+  "lidar_messages_in_segment": 11,
+  "lidar_messages_used": 10,
+  "lidar_messages_skipped_no_pose": 0,
+  "raw_points_seen": 200064,
+  "finite_points_used": 114158,
+  "voxel_size_m": 0.3,
+  "voxel_count": 39616,
+  "bbox_x_m": 57.694273345758816,
+  "bbox_y_m": 106.05320775717213,
+  "bbox_z_m": 42.07407016264311,
+  "map_resolution_m": 0.3,
+  "map_width": 213,
+  "map_height": 374,
+  "map_origin_x": -27.16118888667537,
+  "map_origin_y": -53.29594659750414,
+  "map_unknown_cells": 78396,
+  "map_free_cells": 202,
+  "map_occupied_cells": 1064,
+  "map_unknown_ratio": 0.9841078556902915,
+  "map_free_ratio": 0.0025357133890688156,
+  "map_occupied_ratio": 0.013356430920639702,
+  "ply_path": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/fast_livo_full_pipeline_recovery/v6_p9_full_pipeline_20260710_184928/evidence/compatibility_map_10clouds/compatibility_map_voxels.ply",
+  "map_yaml_path": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/fast_livo_full_pipeline_recovery/v6_p9_full_pipeline_20260710_184928/evidence/compatibility_map_10clouds/compatibility_map.yaml"
+}

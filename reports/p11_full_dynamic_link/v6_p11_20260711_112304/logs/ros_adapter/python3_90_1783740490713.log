@@ -1,0 +1,24 @@
+[INFO] [1783740490.735347325] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783740490.737459543] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p11_adapter_full_20260711_112304/rosbag2_v6_p11_adapter_full_20260711_112304_0.db3' for READ_WRITE.
+[INFO] [1783740490.738351130] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783740490.738391722] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783740490.741735904] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1783740490.742583201] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783740490.744213225] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1783740490.744786725] [rosbag2_recorder]: Subscribed to topic '/ground/odom'
+[INFO] [1783740490.744863648] [rosbag2_recorder]: Recording...
+[INFO] [1783740490.853297028] [rosbag2_recorder]: Subscribed to topic '/validation/fast_livo/laser_map'
+[INFO] [1783740490.855086971] [rosbag2_recorder]: Subscribed to topic '/ground/map_2d'
+[INFO] [1783740490.856343181] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1783740490.858581084] [rosbag2_recorder]: Subscribed to topic '/bimodal/map_3d/status'
+[INFO] [1783740490.859779803] [rosbag2_recorder]: Subscribed to topic '/bimodal/map_3d/local_registered'
+[INFO] [1783740490.860933074] [rosbag2_recorder]: Subscribed to topic '/ground/projection_status'
+[INFO] [1783740490.862516064] [rosbag2_recorder]: Subscribed to topic '/bimodal/localization/pose'
+[INFO] [1783740490.863844070] [rosbag2_recorder]: Subscribed to topic '/Laser_map'
+[INFO] [1783740490.865131663] [rosbag2_recorder]: Subscribed to topic '/bimodal/map_3d/pointcloud'
+[INFO] [1783740490.866246396] [rosbag2_recorder]: Subscribed to topic '/validation/fast_livo/laser_map_increment'
+[INFO] [1783740490.867161536] [rosbag2_recorder]: Subscribed to topic '/validation/fast_livo/laser_map_status'
+[INFO] [1783740490.867200364] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1783740919.564889615] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783740919.569583385] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783740919.569888358] [rosbag2_recorder]: Recording stopped

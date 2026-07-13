@@ -1,0 +1,12 @@
+{
+  "client_created_member_log": true,
+  "client_finalized": false,
+  "client_finalized_before_cleanup": false,
+  "client_initialized": true,
+  "created_line": 327,
+  "destructor_line": 0,
+  "finalized_line": 0,
+  "initialized_line": 326,
+  "result": "PASS",
+  "signal_line": 0
+}

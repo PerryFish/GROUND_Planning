@@ -1,0 +1,24 @@
+# Stable V8.14 Release Audit
+
+generated_at=2026-07-03T13:50:23+08:00
+
+GROUND_EXPLORE_V4_STABLE_V8_14_RELEASE_AUDIT
+root=/home/nuaa/ZHY/Ground_Explore_v4
+stable_version=V8.14
+main_run_script=scripts/host_run_persistent_interactive_rviz_return_home_v8_14.sh
+emergency_stop_script=scripts/emergency_stop_ground_v8_14.sh
+algorithm_modified=NO
+gazebo_runtime_test_performed=NO
+rviz_runtime_test_performed=NO
+v8_14_main_script_present=YES
+v8_14_emergency_stop_present=YES
+v8_14_interactive_rviz_present=YES
+v8_14_return_home_present=YES
+v8_14_release_docs_present=YES
+large_file_guard_report=reports/STABLE_V8_14_LARGE_FILE_GUARD.md
+release_audit_status=PASS
+git_commit_attempted=YES
+git_commit_result=FAIL
+git_commit_blocker=READ_ONLY_GIT_METADATA
+remote_origin_exists=NO
+manual_upload_required=YES

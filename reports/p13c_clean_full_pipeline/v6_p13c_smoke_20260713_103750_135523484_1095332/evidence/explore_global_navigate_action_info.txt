@@ -1,0 +1,6 @@
+command_rc=0
+Action: /navigate_to_pose
+Action clients: 1
+    /p13c/explore_lite
+Action servers: 1
+    /p13c/explore_goal_guard

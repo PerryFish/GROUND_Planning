@@ -1,0 +1,260 @@
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:59:    # nav2_bt_navigator/navigate_to_pose_w_replanning_and_recovery.xml
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:73:    - nav2_clear_costmap_service_bt_node
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:93:    - nav2_navigate_to_pose_action_bt_node
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:169:local_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:170:  local_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:181:        plugin: "nav2_costmap_2d::InflationLayer"
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:185:        plugin: "nav2_costmap_2d::ObstacleLayer"
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:198:      always_send_full_costmap: True
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:200:  local_costmap_client:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:203:  local_costmap_rclcpp_node:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:207:global_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:208:  global_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:225:      always_send_full_costmap: True
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:227:  global_costmap_client:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:230:  global_costmap_rclcpp_node:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:256:    costmap_topic: local_costmap/costmap_raw
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml:257:    footprint_topic: local_costmap/published_footprint
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:59:    # nav2_bt_navigator/navigate_to_pose_w_replanning_and_recovery.xml
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:73:    - nav2_clear_costmap_service_bt_node
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:93:    - nav2_navigate_to_pose_action_bt_node
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:169:local_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:170:  local_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:181:        plugin: "nav2_costmap_2d::InflationLayer"
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:185:        plugin: "nav2_costmap_2d::ObstacleLayer"
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:198:      always_send_full_costmap: True
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:200:  local_costmap_client:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:203:  local_costmap_rclcpp_node:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:207:global_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:208:  global_costmap:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:225:      always_send_full_costmap: True
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:227:  global_costmap_client:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:230:  global_costmap_rclcpp_node:
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:256:    costmap_topic: local_costmap/costmap_raw
+p10_explore_ws/src/m-explore-ros2/map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml:257:    footprint_topic: local_costmap/published_footprint
+p10_explore_ws/src/m-explore-ros2/explore_lite_msgs/msg/ExploreStatus.msg:5:# EXPLORATION_COMPLETE: No frontiers remaining, exploration finished
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:8:#include "nav2_costmap_2d/costmap_2d_ros.hpp"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:10:namespace frontier_exploration
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:16: * @param costmap Reference to map data
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:20:                                 const nav2_costmap_2d::Costmap2D& costmap)
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:25:  unsigned int size_x_ = costmap.getSizeInCellsX(),
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:26:               size_y_ = costmap.getSizeInCellsY();
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:53: * @param costmap Reference to map data
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:57:                                 const nav2_costmap_2d::Costmap2D& costmap)
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:60:  std::vector<unsigned int> out = nhood4(idx, costmap);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:62:  unsigned int size_x_ = costmap.getSizeInCellsX(),
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:63:               size_y_ = costmap.getSizeInCellsY();
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:90: * @param costmap Reference to map data
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:94:                 const nav2_costmap_2d::Costmap2D& costmap)
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:96:  const unsigned char* map = costmap.getCharMap();
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:97:  const unsigned int size_x = costmap.getSizeInCellsX(),
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:98:                     size_y = costmap.getSizeInCellsY();
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:124:    for (unsigned nbr : nhood8(idx, costmap)) {
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_tools.h:134:}  // namespace frontier_exploration
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:50:#include "nav2_costmap_2d/costmap_2d_ros.hpp"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:68:   * @brief Get the pose of the robot in the global frame of the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:69:   * @return pose of the robot in the global frame of the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:74:   * @brief Return a pointer to the "master" costmap which receives updates from
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:79:  nav2_costmap_2d::Costmap2D* getCostmap()
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:81:    return &costmap_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:85:   * @brief Return a pointer to the "master" costmap which receives updates from
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:90:  const nav2_costmap_2d::Costmap2D* getCostmap() const
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:92:    return &costmap_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:96:   * @brief  Returns the global frame of the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:97:   * @return The global frame of the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:105:   * @brief  Returns the local frame of the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:106:   * @return The local frame of the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:117:  nav2_costmap_2d::Costmap2D costmap_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:118:  bool costmap_received_ = false;  ///< @brief Flag indicating whether costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:124:  std::string global_frame_;      ///< @brief The global frame for the costmap
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:130:  rclcpp::Subscription<nav_msgs::msg::OccupancyGrid>::SharedPtr costmap_sub_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h:132:      costmap_updates_sub_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:41:#include <explore/costmap_client.h>
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:42:#include <explore/frontier_search.h>
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:56:#include "nav2_msgs/action/navigate_to_pose.hpp"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:61:#define ACTION_NAME "NavigateToPose"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:63:#define ACTION_NAME "NavigateToPose"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:65:#define ACTION_NAME "navigate_to_pose"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:85:      rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose>;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:91:  void makePlan();
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:94:  //  * @brief  Publish a frontiers as markers
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:97:      const std::vector<frontier_exploration::Frontier>& frontiers);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:106:                   const geometry_msgs::msg::Point& frontier_goal);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:120:  Costmap2DClient costmap_client_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:121:  rclcpp_action::Client<nav2_msgs::action::NavigateToPose>::SharedPtr
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:122:      move_base_client_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:123:  frontier_exploration::FrontierSearch search_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/explore.h:130:  std::vector<geometry_msgs::msg::Point> frontier_blacklist_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:4:#include "nav2_costmap_2d/costmap_2d_ros.hpp"
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:6:namespace frontier_exploration
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:9: * @brief Represents a frontier
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:23: * @brief Thread-safe implementation of a frontier-search task for an input
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:24: * costmap.
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:29:  FrontierSearch() : logger_(rclcpp::get_logger("frontier_search")) {} // Default constructor for the logger
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:33:   * @param costmap Reference to costmap data to search.
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:35:  FrontierSearch(nav2_costmap_2d::Costmap2D* costmap, double potential_scale,
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:36:                 double gain_scale, double min_frontier_size, rclcpp::Logger logger);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:41:   * @return List of frontiers, if any
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:47:   * @brief Starting from an initial cell, build a frontier from valid adjacent
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:49:   * @param initial_cell Index of cell to start frontier building
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:51:   * @param frontier_flag Flag vector indicating which cells are already marked
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:52:   * as frontiers
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:53:   * @return new frontier
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:56:                            std::vector<bool>& frontier_flag);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:60:   * for a new frontier.
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:62:   * @param frontier_flag Flag vector indicating which cells are already marked
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:63:   * as frontiers
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:64:   * @return true if the cell is frontier cell
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:67:                         const std::vector<bool>& frontier_flag);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:70:   * @brief computes frontier cost
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:73:   * @param frontier frontier for which compute the cost
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:74:   * @return cost of the frontier
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:76:  double frontierCost(const Frontier& frontier);
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:79:  nav2_costmap_2d::Costmap2D* costmap_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:83:  double min_frontier_size_;
+p10_explore_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h:86:}  // namespace frontier_exploration
+p10_explore_ws/src/m-explore-ros2/explore/CMakeLists.txt:45:find_package(nav2_costmap_2d REQUIRED)
+p10_explore_ws/src/m-explore-ros2/explore/CMakeLists.txt:57:  nav2_costmap_2d
+p10_explore_ws/src/m-explore-ros2/explore/CMakeLists.txt:81:  src/costmap_client.cpp
+p10_explore_ws/src/m-explore-ros2/explore/CMakeLists.txt:83:  src/frontier_search.cpp
+p10_explore_ws/src/m-explore-ros2/explore/CMakeLists.txt:98:  nav2_costmap_2d::filters
+p10_explore_ws/src/m-explore-ros2/explore/CMakeLists.txt:137:  nav2_costmap_2d
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:59:  , costmap_client_(*this, &tf_buffer_)
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:64:  double min_frontier_size;
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:71:  this->declare_parameter<float>("min_frontier_size", 0.5);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:80:  this->get_parameter("min_frontier_size", min_frontier_size);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:85:  move_base_client_ =
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:86:      rclcpp_action::create_client<nav2_msgs::action::NavigateToPose>(
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:89:  search_ = frontier_exploration::FrontierSearch(costmap_client_.getCostmap(),
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:91:                                                 min_frontier_size, logger_);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:96:                                                                     "frontier"
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:111:  RCLCPP_INFO(logger_, "Waiting to connect to move_base nav2 server");
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:112:  move_base_client_->wait_for_action_server();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:113:  RCLCPP_INFO(logger_, "Connected to move_base nav2 server");
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:118:    std::string map_frame = costmap_client_.getGlobalFrameID();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:134:      [this]() { makePlan(); });
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:139:  makePlan();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:157:    const std::vector<frontier_exploration::Frontier>& frontiers)
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:163:  RCLCPP_DEBUG(logger_, "visualising %lu frontiers", frontiers.size());
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:168:  m.header.frame_id = costmap_client_.getGlobalFrameID();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:170:  m.ns = "frontiers";
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:181:  // weighted frontiers are always sorted
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:182:  double min_cost = frontiers.empty() ? 0. : frontiers.front().cost;
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:186:  for (auto& frontier : frontiers) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:195:    m.points = frontier.points;
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:196:    if (goalOnBlacklist(frontier.centroid)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:205:    m.pose.position = frontier.centroid;
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:206:    // scale frontier according to its cost (costier frontiers will be smaller)
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:207:    double scale = std::min(std::abs(min_cost * 0.4 / frontier.cost), 0.5);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:229:void Explore::makePlan()
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:231:  // find frontiers
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:232:  auto pose = costmap_client_.getRobotPose();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:233:  // get frontiers sorted according to cost
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:234:  auto frontiers = search_.searchFrom(pose.position);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:235:  RCLCPP_DEBUG(logger_, "found %lu frontiers", frontiers.size());
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:236:  for (size_t i = 0; i < frontiers.size(); ++i) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:237:    RCLCPP_DEBUG(logger_, "frontier %zd cost: %f", i, frontiers[i].cost);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:240:  if (frontiers.empty()) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:241:    RCLCPP_WARN(logger_, "No frontiers found, stopping.");
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:249:  // publish frontiers as visualization markers
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:251:    visualizeFrontiers(frontiers);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:254:  // find non blacklisted frontier
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:255:  auto frontier =
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:256:      std::find_if_not(frontiers.begin(), frontiers.end(),
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:257:                       [this](const frontier_exploration::Frontier& f) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:260:  if (frontier == frontiers.end()) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:261:    RCLCPP_WARN(logger_, "All frontiers traversed/tried out, stopping.");
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:268:  geometry_msgs::msg::Point target_position = frontier->centroid;
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:274:  if (!same_goal || prev_distance_ > frontier->min_distance) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:277:    prev_distance_ = frontier->min_distance;
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:284:    frontier_blacklist_.push_back(target_position);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:286:    makePlan();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:290:  // ensure only first call of makePlan was set resuming to true
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:302:  // send goal to move_base if we have something new to pursue
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:303:  auto goal = nav2_msgs::action::NavigateToPose::Goal();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:306:  goal.pose.header.frame_id = costmap_client_.getGlobalFrameID();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:311:      nav2_msgs::action::NavigateToPose>::SendGoalOptions();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:330:  move_base_client_->async_send_goal(goal, send_goal_options);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:340:  auto goal = nav2_msgs::action::NavigateToPose::Goal();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:343:  goal.pose.header.frame_id = costmap_client_.getGlobalFrameID();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:347:      rclcpp_action::Client<nav2_msgs::action::NavigateToPose>::SendGoalOptions();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:357:  move_base_client_->async_send_goal(goal, send_goal_options);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:362:  nav2_costmap_2d::Costmap2D* costmap2d = costmap_client_.getCostmap();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:365:  for (auto& frontier_goal : frontier_blacklist_) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:366:    double x_diff = fabs(goal.x - frontier_goal.x);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:367:    double y_diff = fabs(goal.y - frontier_goal.y);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:369:    if (x_diff < tolerace * costmap2d->getResolution() &&
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:370:        y_diff < tolerace * costmap2d->getResolution())
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:377:                          const geometry_msgs::msg::Point& frontier_goal) {
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:393:        RCLCPP_DEBUG(logger_, "Goal aborted with error_code=%d (%s) — blacklisting frontier",
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:396:        frontier_blacklist_.push_back(frontier_goal);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:402:      RCLCPP_DEBUG(logger_, "Goal aborted — blacklisting frontier");
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:403:      frontier_blacklist_.push_back(frontier_goal);
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:405:      // If it was aborted probably because we've found another frontier goal,
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:417:  // execute via timer to prevent dead lock in move_base_client (this is
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:418:  // callback for sendGoal, which is called in makePlan). the timer must live
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:421:  //     ros::Duration(0, 0), [this](const ros::TimerEvent&) { makePlan(); },
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:426:  makePlan();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:449:  move_base_client_->async_cancel_all_goals();
+p10_explore_ws/src/m-explore-ros2/explore/src/explore.cpp:467:  makePlan();
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:1:#include <explore/costmap_tools.h>
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:2:#include <explore/frontier_search.h>
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:7:#include "nav2_costmap_2d/cost_values.hpp"
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:9:namespace frontier_exploration
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:11:using nav2_costmap_2d::FREE_SPACE;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:12:using nav2_costmap_2d::LETHAL_OBSTACLE;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:13:using nav2_costmap_2d::NO_INFORMATION;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:15:FrontierSearch::FrontierSearch(nav2_costmap_2d::Costmap2D* costmap,
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:17:                               double min_frontier_size, rclcpp::Logger logger)
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:18:  : costmap_(costmap)
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:21:  , min_frontier_size_(min_frontier_size)
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:29:  std::vector<Frontier> frontier_list;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:31:  // Sanity check that robot is inside costmap bounds before searching
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:33:  if (!costmap_->worldToMap(position.x, position.y, mx, my)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:34:    RCLCPP_ERROR(logger_, "[FrontierSearch] Robot out of costmap bounds, cannot search for frontiers");
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:35:    return frontier_list;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:39:  std::lock_guard<nav2_costmap_2d::Costmap2D::mutex_t> lock(
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:40:      *(costmap_->getMutex()));
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:42:  map_ = costmap_->getCharMap();
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:43:  size_x_ = costmap_->getSizeInCellsX();
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:44:  size_y_ = costmap_->getSizeInCellsY();
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:46:  // initialize flag arrays to keep track of visited and frontier cells
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:47:  std::vector<bool> frontier_flag(size_x_ * size_y_, false);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:54:  unsigned int clear, pos = costmap_->getIndex(mx, my);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:55:  if (nearestCell(clear, pos, FREE_SPACE, *costmap_)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:68:    for (unsigned nbr : nhood4(idx, *costmap_)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:74:        // check if cell is new frontier cell (unvisited, NO_INFORMATION, free
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:76:      } else if (isNewFrontierCell(nbr, frontier_flag)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:77:        frontier_flag[nbr] = true;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:78:        Frontier new_frontier = buildNewFrontier(nbr, pos, frontier_flag);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:79:        if (new_frontier.size * costmap_->getResolution() >=
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:80:            min_frontier_size_) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:81:          frontier_list.push_back(new_frontier);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:87:  // set costs of frontiers
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:88:  for (auto& frontier : frontier_list) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:89:    frontier.cost = frontierCost(frontier);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:92:      frontier_list.begin(), frontier_list.end(),
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:95:  return frontier_list;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:100:                                          std::vector<bool>& frontier_flag)
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:102:  // initialize frontier structure
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:109:  // record initial contact point for frontier
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:111:  costmap_->indexToCells(initial_cell, ix, iy);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:112:  costmap_->mapToWorld(ix, iy, output.initial.x, output.initial.y);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:121:  costmap_->indexToCells(reference, rx, ry);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:122:  costmap_->mapToWorld(rx, ry, reference_x, reference_y);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:128:    // try adding cells in 8-connected neighborhood to frontier
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:129:    for (unsigned int nbr : nhood8(idx, *costmap_)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:130:      // check if neighbour is a potential frontier cell
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:131:      if (isNewFrontierCell(nbr, frontier_flag)) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:132:        // mark cell as frontier
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:133:        frontier_flag[nbr] = true;
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:136:        costmap_->indexToCells(nbr, mx, my);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:137:        costmap_->mapToWorld(mx, my, wx, wy);
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:144:        // update frontier size
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:147:        // update centroid of frontier
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:151:        // determine frontier's distance from robot, going by closest gridcell
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:167:  // average out frontier centroid
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:174:                                       const std::vector<bool>& frontier_flag)
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:176:  // check that cell is unknown and not already marked as frontier
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:177:  if (map_[idx] != NO_INFORMATION || frontier_flag[idx]) {
+p10_explore_ws/src/m-explore-ros2/explore/src/frontier_search.cpp:181:  // frontier cells should have at least one cell in 4-connected neighbourhood

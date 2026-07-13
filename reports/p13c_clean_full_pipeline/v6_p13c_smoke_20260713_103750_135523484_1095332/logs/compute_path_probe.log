@@ -1,0 +1,10 @@
+{
+  "compute_probe_action_found": false,
+  "compute_probe_collision_check": "NOT_RUN",
+  "compute_probe_counted_as_explore_success": false,
+  "compute_probe_goal_free": false,
+  "compute_probe_path_length": 0.0,
+  "compute_probe_path_pose_count": 0,
+  "compute_probe_result": "TF_NOT_READY:LookupException:\"map\" passed to lookupTransform argument target_frame does not exist. ",
+  "notice": "MANUAL_COMPUTE_PROBE_NOT_COUNTED_AS_EXPLORE_SUCCESS"
+}

@@ -1,0 +1,17 @@
+scan:
+  min_hz: 5.0
+  recommended_hz: 10.0
+  timeout_sec: 5
+
+odom:
+  min_hz: 10.0
+  recommended_hz: 20.0
+  timeout_sec: 5
+
+tf:
+  timeout_sec: 10
+  max_tf_age_sec: 0.5
+
+safety:
+  cmd_vel_publish_allowed: false
+  active_control_allowed: false

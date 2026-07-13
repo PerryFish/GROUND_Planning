@@ -1,0 +1,5 @@
+package,status
+Livox-SDK2,PASS
+livox_ros_driver2,PASS
+vikit_ros,FAIL_MISSING_VIKIT_COMMON
+fast_livo,NOT_PROCESSED_DEPENDENCY_FAILED

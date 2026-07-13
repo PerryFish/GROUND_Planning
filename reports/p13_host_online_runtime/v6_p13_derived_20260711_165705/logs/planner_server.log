@@ -1,0 +1,42 @@
+[INFO] [1783760235.351542263] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783760235.354809943] [planner_server]: Creating
+[INFO] [1783760235.365265633] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1783760235.366083385] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1783760236.067261837] [planner_server]: Configuring
+[INFO] [1783760236.067357638] [global_costmap.global_costmap]: Configuring
+[INFO] [1783760236.076359148] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1783760236.083834371] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1783760236.085622328] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1783760236.085671520] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1783760236.086086711] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1783760236.099369032] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 270 X 278 at 0.200000 m/pix
+[INFO] [1783760236.099907380] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1783760236.099984374] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1783760236.100420942] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1783760239.291653457] [planner_server]: Activating
+[INFO] [1783760239.291807562] [global_costmap.global_costmap]: Activating
+[INFO] [1783760239.291857110] [global_costmap.global_costmap]: Checking transform
+[INFO] [1783760239.292126585] [global_costmap.global_costmap]: start
+[INFO] [1783760240.342323988] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1783760240.344316107] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[WARN] [1783764304.626562085] [tf2_buffer]: Detected jump back in time. Clearing TF buffer.
+[ERROR] [1783764305.878406407] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+
+[ERROR] [1783764306.879087639] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+
+[ERROR] [1783764307.908362828] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+
+[ERROR] [1783764308.877746162] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+
+[ERROR] [1783764309.878475583] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+
+[ERROR] [1783764310.877878492] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+
+[ERROR] [1783764311.878171595] [transformPoseInTargetFrame]: Connectivity Error looking up target frame: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+

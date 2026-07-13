@@ -1,0 +1,8 @@
+parameter=use_sim_time rc=0 result=DATA_RECEIVED output=Boolean value is: True
+parameter=navigate_action_name rc=0 result=DATA_RECEIVED output=String value is: /navigate_to_pose
+parameter=costmap_topic rc=0 result=DATA_RECEIVED output=String value is: /map
+parameter=costmap_updates_topic rc=0 result=DATA_RECEIVED output=String value is: /map_updates
+parameter=robot_base_frame rc=0 result=DATA_RECEIVED output=String value is: base_footprint
+parameter=global_frame rc=1 result=COMMAND_FAILED output=Parameter not set
+parameter=planner_frequency rc=0 result=DATA_RECEIVED output=Double value is: 0.2
+parameter=min_frontier_size rc=0 result=DATA_RECEIVED output=Double value is: 0.5

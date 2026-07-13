@@ -1,0 +1,10 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-11 14:52:24.386 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-11 14:52:24.386 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-11 14:52:24.386 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783752744.447150676] [ground_tf_bridge_node]: ground_tf_bridge_node contract: input /aft_mapped_to_init; outputs /ground/odom, /odom; canonical TF bimodal/map -> ground/odom -> ground/base_link -> ground/base_footprint; compat TF map -> odom -> base_link -> base_footprint; publish_tf=True, publish_compat_frames=True, publish_canonical_frames=True
+[WARN] [1783752744.447553566] [ground_tf_bridge_node]: P1 bridge does not modify FAST-LIVO camera_init -> aft_mapped TF; it only publishes adapter TF.
+[WARN] [1783752797.734820247] [ground_tf_bridge_node]: No native odom received yet; bridge remains alive and publishes no dynamic odom TF

@@ -1,0 +1,21 @@
+{
+  "clock_received": true,
+  "compute_path_to_pose_server_count": 0,
+  "duplicate_critical_node_count": 0,
+  "forwarded_collision_count": 0,
+  "forwarded_goal_count": 0,
+  "forwarded_out_of_bounds_count": 0,
+  "forwarded_unknown_count": 0,
+  "guard_received_goal_count": 0,
+  "map_received": true,
+  "mode": "smoke",
+  "navigate_to_pose_server_count": 1,
+  "nonzero_cmd_vel_count": 0,
+  "planar_tf_ready": true,
+  "planner_call_count": 0,
+  "planner_success_count": 0,
+  "raw_goal_count": 0,
+  "result": "NOT_PASS",
+  "robot_footprint_ready": true,
+  "stale_pid_count": 0
+}

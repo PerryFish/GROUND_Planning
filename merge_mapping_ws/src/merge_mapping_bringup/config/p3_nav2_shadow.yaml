@@ -1,0 +1,13 @@
+navigate_to_pose_shadow_server_node:
+  ros__parameters:
+    action_name: /navigate_to_pose
+    map_topic: /map
+    odom_topic: /odom
+    goal_log_topic: /p3/nav2_shadow/goal
+    goal_status_topic: /p3/nav2_shadow/status
+    goal_count_topic: /p3/nav2_shadow/goal_count
+    goal_log_file: /home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/merge_mapping_analysis/p3_ground_explore_readonly/logs/nav2_shadow_goals.jsonl
+    hold_active_sec: 2.0
+    auto_succeed: true
+    reject_occupied_goal: true
+    reject_out_of_map_goal: true

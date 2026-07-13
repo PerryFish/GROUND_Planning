@@ -1,0 +1,7 @@
+P10 issue,exact file,current behavior,risk,P11 correction,acceptance condition,final result
+No sustained Laser_map,P10 13_final_p10_assessment.md,/Laser_map=0,No full 3D map chain proof,Create registered-cloud accumulator publishing /Laser_map,Laser_map updates continuously and nonempty,PENDING
+Adapter fixed sleep,P10 run_p10_adapter_validation.sh,sleep 90 on ~412s bag,Partial replay only,Wait on bag play PID and flush recorder,coverage >=0.98,PENDING
+Static planner map/TF,P10 run_p10_nav2_planner_only.sh,static map->base_link and PGM,Not dynamic replay proof,Use dynamic odom->base TF and live generated map,global->robot lookup success >=0.99,PENDING
+Unsafe Nav2 params,P10 09_nav2_planner_params.yaml,allow_unknown=true robot_radius=0.01 no inflation plugin,Unsafe clearance proof,Use allow_unknown=false and inflation layer,paths collision-free under validation footprint,PENDING
+No path files,P10 p10_nav2_multi_goal_client.py,path omitted,No collision evidence,Save every path pose and check footprint,collision/unknown/oob counts computed,PENDING
+Explore forced churn,P10 p10_explore_shadow_action_server.py,abort after 0.25s,Artificial churn,Guard goals and hold active >=5s,forwarded goals safe and churn classified,PENDING

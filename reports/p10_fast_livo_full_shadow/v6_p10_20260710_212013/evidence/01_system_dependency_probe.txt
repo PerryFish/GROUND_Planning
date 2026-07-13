@@ -1,0 +1,373 @@
+	libzmq.so.5 (libc6,x86-64) => /lib/x86_64-linux-gnu/libzmq.so.5
+	libzmq.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libzmq.so
+	libpcl_visualization.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_visualization.so.1.12
+	libpcl_visualization.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_visualization.so
+	libpcl_tracking.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_tracking.so.1.12
+	libpcl_tracking.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_tracking.so
+	libpcl_surface.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_surface.so.1.12
+	libpcl_surface.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_surface.so
+	libpcl_stereo.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_stereo.so.1.12
+	libpcl_stereo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_stereo.so
+	libpcl_segmentation.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_segmentation.so.1.12
+	libpcl_segmentation.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_segmentation.so
+	libpcl_search.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_search.so.1.12
+	libpcl_search.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_search.so
+	libpcl_sample_consensus.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_sample_consensus.so.1.12
+	libpcl_sample_consensus.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_sample_consensus.so
+	libpcl_registration.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_registration.so.1.12
+	libpcl_registration.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_registration.so
+	libpcl_recognition.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_recognition.so.1.12
+	libpcl_recognition.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_recognition.so
+	libpcl_people.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_people.so.1.12
+	libpcl_people.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_people.so
+	libpcl_outofcore.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_outofcore.so.1.12
+	libpcl_outofcore.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_outofcore.so
+	libpcl_octree.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_octree.so.1.12
+	libpcl_octree.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_octree.so
+	libpcl_ml.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_ml.so.1.12
+	libpcl_ml.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_ml.so
+	libpcl_keypoints.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_keypoints.so.1.12
+	libpcl_keypoints.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_keypoints.so
+	libpcl_kdtree.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_kdtree.so.1.12
+	libpcl_kdtree.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_kdtree.so
+	libpcl_io_ply.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_io_ply.so.1.12
+	libpcl_io_ply.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_io_ply.so
+	libpcl_io.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_io.so.1.12
+	libpcl_io.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_io.so
+	libpcl_filters.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_filters.so.1.12
+	libpcl_filters.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_filters.so
+	libpcl_features.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_features.so.1.12
+	libpcl_features.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_features.so
+	libpcl_common.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_common.so.1.12
+	libpcl_common.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_common.so
+	libpcl_apps.so.1.12 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_apps.so.1.12
+	libpcl_apps.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpcl_apps.so
+	libopencv_xphoto.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_xphoto.so.405
+	libopencv_xphoto.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_xphoto.so.4.5d
+	libopencv_xphoto.so (libc6,x86-64) => /usr/local/lib/libopencv_xphoto.so
+	libopencv_xphoto.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_xphoto.so
+	libopencv_xobjdetect.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_xobjdetect.so.405
+	libopencv_xobjdetect.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_xobjdetect.so.4.5d
+	libopencv_xobjdetect.so (libc6,x86-64) => /usr/local/lib/libopencv_xobjdetect.so
+	libopencv_xobjdetect.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_xobjdetect.so
+	libopencv_ximgproc.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_ximgproc.so.405
+	libopencv_ximgproc.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_ximgproc.so.4.5d
+	libopencv_ximgproc.so (libc6,x86-64) => /usr/local/lib/libopencv_ximgproc.so
+	libopencv_ximgproc.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_ximgproc.so
+	libopencv_xfeatures2d.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_xfeatures2d.so.405
+	libopencv_xfeatures2d.so (libc6,x86-64) => /usr/local/lib/libopencv_xfeatures2d.so
+	libopencv_wechat_qrcode.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_wechat_qrcode.so.405
+	libopencv_wechat_qrcode.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_wechat_qrcode.so.4.5d
+	libopencv_wechat_qrcode.so (libc6,x86-64) => /usr/local/lib/libopencv_wechat_qrcode.so
+	libopencv_wechat_qrcode.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_wechat_qrcode.so
+	libopencv_viz.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_viz.so.405
+	libopencv_viz.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_viz.so.4.5d
+	libopencv_viz.so (libc6,x86-64) => /usr/local/lib/libopencv_viz.so
+	libopencv_viz.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_viz.so
+	libopencv_videostab.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_videostab.so.405
+	libopencv_videostab.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_videostab.so.4.5d
+	libopencv_videostab.so (libc6,x86-64) => /usr/local/lib/libopencv_videostab.so
+	libopencv_videostab.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_videostab.so
+	libopencv_videoio.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_videoio.so.405
+	libopencv_videoio.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_videoio.so.4.5d
+	libopencv_videoio.so (libc6,x86-64) => /usr/local/lib/libopencv_videoio.so
+	libopencv_videoio.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_videoio.so
+	libopencv_video.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_video.so.405
+	libopencv_video.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_video.so.4.5d
+	libopencv_video.so (libc6,x86-64) => /usr/local/lib/libopencv_video.so
+	libopencv_video.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_video.so
+	libopencv_tracking.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_tracking.so.405
+	libopencv_tracking.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_tracking.so.4.5d
+	libopencv_tracking.so (libc6,x86-64) => /usr/local/lib/libopencv_tracking.so
+	libopencv_tracking.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_tracking.so
+	libopencv_text.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_text.so.405
+	libopencv_text.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_text.so.4.5d
+	libopencv_text.so (libc6,x86-64) => /usr/local/lib/libopencv_text.so
+	libopencv_text.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_text.so
+	libopencv_surface_matching.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_surface_matching.so.405
+	libopencv_surface_matching.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_surface_matching.so.4.5d
+	libopencv_surface_matching.so (libc6,x86-64) => /usr/local/lib/libopencv_surface_matching.so
+	libopencv_surface_matching.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_surface_matching.so
+	libopencv_superres.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_superres.so.405
+	libopencv_superres.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_superres.so.4.5d
+	libopencv_superres.so (libc6,x86-64) => /usr/local/lib/libopencv_superres.so
+	libopencv_superres.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_superres.so
+	libopencv_structured_light.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_structured_light.so.405
+	libopencv_structured_light.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_structured_light.so.4.5d
+	libopencv_structured_light.so (libc6,x86-64) => /usr/local/lib/libopencv_structured_light.so
+	libopencv_structured_light.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_structured_light.so
+	libopencv_stitching.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_stitching.so.405
+	libopencv_stitching.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_stitching.so.4.5d
+	libopencv_stitching.so (libc6,x86-64) => /usr/local/lib/libopencv_stitching.so
+	libopencv_stitching.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_stitching.so
+	libopencv_stereo.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_stereo.so.405
+	libopencv_stereo.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_stereo.so.4.5d
+	libopencv_stereo.so (libc6,x86-64) => /usr/local/lib/libopencv_stereo.so
+	libopencv_stereo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_stereo.so
+	libopencv_shape.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_shape.so.405
+	libopencv_shape.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_shape.so.4.5d
+	libopencv_shape.so (libc6,x86-64) => /usr/local/lib/libopencv_shape.so
+	libopencv_shape.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_shape.so
+	libopencv_sfm.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_sfm.so.405
+	libopencv_sfm.so (libc6,x86-64) => /usr/local/lib/libopencv_sfm.so
+	libopencv_saliency.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_saliency.so.405
+	libopencv_saliency.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_saliency.so.4.5d
+	libopencv_saliency.so (libc6,x86-64) => /usr/local/lib/libopencv_saliency.so
+	libopencv_saliency.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_saliency.so
+	libopencv_rgbd.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_rgbd.so.405
+	libopencv_rgbd.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_rgbd.so.4.5d
+	libopencv_rgbd.so (libc6,x86-64) => /usr/local/lib/libopencv_rgbd.so
+	libopencv_rgbd.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_rgbd.so
+	libopencv_reg.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_reg.so.405
+	libopencv_reg.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_reg.so.4.5d
+	libopencv_reg.so (libc6,x86-64) => /usr/local/lib/libopencv_reg.so
+	libopencv_reg.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_reg.so
+	libopencv_rapid.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_rapid.so.405
+	libopencv_rapid.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_rapid.so.4.5d
+	libopencv_rapid.so (libc6,x86-64) => /usr/local/lib/libopencv_rapid.so
+	libopencv_rapid.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_rapid.so
+	libopencv_quality.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_quality.so.405
+	libopencv_quality.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_quality.so.4.5d
+	libopencv_quality.so (libc6,x86-64) => /usr/local/lib/libopencv_quality.so
+	libopencv_quality.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_quality.so
+	libopencv_plot.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_plot.so.405
+	libopencv_plot.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_plot.so.4.5d
+	libopencv_plot.so (libc6,x86-64) => /usr/local/lib/libopencv_plot.so
+	libopencv_plot.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_plot.so
+	libopencv_photo.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_photo.so.405
+	libopencv_photo.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_photo.so.4.5d
+	libopencv_photo.so (libc6,x86-64) => /usr/local/lib/libopencv_photo.so
+	libopencv_photo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_photo.so
+	libopencv_phase_unwrapping.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_phase_unwrapping.so.405
+	libopencv_phase_unwrapping.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_phase_unwrapping.so.4.5d
+	libopencv_phase_unwrapping.so (libc6,x86-64) => /usr/local/lib/libopencv_phase_unwrapping.so
+	libopencv_phase_unwrapping.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_phase_unwrapping.so
+	libopencv_optflow.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_optflow.so.405
+	libopencv_optflow.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_optflow.so.4.5d
+	libopencv_optflow.so (libc6,x86-64) => /usr/local/lib/libopencv_optflow.so
+	libopencv_optflow.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_optflow.so
+	libopencv_objdetect.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_objdetect.so.405
+	libopencv_objdetect.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_objdetect.so.4.5d
+	libopencv_objdetect.so (libc6,x86-64) => /usr/local/lib/libopencv_objdetect.so
+	libopencv_objdetect.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_objdetect.so
+	libopencv_ml.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_ml.so.405
+	libopencv_ml.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_ml.so.4.5d
+	libopencv_ml.so (libc6,x86-64) => /usr/local/lib/libopencv_ml.so
+	libopencv_ml.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_ml.so
+	libopencv_mcc.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_mcc.so.405
+	libopencv_mcc.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_mcc.so.4.5d
+	libopencv_mcc.so (libc6,x86-64) => /usr/local/lib/libopencv_mcc.so
+	libopencv_mcc.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_mcc.so
+	libopencv_line_descriptor.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_line_descriptor.so.405
+	libopencv_line_descriptor.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_line_descriptor.so.4.5d
+	libopencv_line_descriptor.so (libc6,x86-64) => /usr/local/lib/libopencv_line_descriptor.so
+	libopencv_line_descriptor.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_line_descriptor.so
+	libopencv_intensity_transform.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_intensity_transform.so.405
+	libopencv_intensity_transform.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_intensity_transform.so.4.5d
+	libopencv_intensity_transform.so (libc6,x86-64) => /usr/local/lib/libopencv_intensity_transform.so
+	libopencv_intensity_transform.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_intensity_transform.so
+	libopencv_imgproc.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_imgproc.so.405
+	libopencv_imgproc.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_imgproc.so.4.5d
+	libopencv_imgproc.so (libc6,x86-64) => /usr/local/lib/libopencv_imgproc.so
+	libopencv_imgproc.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_imgproc.so
+	libopencv_imgcodecs.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_imgcodecs.so.405
+	libopencv_imgcodecs.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_imgcodecs.so.4.5d
+	libopencv_imgcodecs.so (libc6,x86-64) => /usr/local/lib/libopencv_imgcodecs.so
+	libopencv_imgcodecs.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_imgcodecs.so
+	libopencv_img_hash.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_img_hash.so.405
+	libopencv_img_hash.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_img_hash.so.4.5d
+	libopencv_img_hash.so (libc6,x86-64) => /usr/local/lib/libopencv_img_hash.so
+	libopencv_img_hash.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_img_hash.so
+	libopencv_highgui.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_highgui.so.405
+	libopencv_highgui.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_highgui.so.4.5d
+	libopencv_highgui.so (libc6,x86-64) => /usr/local/lib/libopencv_highgui.so
+	libopencv_highgui.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_highgui.so
+	libopencv_hfs.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_hfs.so.405
+	libopencv_hfs.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_hfs.so.4.5d
+	libopencv_hfs.so (libc6,x86-64) => /usr/local/lib/libopencv_hfs.so
+	libopencv_hfs.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_hfs.so
+	libopencv_hdf.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_hdf.so.405
+	libopencv_hdf.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_hdf.so.4.5d
+	libopencv_hdf.so (libc6,x86-64) => /usr/local/lib/libopencv_hdf.so
+	libopencv_hdf.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_hdf.so
+	libopencv_gapi.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_gapi.so.405
+	libopencv_gapi.so (libc6,x86-64) => /usr/local/lib/libopencv_gapi.so
+	libopencv_fuzzy.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_fuzzy.so.405
+	libopencv_fuzzy.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_fuzzy.so.4.5d
+	libopencv_fuzzy.so (libc6,x86-64) => /usr/local/lib/libopencv_fuzzy.so
+	libopencv_fuzzy.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_fuzzy.so
+	libopencv_freetype.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_freetype.so.405
+	libopencv_freetype.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_freetype.so.4.5d
+	libopencv_freetype.so (libc6,x86-64) => /usr/local/lib/libopencv_freetype.so
+	libopencv_freetype.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_freetype.so
+	libopencv_flann.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_flann.so.405
+	libopencv_flann.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_flann.so.4.5d
+	libopencv_flann.so (libc6,x86-64) => /usr/local/lib/libopencv_flann.so
+	libopencv_flann.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_flann.so
+	libopencv_features2d.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_features2d.so.405
+	libopencv_features2d.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_features2d.so.4.5d
+	libopencv_features2d.so (libc6,x86-64) => /usr/local/lib/libopencv_features2d.so
+	libopencv_features2d.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_features2d.so
+	libopencv_face.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_face.so.405
+	libopencv_face.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_face.so.4.5d
+	libopencv_face.so (libc6,x86-64) => /usr/local/lib/libopencv_face.so
+	libopencv_face.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_face.so
+	libopencv_dpm.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_dpm.so.405
+	libopencv_dpm.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dpm.so.4.5d
+	libopencv_dpm.so (libc6,x86-64) => /usr/local/lib/libopencv_dpm.so
+	libopencv_dpm.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dpm.so
+	libopencv_dnn_superres.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_dnn_superres.so.405
+	libopencv_dnn_superres.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dnn_superres.so.4.5d
+	libopencv_dnn_superres.so (libc6,x86-64) => /usr/local/lib/libopencv_dnn_superres.so
+	libopencv_dnn_superres.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dnn_superres.so
+	libopencv_dnn_objdetect.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_dnn_objdetect.so.405
+	libopencv_dnn_objdetect.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dnn_objdetect.so.4.5d
+	libopencv_dnn_objdetect.so (libc6,x86-64) => /usr/local/lib/libopencv_dnn_objdetect.so
+	libopencv_dnn_objdetect.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dnn_objdetect.so
+	libopencv_dnn.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_dnn.so.405
+	libopencv_dnn.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dnn.so.4.5d
+	libopencv_dnn.so (libc6,x86-64) => /usr/local/lib/libopencv_dnn.so
+	libopencv_dnn.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_dnn.so
+	libopencv_datasets.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_datasets.so.405
+	libopencv_datasets.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_datasets.so.4.5d
+	libopencv_datasets.so (libc6,x86-64) => /usr/local/lib/libopencv_datasets.so
+	libopencv_datasets.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_datasets.so
+	libopencv_cudev.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudev.so.405
+	libopencv_cudev.so (libc6,x86-64) => /usr/local/lib/libopencv_cudev.so
+	libopencv_cudawarping.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudawarping.so.405
+	libopencv_cudawarping.so (libc6,x86-64) => /usr/local/lib/libopencv_cudawarping.so
+	libopencv_cudastereo.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudastereo.so.405
+	libopencv_cudastereo.so (libc6,x86-64) => /usr/local/lib/libopencv_cudastereo.so
+	libopencv_cudaoptflow.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudaoptflow.so.405
+	libopencv_cudaoptflow.so (libc6,x86-64) => /usr/local/lib/libopencv_cudaoptflow.so
+	libopencv_cudaobjdetect.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudaobjdetect.so.405
+	libopencv_cudaobjdetect.so (libc6,x86-64) => /usr/local/lib/libopencv_cudaobjdetect.so
+	libopencv_cudalegacy.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudalegacy.so.405
+	libopencv_cudalegacy.so (libc6,x86-64) => /usr/local/lib/libopencv_cudalegacy.so
+	libopencv_cudaimgproc.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudaimgproc.so.405
+	libopencv_cudaimgproc.so (libc6,x86-64) => /usr/local/lib/libopencv_cudaimgproc.so
+	libopencv_cudafilters.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudafilters.so.405
+	libopencv_cudafilters.so (libc6,x86-64) => /usr/local/lib/libopencv_cudafilters.so
+	libopencv_cudafeatures2d.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudafeatures2d.so.405
+	libopencv_cudafeatures2d.so (libc6,x86-64) => /usr/local/lib/libopencv_cudafeatures2d.so
+	libopencv_cudacodec.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudacodec.so.405
+	libopencv_cudacodec.so (libc6,x86-64) => /usr/local/lib/libopencv_cudacodec.so
+	libopencv_cudabgsegm.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudabgsegm.so.405
+	libopencv_cudabgsegm.so (libc6,x86-64) => /usr/local/lib/libopencv_cudabgsegm.so
+	libopencv_cudaarithm.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_cudaarithm.so.405
+	libopencv_cudaarithm.so (libc6,x86-64) => /usr/local/lib/libopencv_cudaarithm.so
+	libopencv_core.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_core.so.405
+	libopencv_core.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_core.so.4.5d
+	libopencv_core.so (libc6,x86-64) => /usr/local/lib/libopencv_core.so
+	libopencv_core.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_core.so
+	libopencv_ccalib.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_ccalib.so.405
+	libopencv_ccalib.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_ccalib.so.4.5d
+	libopencv_ccalib.so (libc6,x86-64) => /usr/local/lib/libopencv_ccalib.so
+	libopencv_ccalib.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_ccalib.so
+	libopencv_calib3d.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_calib3d.so.405
+	libopencv_calib3d.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_calib3d.so.4.5d
+	libopencv_calib3d.so (libc6,x86-64) => /usr/local/lib/libopencv_calib3d.so
+	libopencv_calib3d.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_calib3d.so
+	libopencv_bioinspired.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_bioinspired.so.405
+	libopencv_bioinspired.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_bioinspired.so.4.5d
+	libopencv_bioinspired.so (libc6,x86-64) => /usr/local/lib/libopencv_bioinspired.so
+	libopencv_bioinspired.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_bioinspired.so
+	libopencv_bgsegm.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_bgsegm.so.405
+	libopencv_bgsegm.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_bgsegm.so.4.5d
+	libopencv_bgsegm.so (libc6,x86-64) => /usr/local/lib/libopencv_bgsegm.so
+	libopencv_bgsegm.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_bgsegm.so
+	libopencv_barcode.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_barcode.so.405
+	libopencv_barcode.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_barcode.so.4.5d
+	libopencv_barcode.so (libc6,x86-64) => /usr/local/lib/libopencv_barcode.so
+	libopencv_barcode.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_barcode.so
+	libopencv_aruco.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_aruco.so.405
+	libopencv_aruco.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_aruco.so.4.5d
+	libopencv_aruco.so (libc6,x86-64) => /usr/local/lib/libopencv_aruco.so
+	libopencv_aruco.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_aruco.so
+	libopencv_alphamat.so.405 (libc6,x86-64) => /usr/local/lib/libopencv_alphamat.so.405
+	libopencv_alphamat.so.4.5d (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_alphamat.so.4.5d
+	libopencv_alphamat.so (libc6,x86-64) => /usr/local/lib/libopencv_alphamat.so
+	libopencv_alphamat.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libopencv_alphamat.so
+ii  libopencv-calib3d-dev:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-calib3d4.5d
+ii  libopencv-calib3d4.5d:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        computer vision Camera Calibration library
+ii  libopencv-contrib-dev:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-contrib4.5d
+ii  libopencv-contrib4.5d:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        computer vision contrlib library
+ii  libopencv-core-dev:amd64                           4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-core4.5d
+ii  libopencv-core4.5d:amd64                           4.5.4+dfsg-9ubuntu4                     amd64        computer vision core library
+ii  libopencv-dev                                      4.5.4+dfsg-9ubuntu4                     amd64        development files for opencv
+ii  libopencv-dnn-dev:amd64                            4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-dnn4.5d
+ii  libopencv-dnn4.5d:amd64                            4.5.4+dfsg-9ubuntu4                     amd64        computer vision Deep neural network module
+ii  libopencv-features2d-dev:amd64                     4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-features2d4.5d
+ii  libopencv-features2d4.5d:amd64                     4.5.4+dfsg-9ubuntu4                     amd64        computer vision Feature Detection and Descriptor Extraction library
+ii  libopencv-flann-dev:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-flann4.5d
+ii  libopencv-flann4.5d:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        computer vision Clustering and Search in Multi-Dimensional spaces library
+ii  libopencv-highgui-dev:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-highgui4.5d
+ii  libopencv-highgui4.5d:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        computer vision High-level GUI and Media I/O library
+ii  libopencv-imgcodecs-dev:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-imgcodecs4.5d
+ii  libopencv-imgcodecs4.5d:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        computer vision Image Codecs library
+ii  libopencv-imgproc-dev:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-imgproc4.5d
+ii  libopencv-imgproc4.5d:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        computer vision Image Processing library
+ii  libopencv-ml-dev:amd64                             4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-ml4.5d
+ii  libopencv-ml4.5d:amd64                             4.5.4+dfsg-9ubuntu4                     amd64        computer vision Machine Learning library
+ii  libopencv-objdetect-dev:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-objdetect4.5d
+ii  libopencv-objdetect4.5d:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        computer vision Object Detection library
+ii  libopencv-photo-dev:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-photo4.5d
+ii  libopencv-photo4.5d:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        computer vision computational photography library
+ii  libopencv-shape-dev:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-shape4.5d
+ii  libopencv-shape4.5d:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        computer vision shape descriptors and matchers library
+ii  libopencv-stitching-dev:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-stitching4.5d
+ii  libopencv-stitching4.5d:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        computer vision image stitching library
+ii  libopencv-superres-dev:amd64                       4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-superres4.5d
+ii  libopencv-superres4.5d:amd64                       4.5.4+dfsg-9ubuntu4                     amd64        computer vision Super Resolution library
+ii  libopencv-video-dev:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-video4.5d
+ii  libopencv-video4.5d:amd64                          4.5.4+dfsg-9ubuntu4                     amd64        computer vision Video analysis library
+ii  libopencv-videoio-dev:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-videoio4.5d
+ii  libopencv-videoio4.5d:amd64                        4.5.4+dfsg-9ubuntu4                     amd64        computer vision Video I/O library
+ii  libopencv-videostab-dev:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-videostab4.5d
+ii  libopencv-videostab4.5d:amd64                      4.5.4+dfsg-9ubuntu4                     amd64        computer vision video stabilization library
+ii  libopencv-viz-dev:amd64                            4.5.4+dfsg-9ubuntu4                     amd64        development files for libopencv-viz4.5d
+ii  libopencv-viz4.5d:amd64                            4.5.4+dfsg-9ubuntu4                     amd64        computer vision 3D data visualization library
+ii  libopencv4.5-java                                  4.5.4+dfsg-9ubuntu4                     amd64        Java bindings for the computer vision library
+ii  libopencv4.5d-jni                                  4.5.4+dfsg-9ubuntu4                     amd64        Java jni library for the computer vision library
+ii  libpcl-apps1.12:amd64                              1.12.1+dfsg-3build1                     amd64        Point Cloud Library - apps library
+ii  libpcl-common1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - common library
+ii  libpcl-dev                                         1.12.1+dfsg-3build1                     amd64        Point Cloud Library - development files
+ii  libpcl-features1.12:amd64                          1.12.1+dfsg-3build1                     amd64        Point Cloud Library - features library
+ii  libpcl-filters1.12:amd64                           1.12.1+dfsg-3build1                     amd64        Point Cloud Library - filters library
+ii  libpcl-io1.12:amd64                                1.12.1+dfsg-3build1                     amd64        Point Cloud Library - I/O library
+ii  libpcl-kdtree1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - kdtree library
+ii  libpcl-keypoints1.12:amd64                         1.12.1+dfsg-3build1                     amd64        Point Cloud Library - keypoints library
+ii  libpcl-ml1.12:amd64                                1.12.1+dfsg-3build1                     amd64        Point Cloud Library - ml library
+ii  libpcl-octree1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - octree library
+ii  libpcl-outofcore1.12:amd64                         1.12.1+dfsg-3build1                     amd64        Point Cloud Library - outofcore library
+ii  libpcl-people1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - people library
+ii  libpcl-recognition1.12:amd64                       1.12.1+dfsg-3build1                     amd64        Point Cloud Library - recognition library
+ii  libpcl-registration1.12:amd64                      1.12.1+dfsg-3build1                     amd64        Point Cloud Library - registration library
+ii  libpcl-sample-consensus1.12:amd64                  1.12.1+dfsg-3build1                     amd64        Point Cloud Library - sample consensus library
+ii  libpcl-search1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - search library
+ii  libpcl-segmentation1.12:amd64                      1.12.1+dfsg-3build1                     amd64        Point Cloud Library - segmentation library
+ii  libpcl-stereo1.12:amd64                            1.12.1+dfsg-3build1                     amd64        Point Cloud Library - stereo library
+ii  libpcl-surface1.12:amd64                           1.12.1+dfsg-3build1                     amd64        Point Cloud Library - surface library
+ii  libpcl-tracking1.12:amd64                          1.12.1+dfsg-3build1                     amd64        Point Cloud Library - tracking library
+ii  libpcl-visualization1.12:amd64                     1.12.1+dfsg-3build1                     amd64        Point Cloud Library - visualization library
+ii  libzmq3-dev:amd64                                  4.3.4-2                                 amd64        lightweight messaging kernel (development files)
+ii  libzmq5:amd64                                      4.3.4-2                                 amd64        lightweight messaging kernel (shared library)
+ii  ros-humble-cv-bridge                               3.2.1-1jammy.20250823.090127            amd64        This contains CvBridge, which converts between ROS2 Image messages and OpenCV images.
+ii  ros-humble-image-transport                         3.1.12-1jammy.20250912.154645           amd64        image_transport should always be used to subscribe to and publish images.
+ii  ros-humble-image-transport-plugins                 2.5.4-1jammy.20260326.001415            amd64        A set of plugins for publishing and subscribing to sensor_msgs/Image topics in representations other than raw pixel data.
+ii  ros-humble-message-filters                         4.3.8-1jammy.20250912.154039            amd64        A set of ROS2 message filters which take in messages and may output those messages at a later time, based on the conditions that filter needs met.
+ii  ros-humble-pcl-conversions                         2.4.5-2jammy.20260325.224209            amd64        Provides conversions from PCL data types and ROS message types
+ii  ros-humble-pcl-msgs                                1.0.0-7jammy.20250823.084422            amd64        Package containing PCL (Point Cloud Library)-related ROS messages.
+ii  ros-humble-pcl-ros                                 2.4.5-2jammy.20260325.234147            amd64        PCL (Point Cloud Library) ROS interface stack.
+ii  ros-humble-tf2                                     0.25.16-1jammy.20250823.090055          amd64        tf2 is the second generation of the transform library, which lets the user keep track of multiple coordinate frames over time.
+ii  ros-humble-tf2-bullet                              0.25.16-1jammy.20250912.171255          amd64        tf2_bullet
+ii  ros-humble-tf2-eigen                               0.25.16-1jammy.20250912.171310          amd64        tf2_eigen
+ii  ros-humble-tf2-eigen-kdl                           0.25.16-1jammy.20250823.090506          amd64        Conversion functions between: - Eigen and KDL
+ii  ros-humble-tf2-geometry-msgs                       0.25.16-1jammy.20250912.160150          amd64        tf2_geometry_msgs
+ii  ros-humble-tf2-kdl                                 0.25.16-1jammy.20250912.160150          amd64        KDL binding for tf2
+ii  ros-humble-tf2-msgs                                0.25.16-1jammy.20250823.085111          amd64        tf2_msgs
+ii  ros-humble-tf2-py                                  0.25.16-1jammy.20250823.094041          amd64        The tf2_py package
+ii  ros-humble-tf2-ros                                 0.25.16-1jammy.20250912.154652          amd64        This package contains the C++ ROS bindings for the tf2 library
+ii  ros-humble-tf2-ros-py                              0.25.16-1jammy.20250823.094305          amd64        This package contains the ROS Python bindings for the tf2 library
+ii  ros-humble-tf2-sensor-msgs                         0.25.20-2jammy.20260325.224529          amd64        Small lib to transform sensor_msgs with tf.
+ii  ros-humble-tf2-tools                               0.25.16-1jammy.20250823.094508          amd64        tf2_tools

@@ -1,0 +1,3 @@
+Action: /compute_path_to_pose
+Action clients: 0
+Action servers: 0

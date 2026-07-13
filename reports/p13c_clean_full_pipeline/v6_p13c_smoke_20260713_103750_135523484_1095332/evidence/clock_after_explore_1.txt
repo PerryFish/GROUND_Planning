@@ -1,0 +1,7 @@
+command_rc=0
+command_result=DATA_RECEIVED
+command=timeout 5 ros2 topic echo /clock --once 
+clock:
+  sec: 1783691542
+  nanosec: 736497152
+---

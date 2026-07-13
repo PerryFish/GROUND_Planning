@@ -1,0 +1,2 @@
+[INFO] [1783740480.790558662] [p11_registered_cloud_accumulator]: P11 accumulator: input=/cloud_registered, output=/validation/fast_livo/laser_map, contract=/Laser_map, voxel=0.15, max_range=120.0, max_voxels=800000
+[INFO] [1783740920.339722899] [p11_registered_cloud_accumulator]: saved final PCD: /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p11_full_dynamic_link/v6_p11_20260711_112304/evidence/01_final_laser_map.pcd points=463075

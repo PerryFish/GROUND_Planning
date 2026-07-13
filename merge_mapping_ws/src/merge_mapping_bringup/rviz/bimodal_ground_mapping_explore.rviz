@@ -1,0 +1,40 @@
+Panels:
+  - Class: rviz_common/Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Reference Frame: <Fixed Frame>
+      Enabled: true
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+    - Class: rviz_default_plugins/Map
+      Name: Derived 2D Auxiliary Map
+      Topic:
+        Value: /map
+      Enabled: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Final 3D Map PointCloud
+      Topic:
+        Value: /bimodal/map_3d/pointcloud
+      Enabled: true
+      Use Fixed Frame: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Local Registered Cloud
+      Topic:
+        Value: /bimodal/map_3d/local_registered
+      Enabled: true
+      Use Fixed Frame: true
+    - Class: rviz_default_plugins/Odometry
+      Name: Ground Odom
+      Topic:
+        Value: /ground/odom
+      Enabled: true
+  Global Options:
+    Fixed Frame: bimodal/map
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select

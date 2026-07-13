@@ -1,0 +1,75 @@
+[INFO] [1783764318.841719600] [explore_node]: Waiting for costmap to become available, topic: /map
+[INFO] [1783764322.872088421] [explore_node]: Waiting to connect to move_base nav2 server
+[INFO] [1783764322.872311466] [explore_node]: Connected to move_base nav2 server
+[ERROR] [1783764323.479382891] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691517.075649 but the latest data is at time 1782442998.300184, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764328.459403442] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691519.575682 but the latest data is at time 1782443000.800284, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764333.458837388] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691522.075745 but the latest data is at time 1782443003.300376, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764338.479033923] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691524.575796 but the latest data is at time 1782443005.800418, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764343.479350219] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691527.075835 but the latest data is at time 1782443008.300508, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764348.479353482] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691529.575884 but the latest data is at time 1782443010.800590, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764353.480432469] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691532.075925 but the latest data is at time 1782443013.300702, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764358.459758503] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691534.575948 but the latest data is at time 1782443015.800761, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764363.481792518] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691537.076015 but the latest data is at time 1782443018.275857, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764368.458986719] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691539.576056 but the latest data is at time 1782443020.800918, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764373.459625074] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691542.076096 but the latest data is at time 1782443023.301025, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764378.459738917] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691544.576147 but the latest data is at time 1782443025.801077, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764383.480507948] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691547.076195 but the latest data is at time 1782443028.301172, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764388.459804462] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691549.576226 but the latest data is at time 1782443030.801246, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764393.460168268] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691552.076272 but the latest data is at time 1782443033.301358, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764398.459683624] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691554.576317 but the latest data is at time 1782443035.801419, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764403.480148690] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691557.076385 but the latest data is at time 1782443038.276518, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764408.452689693] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691559.576397 but the latest data is at time 1782443040.801584, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764413.481009458] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691562.076493 but the latest data is at time 1782443043.301689, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764418.459811768] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691564.576505 but the latest data is at time 1782443045.826760, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764423.481080083] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691567.076557 but the latest data is at time 1782443048.276872, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764428.481332421] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691569.576606 but the latest data is at time 1782443050.776944, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764433.460050256] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691572.076648 but the latest data is at time 1782443053.276968, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764438.480152889] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691574.576700 but the latest data is at time 1782443055.777120, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764443.461593926] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691577.076731 but the latest data is at time 1782443058.277162, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764448.460367360] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691579.576787 but the latest data is at time 1782443060.777220, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764453.483523352] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691582.076828 but the latest data is at time 1782443063.302281, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764458.460883554] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691584.576839 but the latest data is at time 1782443065.802376, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764463.462017537] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691587.076909 but the latest data is at time 1782443068.277473, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764468.462401697] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691589.576953 but the latest data is at time 1782443070.777569, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764473.482508865] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691592.077028 but the latest data is at time 1782443073.277839, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764478.461896401] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691594.577051 but the latest data is at time 1782443075.777667, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764483.462387368] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691597.077114 but the latest data is at time 1782443078.277768, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764488.461789307] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691599.577159 but the latest data is at time 1782443080.752874, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764493.482296821] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691602.077195 but the latest data is at time 1782443083.252920, when looking up transform from frame [base_link] to frame [map]
+
+[ERROR] [1783764498.462840246] [explore_node]: Extrapolation Error looking up robot pose: Lookup would require extrapolation into the future.  Requested time 1783691604.577239 but the latest data is at time 1782443085.778035, when looking up transform from frame [base_link] to frame [map]
+

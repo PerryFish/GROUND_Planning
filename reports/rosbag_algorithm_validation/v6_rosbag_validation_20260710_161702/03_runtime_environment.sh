@@ -1,0 +1,6 @@
+source /opt/ros/humble/setup.bash
+source "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/setup.bash"
+export ROS_DOMAIN_ID=186
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export ROS_LOCALHOST_ONLY=1
+export ROS_LOG_DIR="/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/logs/ros_logs"

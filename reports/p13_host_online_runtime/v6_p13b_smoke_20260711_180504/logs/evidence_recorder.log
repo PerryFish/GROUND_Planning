@@ -1,0 +1,21 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1783764304.609560495] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783764304.611455899] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13b_explore_evidence_20260711_180504/rosbag2_v6_p13b_explore_evidence_20260711_180504_0.db3' for READ_WRITE.
+[INFO] [1783764304.613415714] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783764304.614067170] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783764304.616412696] [rosbag2_recorder]: Subscribed to topic '/p12/projection_status'
+[INFO] [1783764304.618997313] [rosbag2_recorder]: Subscribed to topic '/p12/map'
+[INFO] [1783764304.619807464] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1783764304.619972110] [rosbag2_recorder]: Recording...
+[INFO] [1783764304.624080960] [rosbag2_recorder]: Subscribed to topic '/ground/odom'
+[INFO] [1783764304.625683922] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1783764304.628902957] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783764304.630231630] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1783764317.659030427] [rosbag2_recorder]: Subscribed to topic '/p13/explore/path'
+[INFO] [1783764317.660874008] [rosbag2_recorder]: Subscribed to topic '/p13/explore/raw_goal'
+[INFO] [1783764317.662094066] [rosbag2_recorder]: Subscribed to topic '/p13/explore/status'
+[INFO] [1783764317.663683593] [rosbag2_recorder]: Subscribed to topic '/p13/explore/forwarded_goal'
+[INFO] [1783764317.665283209] [rosbag2_recorder]: Subscribed to topic '/p13/explore/rejected_goal'
+[INFO] [1783764317.665327384] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1783764499.767038991] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783764499.771490637] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783764499.771674497] [rosbag2_recorder]: Recording stopped

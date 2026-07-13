@@ -1,0 +1,24 @@
+SIGNAL role=explore_lite signal=INT pid=1680130 depth=0 pgid=1675607
+SIGNAL role=explore_lite signal=INT pid=1680123 depth=1 pgid=1675607
+SIGNAL role=explore_lite signal=INT pid=1680121 depth=2 pgid=1675607
+CLEAN_EXIT role=explore_lite signal=INT
+SIGNAL role=explore_goal_guard signal=INT pid=1679830 depth=0 pgid=1675607
+SIGNAL role=explore_goal_guard signal=INT pid=1679828 depth=1 pgid=1675607
+CLEAN_EXIT role=explore_goal_guard signal=INT
+SIGNAL role=planner_server signal=INT pid=1678535 depth=0 pgid=1675607
+SIGNAL role=planner_server signal=INT pid=1678527 depth=1 pgid=1675607
+SIGNAL role=planner_server signal=INT pid=1678525 depth=2 pgid=1675607
+CLEAN_EXIT role=planner_server signal=INT
+SIGNAL role=bag_play signal=INT pid=1678093 depth=0 pgid=1675607
+SIGNAL role=bag_play signal=INT pid=1678091 depth=1 pgid=1675607
+CLEAN_EXIT role=bag_play signal=INT
+SIGNAL role=raytrace_projector signal=INT pid=1677888 depth=0 pgid=1675607
+SIGNAL role=raytrace_projector signal=INT pid=1677881 depth=1 pgid=1675607
+SIGNAL role=raytrace_projector signal=INT pid=1677879 depth=2 pgid=1675607
+CLEAN_EXIT role=raytrace_projector signal=INT
+SIGNAL role=planar_tf_bridge signal=INT pid=1677692 depth=0 pgid=1675607
+SIGNAL role=planar_tf_bridge signal=INT pid=1677690 depth=1 pgid=1675607
+CLEAN_EXIT role=planar_tf_bridge signal=INT
+SIGNAL role=cmd_vel_monitor signal=INT pid=1677504 depth=0 pgid=1675607
+SIGNAL role=cmd_vel_monitor signal=INT pid=1677502 depth=1 pgid=1675607
+CLEAN_EXIT role=cmd_vel_monitor signal=INT

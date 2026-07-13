@@ -1,0 +1,8 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1783760225.831905564] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013_0.db3' for READ_ONLY.
+[INFO] [1783760225.831971056] [rosbag2_player]: Set rate to 0.5
+[INFO] [1783760225.845345167] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1783760225.845391472] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1783760225.845402730] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1783760225.845412390] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1783760225.845419246] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1783760225.845878006] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013/rosbag2_v6_fast_livo_p10_v6_p10_20260710_212013_0.db3' for READ_ONLY.

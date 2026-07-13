@@ -1,0 +1,20 @@
+# P2 To P3 Readiness Summary
+
+GROUND_EXPLORE_V4_P2_SENSOR_ONLY_BRINGUP_SUMMARY
+root=/home/nuaa/ZHY/Ground_Explore_v4
+algorithm_modified=NO
+gazebo_runtime_test_performed=NO
+rviz_runtime_test_performed=NO
+nav2_runtime_test_performed=NO
+real_cmd_vel_published=NO
+active_control_enabled=NO
+sensor_only_dry_run=YES
+preflight=PASS
+scan_topic=MISSING
+odom_topic=MISSING
+tf_tree=FAIL
+frame_id=FAIL
+ready_for_p3_tf_odom_slam_dry_run=NO
+main_blockers=scan_not_validated,odom_not_validated,tf_tree_not_validated,frame_id_not_validated
+recommended_next_stage=FIX_SENSOR_INTERFACE
+final_status=FAIL

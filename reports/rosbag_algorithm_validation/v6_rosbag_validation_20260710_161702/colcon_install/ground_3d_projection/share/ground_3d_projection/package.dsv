@@ -1,0 +1,9 @@
+source;share/ground_3d_projection/hook/pythonpath.ps1
+source;share/ground_3d_projection/hook/pythonpath.dsv
+source;share/ground_3d_projection/hook/pythonpath.sh
+source;share/ground_3d_projection/hook/ament_prefix_path.ps1
+source;share/ground_3d_projection/hook/ament_prefix_path.dsv
+source;share/ground_3d_projection/hook/ament_prefix_path.sh
+source;../../colcon_build/ground_3d_projection/share/ground_3d_projection/hook/pythonpath_develop.ps1
+source;../../colcon_build/ground_3d_projection/share/ground_3d_projection/hook/pythonpath_develop.dsv
+source;../../colcon_build/ground_3d_projection/share/ground_3d_projection/hook/pythonpath_develop.sh

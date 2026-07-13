@@ -1,0 +1,4 @@
+cleanup_pass=PASS
+remaining_owned_process_count=0
+bag_play_process_started=NO
+note=P7A1 used offline rosbag2 read-only sampling and did not start persistent ROS processes.

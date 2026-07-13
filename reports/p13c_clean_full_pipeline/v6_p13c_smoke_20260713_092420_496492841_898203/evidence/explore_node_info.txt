@@ -1,0 +1,27 @@
+command_rc=0
+command=ros2 node info /p13c/explore_lite 
+/p13c/explore_lite
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /map: nav_msgs/msg/OccupancyGrid
+    /map_updates: map_msgs/msg/OccupancyGridUpdate
+    /p13c/explore/resume: std_msgs/msg/Bool
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+  Publishers:
+    /p13c/explore/frontiers: visualization_msgs/msg/MarkerArray
+    /p13c/explore/status: explore_lite_msgs/msg/ExploreStatus
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /p13c/explore_lite/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /p13c/explore_lite/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /p13c/explore_lite/get_parameters: rcl_interfaces/srv/GetParameters
+    /p13c/explore_lite/list_parameters: rcl_interfaces/srv/ListParameters
+    /p13c/explore_lite/set_parameters: rcl_interfaces/srv/SetParameters
+    /p13c/explore_lite/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+    /p13c/navigate_to_pose: nav2_msgs/action/NavigateToPose

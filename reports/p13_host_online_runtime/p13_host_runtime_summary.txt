@@ -1,0 +1,14 @@
+P13_HOST_RUNTIME_SUMMARY
+execution_environment=ROS_HOST_CAPABLE
+dds_socket_probe_result=PASS
+host_execution_required=NO
+selected_rmw=rmw_fastrtps_cpp
+clock_received=True
+map_received=True
+dynamic_tf_ready=True
+robot_footprint_ready=True
+planner_success_count=0
+planner_valid_goal_count=0
+planner_success_rate=0.0
+explore_forwarded_goal_count=0
+nonzero_cmd_vel_total_count=0

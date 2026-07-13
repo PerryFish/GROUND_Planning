@@ -1,0 +1,9 @@
+[INFO] [1783742742.916262873] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p11_adapter_full_0p5_20260711_112304/rosbag2_v6_p11_adapter_full_0p5_20260711_112304_0.db3' for READ_ONLY.
+[INFO] [1783742742.916400426] [rosbag2_player]: Set rate to 20
+[INFO] [1783742742.927007228] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1783742742.927055646] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1783742742.927074704] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1783742742.927092594] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1783742742.927108674] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[WARN] [1783742742.927416127] [rosbag2_player]: New subscription discovered on topic '/map', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: DURABILITY_QOS_POLICY
+[INFO] [1783742742.927682007] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p11_adapter_full_0p5_20260711_112304/rosbag2_v6_p11_adapter_full_0p5_20260711_112304_0.db3' for READ_ONLY.

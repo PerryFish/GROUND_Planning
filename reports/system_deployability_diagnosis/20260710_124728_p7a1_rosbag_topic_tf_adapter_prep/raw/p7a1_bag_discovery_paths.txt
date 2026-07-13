@@ -1,0 +1,8 @@
+/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_161104/real_interface_test_20260604_161104_0.db3
+/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_161104/metadata.yaml
+/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_155925/metadata.yaml
+/home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_155925/real_interface_test_20260604_155925_0.db3
+/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_161104/real_interface_test_20260604_161104_0.db3
+/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_161104/metadata.yaml
+/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_155925/metadata.yaml
+/home/nuaa/ZHY/FUEL_PLANNER_V2/bags/real_interface_test_20260604_155925/real_interface_test_20260604_155925_0.db3

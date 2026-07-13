@@ -1,0 +1,17 @@
+### /home/nuaa/ZHY/FUEL_PLANNER/bags/real_interface_test_20260604_161104
+
+Files:             real_interface_test_20260604_161104_0.db3
+Bag size:          567.9 KiB
+Storage id:        sqlite3
+Duration:          11.649933227s
+Start:             Jun  4 2026 16:11:04.647178883 (1780560664.647178883)
+End:               Jun  4 2026 16:11:16.297112110 (1780560676.297112110)
+Messages:          832
+Topic information: Topic: /fuel/global_path | Type: nav_msgs/msg/Path | Count: 115 | Serialization Format: cdr
+                   Topic: /fuel/real_interface/status | Type: std_msgs/msg/String | Count: 115 | Serialization Format: cdr
+                   Topic: /fuel/local_trajectory | Type: nav_msgs/msg/Path | Count: 115 | Serialization Format: cdr
+                   Topic: /fuel/plan_manager/trajectory_contract | Type: std_msgs/msg/String | Count: 115 | Serialization Format: cdr
+                   Topic: /fuel/waypoint | Type: geometry_msgs/msg/PoseStamped | Count: 115 | Serialization Format: cdr
+                   Topic: /mapping/global_cloud | Type: sensor_msgs/msg/PointCloud2 | Count: 23 | Serialization Format: cdr
+                   Topic: /state_estimation | Type: nav_msgs/msg/Odometry | Count: 234 | Serialization Format: cdr
+

@@ -1,0 +1,8 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:38:42.580 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:38:42.580 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:38:42.580 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[[0, -21.908649871587674, 6.112559787418093, True, 'OK', 131, 0.016633272171020508, 24.56015402275345], [1, -14.658649871587674, 16.362559787418093, True, 'OK', 155, 0.015655040740966797, 23.650148528670286], [2, -8.408649871587674, 19.612559787418093, True, 'OK', 168, 0.009121417999267578, 23.261287326670118], [3, -4.908649871587674, 20.362559787418093, True, 'OK', 154, 0.02173328399658203, 23.09317272976571], [4, -10.408649871587674, 17.112559787418093, True, 'OK', 142, 0.010609865188598633, 21.077639256740028]]

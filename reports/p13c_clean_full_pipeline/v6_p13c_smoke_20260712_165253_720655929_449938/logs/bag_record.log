@@ -1,0 +1,14 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1783846389.072328043] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783846389.075055019] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13c_smoke_evidence_20260712_165253_711863044/rosbag2_v6_p13c_smoke_evidence_20260712_165253_711863044_0.db3' for READ_WRITE.
+[INFO] [1783846389.076399828] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783846389.076429733] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783846389.081173454] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1783846389.082288615] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783846389.083850088] [rosbag2_recorder]: Subscribed to topic '/p12/map'
+[INFO] [1783846389.084652022] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1783846389.086163081] [rosbag2_recorder]: Subscribed to topic '/p12/projection_status'
+[INFO] [1783846389.087273599] [rosbag2_recorder]: Subscribed to topic '/ground/odom'
+[INFO] [1783846389.087370189] [rosbag2_recorder]: Recording...
+[INFO] [1783846540.459160656] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783846540.461737979] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783846540.461887143] [rosbag2_recorder]: Recording stopped

@@ -1,0 +1,5 @@
+{
+  "topic": "/ground/odom",
+  "message_count": 0,
+  "status": "BLOCKED_NO_AFT_MAPPED_TO_INIT"
+}

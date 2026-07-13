@@ -1,0 +1,4 @@
+Action: /navigate_to_pose
+Action clients: 0
+Action servers: 1
+    /p13c/explore_goal_guard

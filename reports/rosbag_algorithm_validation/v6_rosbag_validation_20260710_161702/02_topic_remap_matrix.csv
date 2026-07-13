@@ -1,0 +1,5 @@
+source,configured_topic,bag_topic,status
+FAST_LIVO_LOCAL_CLOUD,/cloud_registered,,ABSENT_IN_BAG
+FAST_LIVO_GLOBAL_MAP,/Laser_map,,ABSENT_IN_BAG
+FAST_LIVO_ODOM,/aft_mapped_to_init,,ABSENT_IN_BAG
+RECORDED_POSE,/localization/pose,/localization/pose,TYPE_POSESTAMP_NOT_NATIVE_ODOM

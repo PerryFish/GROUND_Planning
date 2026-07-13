@@ -1,0 +1,28 @@
+ros:
+  distro: "humble"
+  ros_domain_id: "CHANGE_ME"
+  rmw_implementation: "CHANGE_ME"
+  ros_localhost_only: "CHANGE_ME"
+
+topics:
+  scan: "/scan"
+  odom: "/odom"
+  imu: "/imu"
+  cmd_vel_nav: "/cmd_vel_nav"
+  cmd_vel_safe: "/cmd_vel_safe"
+  cmd_vel_base: "/cmd_vel"
+  tf: "/tf"
+  tf_static: "/tf_static"
+  map: "/map"
+  stereo_left: "/stereo/left/image_raw"
+  stereo_right: "/stereo/right/image_raw"
+  stereo_left_info: "/stereo/left/camera_info"
+  stereo_right_info: "/stereo/right/camera_info"
+  stereo_depth: "/stereo/depth"
+  pointcloud: "/stereo/points"
+
+notes:
+  cmd_vel_nav: "Raw Nav2 output. Must not directly drive motors."
+  cmd_vel_safe: "Output of limiter/collision_monitor/deadman/mux."
+  cmd_vel_base: "Final base driver topic only if produced by safety chain."
+

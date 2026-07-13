@@ -1,0 +1,3 @@
+action=/p13c/compute_path_to_pose
+server_count=1
+server_node=/p13c/planner_server

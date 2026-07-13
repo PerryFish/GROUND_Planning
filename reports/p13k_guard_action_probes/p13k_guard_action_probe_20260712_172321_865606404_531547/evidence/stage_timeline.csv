@@ -1,0 +1,4 @@
+wall_time,stage,result,pid,detail,log_path
+"2026-07-12T17:23:25,139817634+08:00","VERIFY_CMD_VEL_MONITOR_ALIVE","PASS","531670","process_alive node=/p13_cmd_vel_monitor","/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13k_guard_action_probes/p13k_guard_action_probe_20260712_172321_865606404_531547/logs/cmd_vel_monitor.log"
+"2026-07-12T17:23:27,631440067+08:00","VERIFY_GOAL_GUARD_ALIVE","PASS","531832","process_alive node=NOT_REQUIRED","/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13k_guard_action_probes/p13k_guard_action_probe_20260712_172321_865606404_531547/logs/explore_goal_guard.log"
+"2026-07-12T17:23:28,016401409+08:00","VERIFY_GOAL_GUARD_NODE_READY","PASS","","node=/p13c/explore_goal_guard","/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13k_guard_action_probes/p13k_guard_action_probe_20260712_172321_865606404_531547/logs/explore_goal_guard.log"

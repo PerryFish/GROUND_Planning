@@ -1,0 +1,9 @@
+{
+  "explore_frontier_cycle_count": 20,
+  "explore_distinct_goal_count": 20,
+  "explore_valid_goal_count": 13,
+  "explore_plannable_goal_count": 13,
+  "explore_goal_churn_count": 19,
+  "explore_goal_in_occupied_count": 3,
+  "explore_goal_out_of_bounds_count": 0
+}

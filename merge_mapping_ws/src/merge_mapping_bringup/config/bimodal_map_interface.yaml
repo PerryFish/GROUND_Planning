@@ -1,0 +1,13 @@
+map3d_adapter_node:
+  ros__parameters:
+    native_local_cloud_topic: /cloud_registered
+    native_global_cloud_topic: /Laser_map
+    native_odom_topic: /aft_mapped_to_init
+    native_path_topic: /path
+    native_map_status_topic: /map_status
+    native_esdf_topic: /planning/esdf_map
+    native_frame: camera_init
+    canonical_map_frame: bimodal/map
+    assume_native_frame_equals_canonical: true
+    enable_local_cloud_global_fallback: true
+    save_dir: /home/nuaa/ZHY/Ground_Explore_v4_merge_Mapping/merge_mapping_runtime/maps

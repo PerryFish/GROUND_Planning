@@ -1,0 +1,9 @@
+# P5 reuses the P4 planner-only shadow profile while replacing synthetic input
+# with rosbag or external FAST-LIVO data. Physical footprint/inflation must be
+# restored before any real controller validation.
+planner_profile: p4_nav2_planner_only_shadow.yaml
+source_must_not_be_synthetic: true
+publish_cmd_vel: false
+start_controller: false
+start_bt_navigator: false
+

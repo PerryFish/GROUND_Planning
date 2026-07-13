@@ -1,0 +1,79 @@
+fast_livo_reprocess_ws/src/fast_livo/include/LIVMapper_7.1.h:98:  void publish_visual_sub_map(const rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr &pubSubVisualMap);
+fast_livo_reprocess_ws/src/fast_livo/include/LIVMapper_7.1.h:214:  int pcd_save_interval = -1, pcd_index = 0;
+fast_livo_reprocess_ws/src/fast_livo/include/LIVMapper_7.1.h:319:  std::unique_ptr<ESDFMapPublisher> esdf_map_publisher;
+fast_livo_reprocess_ws/src/fast_livo/include/ESDFMapPublisher.h:30:  void publishLocalESDF(const std::unordered_map<VOXEL_LOCATION, VoxelOctoTree *> &voxel_map,
+fast_livo_reprocess_ws/src/fast_livo/include/voxel_map.h:207:  rclcpp::Publisher<visualization_msgs::msg::MarkerArray>::SharedPtr voxel_map_pub_;
+fast_livo_reprocess_ws/src/fast_livo/include/voxel_map_7.1.h:207:  rclcpp::Publisher<visualization_msgs::msg::MarkerArray>::SharedPtr voxel_map_pub_;
+fast_livo_reprocess_ws/src/fast_livo/include/LIVMapper.h:98:  void publish_visual_sub_map(const rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr &pubSubVisualMap);
+fast_livo_reprocess_ws/src/fast_livo/include/LIVMapper.h:214:  int pcd_save_interval = -1, pcd_index = 0;
+fast_livo_reprocess_ws/src/fast_livo/include/LIVMapper.h:320:  std::unique_ptr<ESDFMapPublisher> esdf_map_publisher;
+fast_livo_reprocess_ws/src/fast_livo/CMakeLists.txt:157:add_library(laser_mapping src/LIVMapper.cpp src/ESDFMapPublisher.cpp)
+fast_livo_reprocess_ws/src/fast_livo/CMakeLists.txt:170:    vio lio pre imu_proc laser_mapping basic_edges g2o_types gnss_optimizer
+fast_livo_reprocess_ws/src/fast_livo/CMakeLists.txt:181:  laser_mapping
+fast_livo_reprocess_ws/src/fast_livo/src/voxel_map.cpp:74:  ros2_param::param(nh, "publish/pub_plane_en", voxel_config.is_pub_plane_map_, false);
+fast_livo_reprocess_ws/src/fast_livo/src/voxel_map.cpp:1072:  voxel_map_pub_->publish(voxel_plane);
+fast_livo_reprocess_ws/src/fast_livo/src/voxel_map_7.1.cpp:74:  ros2_param::param(nh, "publish/pub_plane_en", voxel_config.is_pub_plane_map_, false);
+fast_livo_reprocess_ws/src/fast_livo/src/voxel_map_7.1.cpp:1072:  voxel_map_pub_->publish(voxel_plane);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:543:  esdf_map_publisher.reset(new ESDFMapPublisher(nh));
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:635:  ros2_param::param(nh, "pcd_save/interval", pcd_save_interval, -1);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:636:  ros2_param::param(nh, "pcd_save/pcd_save_en", pcd_save_en, false);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:638:  ros2_param::param(nh, "pcd_save/filter_size_pcd", filter_size_pcd, 0.5);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:649:  ros2_param::param(nh, "publish/dense_map_en", dense_map_en, false);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:976:  if(pcd_save_interval > 0) fout_pcd_pos.open(std::string(ROOT_DIR) + "Log/PCD/scans_pos.json", std::ios::out);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1038:  pubSubVisualMap = nh->create_publisher<sensor_msgs::msg::PointCloud2>("/cloud_visual_sub_map_before", 100);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1040:  pubLaserCloudMap = nh->create_publisher<sensor_msgs::msg::PointCloud2>("/Laser_map", 100);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1041:  pubOdomAftMapped = nh->create_publisher<nav_msgs::msg::Odometry>("/aft_mapped_to_init", 10);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1054:  voxelmap_manager->voxel_map_pub_= nh->create_publisher<visualization_msgs::msg::MarkerArray>("/planes", 10000);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1055:  pubMapStatus = nh->create_publisher<std_msgs::msg::Int32MultiArray>("/map_status", 1);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1792:  if (esdf_map_publisher && esdf_map_publisher->enabled())
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1794:    esdf_map_publisher->submitPointCloud(world_lidar,
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1816:  if (pub_effect_point_en) publish_effect_world(pubLaserCloudEffect, voxelmap_manager->ptpl_list_);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:1875:  if (pcd_save_en && (pcl_wait_save->points.size() > 0 || pcl_wait_save_intensity->points.size() > 0) && pcd_save_interval < 0) 
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:2630:    if ((pcl_wait_save->size() > 0 || pcl_wait_save_intensity->size() > 0) && pcd_save_interval > 0 && scan_wait_num >= pcd_save_interval)
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:2659:void LIVMapper::publish_visual_sub_map(const rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr &pubSubVisualMap)
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:2663:  PointCloudXYZI::Ptr sub_pcl_visual_map_pub(new PointCloudXYZI());
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:2664:  *sub_pcl_visual_map_pub = *laserCloudFullRes;
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper.cpp:2668:    pcl::toROSMsg(*sub_pcl_visual_map_pub, laserCloudmsg);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:543:  esdf_map_publisher.reset(new ESDFMapPublisher(nh));
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:634:  ros2_param::param(nh, "pcd_save/interval", pcd_save_interval, -1);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:635:  ros2_param::param(nh, "pcd_save/pcd_save_en", pcd_save_en, false);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:637:  ros2_param::param(nh, "pcd_save/filter_size_pcd", filter_size_pcd, 0.5);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:648:  ros2_param::param(nh, "publish/dense_map_en", dense_map_en, false);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:970:  if(pcd_save_interval > 0) fout_pcd_pos.open(std::string(ROOT_DIR) + "Log/PCD/scans_pos.json", std::ios::out);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1032:  pubSubVisualMap = nh->create_publisher<sensor_msgs::msg::PointCloud2>("/cloud_visual_sub_map_before", 100);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1034:  pubLaserCloudMap = nh->create_publisher<sensor_msgs::msg::PointCloud2>("/Laser_map", 100);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1035:  pubOdomAftMapped = nh->create_publisher<nav_msgs::msg::Odometry>("/aft_mapped_to_init", 10);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1048:  voxelmap_manager->voxel_map_pub_= nh->create_publisher<visualization_msgs::msg::MarkerArray>("/planes", 10000);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1049:  pubMapStatus = nh->create_publisher<std_msgs::msg::Int32MultiArray>("/map_status", 1);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1786:  if (esdf_map_publisher && esdf_map_publisher->enabled())
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1788:    esdf_map_publisher->submitPointCloud(world_lidar,
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1810:  if (pub_effect_point_en) publish_effect_world(pubLaserCloudEffect, voxelmap_manager->ptpl_list_);
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:1869:  if (pcd_save_en && (pcl_wait_save->points.size() > 0 || pcl_wait_save_intensity->points.size() > 0) && pcd_save_interval < 0) 
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:2624:    if ((pcl_wait_save->size() > 0 || pcl_wait_save_intensity->size() > 0) && pcd_save_interval > 0 && scan_wait_num >= pcd_save_interval)
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:2653:void LIVMapper::publish_visual_sub_map(const rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr &pubSubVisualMap)
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:2657:  PointCloudXYZI::Ptr sub_pcl_visual_map_pub(new PointCloudXYZI());
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:2658:  *sub_pcl_visual_map_pub = *laserCloudFullRes;
+fast_livo_reprocess_ws/src/fast_livo/src/LIVMapper_7.1.cpp:2662:    pcl::toROSMsg(*sub_pcl_visual_map_pub, laserCloudmsg);
+fast_livo_reprocess_ws/src/fast_livo/src/ESDFMapPublisher.cpp:132:void ESDFMapPublisher::publishLocalESDF(const std::unordered_map<VOXEL_LOCATION, VoxelOctoTree *> &voxel_map,
+fast_livo_reprocess_ws/src/fast_livo/src/dual_camera_integration.cpp:92:    bool disp_vis_color_ = false;          // publish BGR8 colormap instead of mono8
+fast_livo_reprocess_ws/src/fast_livo/scripts/down_cam_test_node.py:16: - ~odom_topic: odom topic to publish (default: "/aft_mapped_to_init")
+fast_livo_reprocess_ws/src/fast_livo/config/m3dgr_avia.yaml:87:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/m3dgr_avia.yaml:88:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/MARS_LVIG.yaml:112:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/MARS_LVIG.yaml:113:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/NTU_VIRAL.yaml:133:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/NTU_VIRAL.yaml:134:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/m3dgr_mid360.yaml:103:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/m3dgr_mid360.yaml:104:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/HILTI22_raw.yaml:103:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/HILTI22_raw.yaml:104:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/avia.yaml:92:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/avia.yaml:93:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/HILTI22.yaml:117:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/HILTI22.yaml:118:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/NTU_VIRAL_raw.yaml:90:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/NTU_VIRAL_raw.yaml:91:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/mid360.yaml:86:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/mid360.yaml:87:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+fast_livo_reprocess_ws/src/fast_livo/config/usb.yaml:133:      # how many LiDAR frames saved in each pcd file;
+fast_livo_reprocess_ws/src/fast_livo/config/usb.yaml:134:      # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.

@@ -1,0 +1,153 @@
+/**:
+  ros__parameters:
+    down_cam:
+
+      cam_model: Pinhole
+      cam_width: 848
+      cam_height: 480
+      scale: 1.0
+
+      cam_fx: 432.86504
+      cam_fy: 433.17414
+      cam_cx: 424.69303
+      cam_cy: 237.0636
+
+      fx: 432.86504
+      fy: 433.17414
+      cx: 424.69303
+      cy: 237.0636
+
+      cam_d0: 0.004153
+      cam_d1: -0.002108
+      cam_d2: -0.000006
+      cam_d3: 0.000072
+
+      left:
+        cam_model: Pinhole
+        cam_width: 848
+        cam_height: 480
+        cam_fx: 432.86504
+        cam_fy: 433.17414
+        cam_cx: 424.69303
+        cam_cy: 237.0636
+        cam_d0: 0.004153
+        cam_d1: -0.002108
+        cam_d2: -0.000006
+        cam_d3: 0.000072
+
+      right:
+        cam_model: Pinhole
+        cam_width: 848
+        cam_height: 480
+        cam_fx: 431.97733
+        cam_fy: 432.39659
+        cam_cx: 424.3644 
+        cam_cy: 237.03222
+        cam_d0: 0.004174
+        cam_d1: -0.002340
+        cam_d2: -0.000134
+        cam_d3: -0.000214
+
+
+      baseline: 0.04967
+  
+      use_foundation: true         # 改为 false：禁用 Foundation 模型，用原生 SGBM
+                                    # Foundation 可能对远距离支持不好
+
+
+      enable_pointcloud: true
+
+      enable_image_crop: true         # 是否启用图像边缘去除，用于削减边缘畸变
+      crop_border: 30                   # 边缘裁切宽度（像素）。当enable_image_crop为true时有效
+                                        # 例如：图像大小640x480，crop_border=50意味着只使用中心540x380的区域
+                                        # 设置为0表示不裁切
+
+
+      odom_topic: "/aft_mapped_to_init"
+
+
+      extR: [-0.26429145, -0.95563899, 0.13001597,
+             -0.90749426, 0.29205385, 0.30192502,
+             -0.32650299, -0.03819254, -0.94442423]
+      extT:
+        x: -0.081124397
+        y: 0.0664086914
+        z: -0.07422981
+
+      # 深度范围过滤
+      # 视差计算出来的深度必须在这个范围内，否则被丢弃
+      # 关键问题：原始默认 max_z = 5.0m，改大 baseline 时需要相应增大这个值
+      min_z: 0.1        # 最小深度 0.1m
+      max_z: 35.0       # 最大深度 50m（原来 5.0，放大 10 倍用于测试）
+  
+      # 地面过滤（针对下视相机）
+      # 体坐标系中 z < 此值的点被认为是地面并丢弃
+      ground_filter: 0.0
+
+      # 点云过滤参数（离群点移除 ROR）
+      # 基于邻域点数的简单高效过滤：半径内点数少于阈值的点被认为是离群点
+      ror_radius: 0.3              # 搜索半径 (m)，15cm
+      ror_min_neighbors: 5          # 半径内至少要有此数量的邻居
+                                    # 调节方法：
+                                    # - 增大 ror_min_neighbors 会去除更多孤立点，但可能丢失细节
+                                    # - 减小 ror_radius 会更激进地移除散点
+
+      # 体素下采样
+      downsample_res: 0.0         # 体素大小 (m)，0表示不下采样
+
+      sgbm:
+        minDisparity: 0              # 允许小视差 = 远距离检测
+        numDisparities: 192          # 搜索范围：[0, 192)
+        blockSize: 11                # 增大到 11 以支持更大尺度特征匹配
+        # P1/P2: penalty parameters for SGBM
+        P1: 968              # 自动计算：8 * blockSize * blockSize
+        P2: 3872             # 自动计算：32 * blockSize * blockSize  
+        uniquenessRatio: 10          # 降低到 10：允许质量稍差但视差有效的点
+        disp12MaxDiff: 2             # 放宽 LR 一致性检查
+        preFilterCap: 63
+        speckleWindowSize: 50        # 降低到 50
+        speckleRange: 2              # 增加到 2，允许更多连通
+        # ----- WLS 平滑 (可选) -----
+        use_wls: false               # 禁用 WLS：可能过滤掉远距离点
+        wls_lambda: 8000.0
+        wls_sigma: 1.5
+        # ----- 左右一致性检验（LR-check） -----
+        use_lr_check: false
+        lr_max_diff: 4.0
+    
+        use_bilateral: true
+        bilateral_d: 5
+        bilateral_sigma_color: 25.0
+        bilateral_sigma_space: 25.0
+    
+        hole_fill_iterations: 4
+
+      # 处理率控制：只处理每 N 帧
+      frame_skip: 20
+
+      # 视差可视化（默认发布 mono8；设为 true 发布 JET 彩色 bgr8）
+      disp_vis_color: true
+      # 可选：裁剪到某个分位数以提升对比度（0 表示不裁剪，例如 95 表示裁到 95% 分位）
+      disp_vis_clip_percent: 95.0
+
+
+      topics:
+        left: "/camera/infra1/image_rect_raw"
+        right: "/camera/infra2/image_rect_raw"
+        odom: "/aft_mapped_to_init"
+
+
+      publish:
+        cloud_frame_id: "camera_init"   # 推荐使用与 FAST-LIVO2 相同的 map frame
+        cloud_topic: "down_cam/point_cloud"
+        odom_topic: "down_cam/odom"
+
+    # 兼容 dual_camera_system 读取的顶层 topics 键
+    topics:
+      down_left: "/camera/infra1/image_rect_raw"
+      down_right: "/camera/infra2/image_rect_raw"
+
+    publish:
+      cloud_frame_id: "camera_init"
+      cloud_topic: "down_cam/point_cloud"
+      odom_topic: "down_cam/odom"

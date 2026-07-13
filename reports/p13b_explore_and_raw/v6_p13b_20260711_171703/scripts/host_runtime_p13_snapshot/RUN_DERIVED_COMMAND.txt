@@ -1,0 +1,5 @@
+cd /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping
+bash host_runtime/p13/p13_host_preflight.sh
+bash host_runtime/p13/p13_run_derived_online.sh
+MODE=smoke RATE=0.5 bash host_runtime/p13/p13_run_explore_online_fix.sh
+MODE=full RATE=0.5 bash host_runtime/p13/p13_run_explore_online_fix.sh

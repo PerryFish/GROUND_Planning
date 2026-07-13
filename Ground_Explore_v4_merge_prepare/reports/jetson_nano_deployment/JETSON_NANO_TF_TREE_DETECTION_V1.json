@@ -1,0 +1,14 @@
+{
+  "base_to_camera": "OPTIONAL_MISSING",
+  "base_to_imu": "OPTIONAL_MISSING",
+  "base_to_laser": "NOT_FOUND",
+  "frames_text": "NOT_COLLECTED_BY_CODEX",
+  "map_to_odom": "OPTIONAL_MISSING",
+  "odom_to_base": "NOT_FOUND",
+  "selected_base_frame": "NOT_COLLECTED_BY_CODEX",
+  "selected_camera_frame": "NOT_COLLECTED_BY_CODEX",
+  "selected_imu_frame": "NOT_COLLECTED_BY_CODEX",
+  "selected_laser_frame": "NOT_COLLECTED_BY_CODEX",
+  "tf_tree_result": "NOT_RUN_ON_JETSON"
+}
+

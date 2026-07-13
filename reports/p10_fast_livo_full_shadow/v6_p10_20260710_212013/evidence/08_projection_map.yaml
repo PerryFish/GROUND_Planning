@@ -1,0 +1,6 @@
+image: 08_projection_map.pgm
+resolution: 0.25
+origin: [-28.783649871587674, -28.762440212581907, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

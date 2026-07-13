@@ -1,0 +1,61 @@
+{
+  "selected_route": "ROUTE_B_REAL_BAG_COMPATIBILITY_MAPPING",
+  "overall_result": "PARTIAL_REAL_BAG_COMPATIBILITY_PIPELINE",
+  "metrics": {
+    "localization_source": "/localization/pose",
+    "lidar_source": "/livox/lidar",
+    "mapping_backend": "REAL_BAG_POSE_CLOUD_COMPATIBILITY_BACKEND",
+    "extrinsic_source": "fast_livo/config/mid360.yaml extrin_calib extrinsic_T/extrinsic_R",
+    "extrinsic_T": [
+      0.04165,
+      0.02326,
+      -0.0284
+    ],
+    "extrinsic_R": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "selected_segment_start": 1782443191.5507421,
+    "selected_segment_end": 1782443343.3142118,
+    "selected_segment_duration_sec": 151.76346969604492,
+    "selected_segment_pose_count": 4548,
+    "selected_segment_path_length_m": 261.0785155526683,
+    "reset_event_count": 25,
+    "lidar_messages_in_segment": 101,
+    "lidar_messages_used": 100,
+    "lidar_messages_skipped_no_pose": 0,
+    "raw_points_seen": 2000160,
+    "finite_points_used": 909504,
+    "voxel_size_m": 0.3,
+    "voxel_count": 238764,
+    "bbox_x_m": 61.79881370251212,
+    "bbox_y_m": 109.55138032577803,
+    "bbox_z_m": 50.78338319899643,
+    "map_resolution_m": 0.3,
+    "map_width": 226,
+    "map_height": 386,
+    "map_origin_x": -30.685969450905027,
+    "map_origin_y": -56.794119166110036,
+    "map_unknown_cells": 85618,
+    "map_free_cells": 524,
+    "map_occupied_cells": 1094,
+    "map_unknown_ratio": 0.9814526113072585,
+    "map_free_ratio": 0.006006694483928653,
+    "map_occupied_ratio": 0.012540694208812875,
+    "ply_path": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/fast_livo_full_pipeline_recovery/v6_p9_full_pipeline_20260710_184928/evidence/compatibility_map_100clouds_freestride20/compatibility_map_voxels.ply",
+    "map_yaml_path": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/fast_livo_full_pipeline_recovery/v6_p9_full_pipeline_20260710_184928/evidence/compatibility_map_100clouds_freestride20/compatibility_map.yaml"
+  }
+}

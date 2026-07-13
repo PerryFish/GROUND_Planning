@@ -1,0 +1,21 @@
+{
+  "reproducibility_result": "PASS_WITH_WARNINGS_0P5_REQUIRED_FOR_LOCAL_REGISTERED_COVERAGE",
+  "metrics": {
+    "run1_rate": "1.0",
+    "run2_rate": "0.5",
+    "run1_laser_map_count": 422,
+    "run2_laser_map_count": 833,
+    "run1_ground_odom_count": 4119,
+    "run2_ground_odom_count": 4119,
+    "run1_local_registered_count": 3831,
+    "run2_local_registered_count": 4118,
+    "run1_global_map3d_count": 423,
+    "run2_global_map3d_count": 834,
+    "run1_map_count": 429,
+    "run2_map_count": 844,
+    "run1_duration_coverage_ratio": 1.0072083229541078,
+    "run2_duration_coverage_ratio": 1.9834764644662164,
+    "run1_local_registered_coverage_ratio": 0.9300801165331392,
+    "run2_local_registered_coverage_ratio": 0.9997572226268512
+  }
+}

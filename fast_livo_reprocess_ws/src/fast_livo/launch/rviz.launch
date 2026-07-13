@@ -1,0 +1,5 @@
+ <launch>
+  <!-- 仅启动 RViz，加载你指定的配置文件 -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d /home/nuaa/AAV_Project/LZP/catkin_ws/src/FAST-LIVO2/rviz_cfg/fast_livo2.rviz" output="screen" />
+</launch>
+

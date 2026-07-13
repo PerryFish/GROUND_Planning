@@ -1,0 +1,18 @@
+profile:
+  target: "Jetson_Nano_real_robot_readonly_v1"
+  use_sim_time: false
+  active_control_enabled: false
+  publish_cmd_vel: false
+  ready_for_p3_slam_dry_run: "NO"
+  missing_required_items: "RUN_ON_JETSON_REQUIRED"
+topics:
+  scan: "CHANGE_ME"
+  odom: "CHANGE_ME"
+  cmd_vel: "CHANGE_ME"
+frames:
+  base: "CHANGE_ME"
+  laser: "CHANGE_ME"
+safety:
+  nav2_dry_run_only: true
+  active_control_ready: false
+

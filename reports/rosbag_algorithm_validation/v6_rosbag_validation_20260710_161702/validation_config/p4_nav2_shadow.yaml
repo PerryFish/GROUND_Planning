@@ -1,0 +1,6 @@
+# Placeholder for P4C/P4D full Nav2 shadow mode. P4B planner-only validation
+# uses p4_nav2_planner_only_shadow.yaml and does not start any controller.
+p4_nav2_shadow:
+  ros__parameters:
+    cmd_vel_topic: /cmd_vel_nav_shadow
+    publish_cmd_vel: false

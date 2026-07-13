@@ -1,0 +1,9 @@
+source;share/bimodal_map_adapter/hook/pythonpath.ps1
+source;share/bimodal_map_adapter/hook/pythonpath.dsv
+source;share/bimodal_map_adapter/hook/pythonpath.sh
+source;share/bimodal_map_adapter/hook/ament_prefix_path.ps1
+source;share/bimodal_map_adapter/hook/ament_prefix_path.dsv
+source;share/bimodal_map_adapter/hook/ament_prefix_path.sh
+source;../../colcon_build/bimodal_map_adapter/share/bimodal_map_adapter/hook/pythonpath_develop.ps1
+source;../../colcon_build/bimodal_map_adapter/share/bimodal_map_adapter/hook/pythonpath_develop.dsv
+source;../../colcon_build/bimodal_map_adapter/share/bimodal_map_adapter/hook/pythonpath_develop.sh

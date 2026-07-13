@@ -1,0 +1,2250 @@
+[INFO] [1783691498.907259113] [laserMapping]: [LIVMapper] Module switches: pose_graph=0, loop_detection=0, relocalization=0
+[WARN] [1783691498.907848401] [laserMapping]: [LIVMapper] img_en=false: using validation-only dummy camera for LIO-only internal initialization; visual fusion is disabled.
+[WARN] [1783691498.907915014] [laserMapping]: [Modules] pose_graph_en=0, loop_detection_en=0, relocalization_en=0
+[INFO] [1783691511.294904384] []: IMU Initializing: 3.3 %
+[WARN] [1783691511.294946694] []: Reset ImuProcess
+[INFO] [1783691511.386946647] []: IMU Initializing: 36.7 %
+[INFO] [1783691511.584650342] []: IMU Initializing: 86.7 %
+[INFO] [1783691511.584728328] []: IMU Initials: Gravity: 6.0735 -0.9521 -7.6448 0.9961; acc covarience: 0.50000000 0.50000000 0.50000000; gry covarience: 0.30000000 0.30000000 0.30000000 
+
+[INFO] [1783691511.584765838] []: IMU Initials: ba covarience: 0.00010000 0.00010000 0.00010000; bg covarience: 0.00010000 0.00010000 0.00010000
+[WARN] [1783691511.729515989] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0242  cnt=3833
+[INFO] [1783691511.730052051] [VoxelMap]: [LIO] rot=0.039deg trans=0.660cm
+[WARN] [1783691511.756642212] [laserMapping]: [L3_LIO_RES] res=0.0250  eff=3841
+[INFO] [1783691512.231081174] [VoxelMap]: [LIO] rot=0.001deg trans=0.019cm
+[WARN] [1783691512.729549555] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0269  cnt=8230
+[INFO] [1783691512.737112475] [VoxelMap]: [LIO] rot=0.003deg trans=0.013cm
+[WARN] [1783691512.749247404] [laserMapping]: [L3_LIO_RES] res=0.0269  eff=8227
+[INFO] [1783691513.240161730] [VoxelMap]: [LIO] rot=0.001deg trans=0.017cm
+[WARN] [1783691513.805742877] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0244  cnt=8786
+[INFO] [1783691513.807691009] [VoxelMap]: [LIO] rot=0.045deg trans=0.340cm
+[WARN] [1783691513.862230538] [laserMapping]: [L3_LIO_RES] res=0.0245  eff=8795
+[INFO] [1783691514.314448540] [VoxelMap]: [LIO] rot=0.014deg trans=0.070cm
+[WARN] [1783691514.818827109] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0231  cnt=8580
+[INFO] [1783691514.819953403] [VoxelMap]: [LIO] rot=0.005deg trans=0.105cm
+[WARN] [1783691514.940072318] [laserMapping]: [L3_LIO_RES] res=0.0237  eff=9166
+[INFO] [1783691515.323888368] [VoxelMap]: [LIO] rot=0.001deg trans=0.004cm
+[WARN] [1783691515.825801720] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0238  cnt=8887
+[INFO] [1783691515.826769637] [VoxelMap]: [LIO] rot=0.001deg trans=0.012cm
+[WARN] [1783691516.058687990] [laserMapping]: [L3_LIO_RES] res=0.0220  eff=8918
+[INFO] [1783691516.403960286] [VoxelMap]: [LIO] rot=0.047deg trans=0.200cm
+[WARN] [1783691516.830459183] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0227  cnt=9177
+[INFO] [1783691516.908715943] [VoxelMap]: [LIO] rot=0.016deg trans=0.057cm
+[WARN] [1783691517.133790905] [laserMapping]: [L3_LIO_RES] res=0.0232  eff=9263
+[INFO] [1783691517.416290242] [VoxelMap]: [LIO] rot=0.006deg trans=0.050cm
+[WARN] [1783691517.836552995] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0225  cnt=9336
+[INFO] [1783691517.921232962] [VoxelMap]: [LIO] rot=0.004deg trans=0.034cm
+[WARN] [1783691518.146923525] [laserMapping]: [L3_LIO_RES] res=0.0225  eff=9098
+[INFO] [1783691518.422076247] [VoxelMap]: [LIO] rot=0.009deg trans=0.087cm
+[WARN] [1783691518.900249152] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0229  cnt=9425
+[INFO] [1783691518.923927039] [VoxelMap]: [LIO] rot=0.003deg trans=0.014cm
+[WARN] [1783691519.155836314] [laserMapping]: [L3_LIO_RES] res=0.0229  eff=9250
+[INFO] [1783691519.430274538] [VoxelMap]: [LIO] rot=0.002deg trans=0.022cm
+[WARN] [1783691519.905267169] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0224  cnt=9351
+[INFO] [1783691520.007243435] [VoxelMap]: [LIO] rot=0.050deg trans=0.289cm
+[WARN] [1783691520.237528816] [laserMapping]: [L3_LIO_RES] res=0.0224  eff=9570
+[INFO] [1783691520.512342453] [VoxelMap]: [LIO] rot=0.004deg trans=0.024cm
+[WARN] [1783691520.906981458] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0226  cnt=9135
+[INFO] [1783691521.165177442] [VoxelMap]: [LIO] rot=0.053deg trans=0.083cm
+[WARN] [1783691521.264871827] [laserMapping]: [L3_LIO_RES] res=0.0222  eff=9831
+[INFO] [1783691521.699572727] [VoxelMap]: [LIO] rot=0.054deg trans=0.266cm
+[WARN] [1783691521.912160989] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0219  cnt=8747
+[INFO] [1783691522.201855247] [VoxelMap]: [LIO] rot=0.037deg trans=0.121cm
+[WARN] [1783691522.339717469] [laserMapping]: [L3_LIO_RES] res=0.0219  eff=9570
+[INFO] [1783691522.702696895] [VoxelMap]: [LIO] rot=0.031deg trans=0.110cm
+[WARN] [1783691522.912886854] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0222  cnt=9363
+[INFO] [1783691523.210099555] [VoxelMap]: [LIO] rot=0.011deg trans=0.024cm
+[WARN] [1783691523.338487054] [laserMapping]: [L3_LIO_RES] res=0.0220  eff=9170
+[INFO] [1783691523.717452812] [VoxelMap]: [LIO] rot=0.001deg trans=0.005cm
+[WARN] [1783691523.913972362] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0225  cnt=9614
+[INFO] [1783691524.218957727] [VoxelMap]: [LIO] rot=0.001deg trans=0.013cm
+[WARN] [1783691524.333527570] [laserMapping]: [L3_LIO_RES] res=0.0214  eff=9549
+[INFO] [1783691524.725409167] [VoxelMap]: [LIO] rot=0.004deg trans=0.031cm
+[WARN] [1783691524.915457912] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0213  cnt=9459
+[INFO] [1783691525.300897838] [VoxelMap]: [LIO] rot=0.014deg trans=0.121cm
+[WARN] [1783691525.332354755] [laserMapping]: [L3_LIO_RES] res=0.0220  eff=9704
+[INFO] [1783691525.808400439] [VoxelMap]: [LIO] rot=0.061deg trans=0.313cm
+[WARN] [1783691526.006132320] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0216  cnt=9556
+[INFO] [1783691526.314219199] [VoxelMap]: [LIO] rot=0.004deg trans=0.031cm
+[WARN] [1783691526.341778550] [laserMapping]: [L3_LIO_RES] res=0.0215  eff=9553
+[INFO] [1783691526.814860827] [VoxelMap]: [LIO] rot=0.008deg trans=0.069cm
+[WARN] [1783691527.006565920] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0218  cnt=9585
+[INFO] [1783691527.319121318] [VoxelMap]: [LIO] rot=0.002deg trans=0.009cm
+[WARN] [1783691527.332770146] [laserMapping]: [L3_LIO_RES] res=0.0217  eff=9533
+[INFO] [1783691527.821593040] [VoxelMap]: [LIO] rot=0.002deg trans=0.012cm
+[WARN] [1783691528.011015898] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0221  cnt=9532
+[INFO] [1783691528.325268903] [VoxelMap]: [LIO] rot=0.001deg trans=0.003cm
+[WARN] [1783691528.337985907] [laserMapping]: [L3_LIO_RES] res=0.0218  eff=9224
+[INFO] [1783691528.825447648] [VoxelMap]: [LIO] rot=0.002deg trans=0.009cm
+[WARN] [1783691529.013946114] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0222  cnt=9295
+[INFO] [1783691529.327959402] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[WARN] [1783691529.343190782] [laserMapping]: [L3_LIO_RES] res=0.0225  eff=9756
+[INFO] [1783691529.828969684] [VoxelMap]: [LIO] rot=0.001deg trans=0.022cm
+[WARN] [1783691530.020670506] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0222  cnt=9321
+[INFO] [1783691530.333178986] [VoxelMap]: [LIO] rot=0.000deg trans=0.006cm
+[WARN] [1783691530.348976969] [laserMapping]: [L3_LIO_RES] res=0.0225  eff=9163
+[INFO] [1783691530.900631381] [VoxelMap]: [LIO] rot=0.026deg trans=0.187cm
+[WARN] [1783691531.022685498] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0224  cnt=8780
+[INFO] [1783691531.408467588] [VoxelMap]: [LIO] rot=0.005deg trans=0.017cm
+[WARN] [1783691531.428315130] [laserMapping]: [L3_LIO_RES] res=0.0220  eff=8529
+[INFO] [1783691531.909687957] [VoxelMap]: [LIO] rot=0.021deg trans=0.089cm
+[WARN] [1783691532.028644310] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0230  cnt=8872
+[INFO] [1783691532.420646104] [VoxelMap]: [LIO] rot=0.006deg trans=0.030cm
+[WARN] [1783691532.453565733] [laserMapping]: [L3_LIO_RES] res=0.0225  eff=8773
+[INFO] [1783691532.920804537] [VoxelMap]: [LIO] rot=0.001deg trans=0.005cm
+[WARN] [1783691533.028950081] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0221  cnt=8384
+[INFO] [1783691533.424304505] [VoxelMap]: [LIO] rot=0.002deg trans=0.015cm
+[WARN] [1783691533.539081003] [laserMapping]: [L3_LIO_RES] res=0.0226  eff=8363
+[INFO] [1783691533.926582985] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[WARN] [1783691534.030776871] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0231  cnt=8439
+[INFO] [1783691534.426847835] [VoxelMap]: [LIO] rot=0.005deg trans=0.031cm
+[WARN] [1783691534.631156831] [laserMapping]: [L3_LIO_RES] res=0.0219  eff=8115
+[INFO] [1783691534.928529324] [VoxelMap]: [LIO] rot=0.000deg trans=0.003cm
+[WARN] [1783691535.098536758] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0230  cnt=7758
+[INFO] [1783691535.430927963] [VoxelMap]: [LIO] rot=0.000deg trans=0.003cm
+[WARN] [1783691535.628986993] [laserMapping]: [L3_LIO_RES] res=0.0229  eff=7205
+[INFO] [1783691536.034936811] [VoxelMap]: [LIO] rot=0.017deg trans=0.128cm
+[WARN] [1783691536.106388042] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0225  cnt=7391
+[INFO] [1783691536.598391178] [VoxelMap]: [LIO] rot=0.024deg trans=0.311cm
+[WARN] [1783691536.628920020] [laserMapping]: [L3_LIO_RES] res=0.0230  eff=7304
+[INFO] [1783691537.099503151] [VoxelMap]: [LIO] rot=0.029deg trans=0.176cm
+[WARN] [1783691537.106887209] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0234  cnt=7044
+[INFO] [1783691537.607201394] [VoxelMap]: [LIO] rot=0.018deg trans=0.037cm
+[WARN] [1783691537.629736089] [laserMapping]: [L3_LIO_RES] res=0.0239  eff=6951
+[INFO] [1783691538.107359667] [VoxelMap]: [LIO] rot=0.011deg trans=0.046cm
+[WARN] [1783691538.113576675] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0244  cnt=6828
+[INFO] [1783691538.609625462] [VoxelMap]: [LIO] rot=0.010deg trans=0.024cm
+[WARN] [1783691538.712279454] [laserMapping]: [L3_LIO_RES] res=0.0291  eff=6298
+[INFO] [1783691539.111784081] [VoxelMap]: [LIO] rot=0.014deg trans=0.037cm
+[WARN] [1783691539.116100513] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0290  cnt=6251
+[INFO] [1783691539.616896530] [VoxelMap]: [LIO] rot=0.021deg trans=0.166cm
+[WARN] [1783691539.737632607] [laserMapping]: [L3_LIO_RES] res=0.0289  eff=7229
+[WARN] [1783691540.121068212] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0289  cnt=7731
+[INFO] [1783691540.121989348] [VoxelMap]: [LIO] rot=0.065deg trans=0.107cm
+[INFO] [1783691540.625575758] [VoxelMap]: [LIO] rot=0.028deg trans=0.215cm
+[WARN] [1783691540.736065566] [laserMapping]: [L3_LIO_RES] res=0.0272  eff=8177
+[WARN] [1783691541.201837867] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0298  cnt=7869
+[INFO] [1783691541.203773339] [VoxelMap]: [LIO] rot=0.116deg trans=0.204cm
+[INFO] [1783691541.710924757] [VoxelMap]: [LIO] rot=0.055deg trans=0.337cm
+[WARN] [1783691541.745564737] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=7842
+[WARN] [1783691542.209329812] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0285  cnt=7734
+[INFO] [1783691542.218346207] [VoxelMap]: [LIO] rot=0.015deg trans=0.125cm
+[INFO] [1783691542.721955057] [VoxelMap]: [LIO] rot=0.013deg trans=0.127cm
+[WARN] [1783691542.752324751] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=8104
+[WARN] [1783691543.215216682] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0274  cnt=7508
+[INFO] [1783691543.222155675] [VoxelMap]: [LIO] rot=0.003deg trans=0.006cm
+[INFO] [1783691543.728130255] [VoxelMap]: [LIO] rot=0.009deg trans=0.057cm
+[WARN] [1783691543.750631662] [laserMapping]: [L3_LIO_RES] res=0.0279  eff=8092
+[WARN] [1783691544.218704008] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0265  cnt=7439
+[INFO] [1783691544.231332128] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[INFO] [1783691544.735023482] [VoxelMap]: [LIO] rot=0.001deg trans=0.006cm
+[WARN] [1783691544.844928043] [laserMapping]: [L3_LIO_RES] res=0.0271  eff=7919
+[WARN] [1783691545.221236554] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0271  cnt=7890
+[INFO] [1783691545.237523307] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[INFO] [1783691545.805117228] [VoxelMap]: [LIO] rot=0.332deg trans=0.819cm
+[WARN] [1783691545.843846609] [laserMapping]: [L3_LIO_RES] res=0.0273  eff=7977
+[WARN] [1783691546.222934736] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0281  cnt=7609
+[INFO] [1783691546.310874615] [VoxelMap]: [LIO] rot=0.017deg trans=0.078cm
+[INFO] [1783691546.816963024] [VoxelMap]: [LIO] rot=0.088deg trans=0.260cm
+[WARN] [1783691546.851373648] [laserMapping]: [L3_LIO_RES] res=0.0320  eff=8610
+[WARN] [1783691547.226222200] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0268  cnt=8512
+[INFO] [1783691547.318920694] [VoxelMap]: [LIO] rot=0.019deg trans=0.162cm
+[INFO] [1783691547.821188544] [VoxelMap]: [LIO] rot=0.027deg trans=0.206cm
+[WARN] [1783691547.948570307] [laserMapping]: [L3_LIO_RES] res=0.0254  eff=8562
+[WARN] [1783691548.230344406] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0247  cnt=8505
+[INFO] [1783691548.321830966] [VoxelMap]: [LIO] rot=0.019deg trans=0.093cm
+[INFO] [1783691548.825494047] [VoxelMap]: [LIO] rot=0.002deg trans=0.023cm
+[WARN] [1783691548.939870186] [laserMapping]: [L3_LIO_RES] res=0.0241  eff=8667
+[WARN] [1783691549.298502831] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0256  cnt=8503
+[INFO] [1783691549.332069920] [VoxelMap]: [LIO] rot=0.002deg trans=0.017cm
+[INFO] [1783691549.832711734] [VoxelMap]: [LIO] rot=0.010deg trans=0.060cm
+[WARN] [1783691549.949038912] [laserMapping]: [L3_LIO_RES] res=0.0251  eff=8758
+[WARN] [1783691550.300353334] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0270  cnt=9022
+[INFO] [1783691550.333366374] [VoxelMap]: [LIO] rot=0.001deg trans=0.008cm
+[INFO] [1783691550.901884422] [VoxelMap]: [LIO] rot=0.252deg trans=0.299cm
+[WARN] [1783691550.944988685] [laserMapping]: [L3_LIO_RES] res=0.0248  eff=8958
+[WARN] [1783691551.302014741] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0379  cnt=9004
+[INFO] [1783691551.407156999] [VoxelMap]: [LIO] rot=0.139deg trans=0.244cm
+[INFO] [1783691551.910885891] [VoxelMap]: [LIO] rot=0.108deg trans=0.552cm
+[WARN] [1783691551.953371209] [laserMapping]: [L3_LIO_RES] res=0.0254  eff=8230
+[WARN] [1783691552.307875029] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0258  cnt=8176
+[INFO] [1783691552.416177348] [VoxelMap]: [LIO] rot=0.031deg trans=0.066cm
+[INFO] [1783691553.006829802] [VoxelMap]: [LIO] rot=0.205deg trans=0.811cm
+[WARN] [1783691553.047901832] [laserMapping]: [L3_LIO_RES] res=0.0258  eff=7298
+[WARN] [1783691553.308417772] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0262  cnt=7295
+[INFO] [1783691553.507676861] [VoxelMap]: [LIO] rot=0.026deg trans=0.063cm
+[INFO] [1783691554.010836876] [VoxelMap]: [LIO] rot=0.191deg trans=1.079cm
+[WARN] [1783691554.052611432] [laserMapping]: [L3_LIO_RES] res=0.0266  eff=7672
+[WARN] [1783691554.314603964] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0263  cnt=7041
+[INFO] [1783691554.515108626] [VoxelMap]: [LIO] rot=0.046deg trans=0.307cm
+[INFO] [1783691555.018641054] [VoxelMap]: [LIO] rot=0.023deg trans=0.141cm
+[WARN] [1783691555.157498059] [laserMapping]: [L3_LIO_RES] res=0.0274  eff=7953
+[WARN] [1783691555.320031873] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0284  cnt=7936
+[INFO] [1783691555.521912614] [VoxelMap]: [LIO] rot=0.008deg trans=0.024cm
+[INFO] [1783691556.024396753] [VoxelMap]: [LIO] rot=0.003deg trans=0.036cm
+[WARN] [1783691556.289326826] [laserMapping]: [L3_LIO_RES] res=0.0295  eff=7189
+[WARN] [1783691556.323922400] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0291  cnt=7514
+[INFO] [1783691556.603994769] [VoxelMap]: [LIO] rot=0.050deg trans=1.228cm
+[INFO] [1783691557.108279063] [VoxelMap]: [LIO] rot=0.036deg trans=0.143cm
+[WARN] [1783691557.318349213] [laserMapping]: [L3_LIO_RES] res=0.0266  eff=6923
+[WARN] [1783691557.409835977] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0271  cnt=6715
+[INFO] [1783691557.613937722] [VoxelMap]: [LIO] rot=0.030deg trans=0.078cm
+[INFO] [1783691558.114446897] [VoxelMap]: [LIO] rot=0.093deg trans=0.185cm
+[WARN] [1783691558.332154803] [laserMapping]: [L3_LIO_RES] res=0.0262  eff=6636
+[WARN] [1783691558.413513706] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0292  cnt=6473
+[INFO] [1783691558.619042547] [VoxelMap]: [LIO] rot=0.059deg trans=0.125cm
+[INFO] [1783691559.124963720] [VoxelMap]: [LIO] rot=0.001deg trans=0.016cm
+[WARN] [1783691559.333583434] [laserMapping]: [L3_LIO_RES] res=0.0262  eff=6984
+[WARN] [1783691559.417461606] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0279  cnt=8072
+[INFO] [1783691559.627887965] [VoxelMap]: [LIO] rot=0.000deg trans=0.000cm
+[INFO] [1783691560.135941067] [VoxelMap]: [LIO] rot=0.002deg trans=0.004cm
+[WARN] [1783691560.331176607] [laserMapping]: [L3_LIO_RES] res=0.0266  eff=7574
+[WARN] [1783691560.497782518] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0255  cnt=7693
+[INFO] [1783691560.701363676] [VoxelMap]: [LIO] rot=0.058deg trans=0.644cm
+[INFO] [1783691561.201710921] [VoxelMap]: [LIO] rot=0.201deg trans=0.452cm
+[WARN] [1783691561.333202439] [laserMapping]: [L3_LIO_RES] res=0.0273  eff=8123
+[WARN] [1783691561.501689361] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0270  cnt=8107
+[INFO] [1783691561.709758732] [VoxelMap]: [LIO] rot=0.027deg trans=0.061cm
+[INFO] [1783691562.211420891] [VoxelMap]: [LIO] rot=0.014deg trans=0.151cm
+[WARN] [1783691562.342093927] [laserMapping]: [L3_LIO_RES] res=0.0263  eff=8296
+[WARN] [1783691562.509748526] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0271  cnt=8299
+[INFO] [1783691562.712748115] [VoxelMap]: [LIO] rot=0.008deg trans=0.088cm
+[INFO] [1783691564.316851506] [VoxelMap]: [LIO] rot=0.048deg trans=0.098cm
+[WARN] [1783691564.325896466] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0258  cnt=7764
+[WARN] [1783691564.352993113] [laserMapping]: [L3_LIO_RES] res=0.0258  eff=7765
+[WARN] [1783691564.363441895] [laserMapping]: IMU and LiDAR not synced! delta time: 0.554282 .
+
+[WARN] [1783691564.364919646] [laserMapping]: IMU and LiDAR not synced! delta time: 0.649404 .
+
+[WARN] [1783691564.366402380] [laserMapping]: IMU and LiDAR not synced! delta time: 0.742396 .
+
+[WARN] [1783691564.367911397] [laserMapping]: IMU and LiDAR not synced! delta time: 0.839756 .
+
+[WARN] [1783691564.369494536] [laserMapping]: IMU and LiDAR not synced! delta time: 0.935238 .
+
+[WARN] [1783691564.371068189] [laserMapping]: IMU and LiDAR not synced! delta time: 1.029985 .
+
+[WARN] [1783691564.371193021] [laserMapping]: IMU and LiDAR not synced! delta time: 1.023525 .
+
+[WARN] [1783691564.371541646] [laserMapping]: IMU and LiDAR not synced! delta time: 1.019948 .
+
+[WARN] [1783691564.371835097] [laserMapping]: IMU and LiDAR not synced! delta time: 1.014308 .
+
+[WARN] [1783691564.372034472] [laserMapping]: IMU and LiDAR not synced! delta time: 1.009890 .
+
+[WARN] [1783691564.372230095] [laserMapping]: IMU and LiDAR not synced! delta time: 1.004270 .
+
+[WARN] [1783691564.372488176] [laserMapping]: IMU and LiDAR not synced! delta time: 0.998297 .
+
+[WARN] [1783691564.429456731] [laserMapping]: IMU and LiDAR not synced! delta time: 1.093039 .
+
+[WARN] [1783691564.429622273] [laserMapping]: IMU and LiDAR not synced! delta time: 1.091010 .
+
+[WARN] [1783691564.429980269] [laserMapping]: IMU and LiDAR not synced! delta time: 1.085238 .
+
+[WARN] [1783691564.430259894] [laserMapping]: IMU and LiDAR not synced! delta time: 1.080805 .
+
+[WARN] [1783691564.430458516] [laserMapping]: IMU and LiDAR not synced! delta time: 1.075480 .
+
+[WARN] [1783691564.430660936] [laserMapping]: IMU and LiDAR not synced! delta time: 1.071069 .
+
+[WARN] [1783691564.430861160] [laserMapping]: IMU and LiDAR not synced! delta time: 1.065271 .
+
+[WARN] [1783691564.431061778] [laserMapping]: IMU and LiDAR not synced! delta time: 1.059426 .
+
+[WARN] [1783691564.431284746] [laserMapping]: IMU and LiDAR not synced! delta time: 1.051324 .
+
+[WARN] [1783691564.431458926] [laserMapping]: IMU and LiDAR not synced! delta time: 1.050931 .
+
+[WARN] [1783691564.431837506] [laserMapping]: IMU and LiDAR not synced! delta time: 1.045264 .
+
+[WARN] [1783691564.431989152] [laserMapping]: IMU and LiDAR not synced! delta time: 1.041069 .
+
+[WARN] [1783691564.432096057] [laserMapping]: IMU and LiDAR not synced! delta time: 1.035272 .
+
+[WARN] [1783691564.432267222] [laserMapping]: IMU and LiDAR not synced! delta time: 1.030964 .
+
+[WARN] [1783691564.432529338] [laserMapping]: IMU and LiDAR not synced! delta time: 1.025298 .
+
+[WARN] [1783691564.432740592] [laserMapping]: IMU and LiDAR not synced! delta time: 1.019774 .
+
+[WARN] [1783691564.432930753] [laserMapping]: IMU and LiDAR not synced! delta time: 1.015292 .
+
+[WARN] [1783691564.433098082] [laserMapping]: IMU and LiDAR not synced! delta time: 1.011058 .
+
+[WARN] [1783691564.433264958] [laserMapping]: IMU and LiDAR not synced! delta time: 1.005214 .
+
+[WARN] [1783691564.474714762] [laserMapping]: IMU and LiDAR not synced! delta time: 1.000820 .
+
+[WARN] [1783691564.474867654] [laserMapping]: IMU and LiDAR not synced! delta time: 0.993913 .
+
+[WARN] [1783691564.475171040] [laserMapping]: IMU and LiDAR not synced! delta time: 0.991195 .
+
+[WARN] [1783691564.475511963] [laserMapping]: IMU and LiDAR not synced! delta time: 0.985276 .
+
+[WARN] [1783691564.475682845] [laserMapping]: IMU and LiDAR not synced! delta time: 0.981226 .
+
+[WARN] [1783691564.475930078] [laserMapping]: IMU and LiDAR not synced! delta time: 0.975297 .
+
+[WARN] [1783691564.476122957] [laserMapping]: IMU and LiDAR not synced! delta time: 0.970971 .
+
+[WARN] [1783691564.476366030] [laserMapping]: IMU and LiDAR not synced! delta time: 0.965221 .
+
+[WARN] [1783691564.476495432] [laserMapping]: IMU and LiDAR not synced! delta time: 0.961135 .
+
+[WARN] [1783691564.476681814] [laserMapping]: IMU and LiDAR not synced! delta time: 0.955285 .
+
+[WARN] [1783691564.476917836] [laserMapping]: IMU and LiDAR not synced! delta time: 0.950947 .
+
+[WARN] [1783691564.477112035] [laserMapping]: IMU and LiDAR not synced! delta time: 0.945266 .
+
+[WARN] [1783691564.477311691] [laserMapping]: IMU and LiDAR not synced! delta time: 0.941040 .
+
+[WARN] [1783691564.477570210] [laserMapping]: IMU and LiDAR not synced! delta time: 0.934599 .
+
+[WARN] [1783691564.477757890] [laserMapping]: IMU and LiDAR not synced! delta time: 0.928739 .
+
+[WARN] [1783691564.477959031] [laserMapping]: IMU and LiDAR not synced! delta time: 0.925606 .
+
+[WARN] [1783691564.478139472] [laserMapping]: IMU and LiDAR not synced! delta time: 0.921003 .
+
+[WARN] [1783691564.478332568] [laserMapping]: IMU and LiDAR not synced! delta time: 0.912751 .
+
+[WARN] [1783691564.480121002] [laserMapping]: IMU and LiDAR not synced! delta time: 1.008891 .
+
+[WARN] [1783691564.480280904] [laserMapping]: IMU and LiDAR not synced! delta time: 1.002948 .
+
+[WARN] [1783691564.480621295] [laserMapping]: IMU and LiDAR not synced! delta time: 0.998269 .
+
+[WARN] [1783691564.517205798] [laserMapping]: IMU and LiDAR not synced! delta time: 0.990314 .
+
+[WARN] [1783691564.517406454] [laserMapping]: IMU and LiDAR not synced! delta time: 0.988732 .
+
+[WARN] [1783691564.517807770] [laserMapping]: IMU and LiDAR not synced! delta time: 0.983356 .
+
+[WARN] [1783691564.518003674] [laserMapping]: IMU and LiDAR not synced! delta time: 0.979090 .
+
+[WARN] [1783691564.518200958] [laserMapping]: IMU and LiDAR not synced! delta time: 0.973231 .
+
+[WARN] [1783691564.518403804] [laserMapping]: IMU and LiDAR not synced! delta time: 0.968521 .
+
+[WARN] [1783691564.518606179] [laserMapping]: IMU and LiDAR not synced! delta time: 0.962554 .
+
+[WARN] [1783691564.518800023] [laserMapping]: IMU and LiDAR not synced! delta time: 0.958817 .
+
+[WARN] [1783691564.518949069] [laserMapping]: IMU and LiDAR not synced! delta time: 0.952840 .
+
+[WARN] [1783691564.519201307] [laserMapping]: IMU and LiDAR not synced! delta time: 0.948766 .
+
+[WARN] [1783691564.519398883] [laserMapping]: IMU and LiDAR not synced! delta time: 0.943431 .
+
+[WARN] [1783691564.519603928] [laserMapping]: IMU and LiDAR not synced! delta time: 0.938974 .
+
+[WARN] [1783691564.519799914] [laserMapping]: IMU and LiDAR not synced! delta time: 0.933221 .
+
+[WARN] [1783691564.520014065] [laserMapping]: IMU and LiDAR not synced! delta time: 0.928966 .
+
+[WARN] [1783691564.520209572] [laserMapping]: IMU and LiDAR not synced! delta time: 0.923263 .
+
+[WARN] [1783691564.520403878] [laserMapping]: IMU and LiDAR not synced! delta time: 0.919040 .
+
+[WARN] [1783691564.520606580] [laserMapping]: IMU and LiDAR not synced! delta time: 0.913233 .
+
+[WARN] [1783691564.520823844] [laserMapping]: IMU and LiDAR not synced! delta time: 0.909145 .
+
+[WARN] [1783691564.521011336] [laserMapping]: IMU and LiDAR not synced! delta time: 0.903236 .
+
+[WARN] [1783691564.521221657] [laserMapping]: IMU and LiDAR not synced! delta time: 0.898857 .
+
+[WARN] [1783691564.556262290] [laserMapping]: IMU and LiDAR not synced! delta time: 0.893216 .
+
+[WARN] [1783691564.556411231] [laserMapping]: IMU and LiDAR not synced! delta time: 0.888659 .
+
+[WARN] [1783691564.556766497] [laserMapping]: IMU and LiDAR not synced! delta time: 0.883255 .
+
+[WARN] [1783691564.557057337] [laserMapping]: IMU and LiDAR not synced! delta time: 0.879010 .
+
+[WARN] [1783691564.557253990] [laserMapping]: IMU and LiDAR not synced! delta time: 0.873133 .
+
+[WARN] [1783691564.557453418] [laserMapping]: IMU and LiDAR not synced! delta time: 0.869153 .
+
+[WARN] [1783691564.557723520] [laserMapping]: IMU and LiDAR not synced! delta time: 0.863241 .
+
+[WARN] [1783691564.557894743] [laserMapping]: IMU and LiDAR not synced! delta time: 0.859000 .
+
+[WARN] [1783691564.558078681] [laserMapping]: IMU and LiDAR not synced! delta time: 0.853342 .
+
+[WARN] [1783691564.558252958] [laserMapping]: IMU and LiDAR not synced! delta time: 0.848886 .
+
+[WARN] [1783691564.558452424] [laserMapping]: IMU and LiDAR not synced! delta time: 0.843182 .
+
+[WARN] [1783691564.558608225] [laserMapping]: IMU and LiDAR not synced! delta time: 0.838864 .
+
+[WARN] [1783691564.558852543] [laserMapping]: IMU and LiDAR not synced! delta time: 0.833224 .
+
+[WARN] [1783691564.559053213] [laserMapping]: IMU and LiDAR not synced! delta time: 0.828824 .
+
+[WARN] [1783691564.559201504] [laserMapping]: IMU and LiDAR not synced! delta time: 0.823198 .
+
+[WARN] [1783691564.559452117] [laserMapping]: IMU and LiDAR not synced! delta time: 0.818790 .
+
+[WARN] [1783691564.559609643] [laserMapping]: IMU and LiDAR not synced! delta time: 0.813149 .
+
+[WARN] [1783691564.559852644] [laserMapping]: IMU and LiDAR not synced! delta time: 0.809184 .
+
+[WARN] [1783691564.560051296] [laserMapping]: IMU and LiDAR not synced! delta time: 0.803225 .
+
+[WARN] [1783691564.560251883] [laserMapping]: IMU and LiDAR not synced! delta time: 0.798919 .
+
+[WARN] [1783691564.597676816] [laserMapping]: IMU and LiDAR not synced! delta time: 0.894361 .
+
+[WARN] [1783691564.597840111] [laserMapping]: IMU and LiDAR not synced! delta time: 0.890141 .
+
+[WARN] [1783691564.598189877] [laserMapping]: IMU and LiDAR not synced! delta time: 0.884325 .
+
+[WARN] [1783691564.598474425] [laserMapping]: IMU and LiDAR not synced! delta time: 0.878173 .
+
+[WARN] [1783691564.598673055] [laserMapping]: IMU and LiDAR not synced! delta time: 0.874336 .
+
+[WARN] [1783691564.598869423] [laserMapping]: IMU and LiDAR not synced! delta time: 0.868293 .
+
+[WARN] [1783691564.599072226] [laserMapping]: IMU and LiDAR not synced! delta time: 0.864279 .
+
+[WARN] [1783691564.599243791] [laserMapping]: IMU and LiDAR not synced! delta time: 0.860268 .
+
+[WARN] [1783691564.599469164] [laserMapping]: IMU and LiDAR not synced! delta time: 0.854243 .
+
+[WARN] [1783691564.599672594] [laserMapping]: IMU and LiDAR not synced! delta time: 0.850135 .
+
+[WARN] [1783691564.599867623] [laserMapping]: IMU and LiDAR not synced! delta time: 0.844336 .
+
+[WARN] [1783691564.600067076] [laserMapping]: IMU and LiDAR not synced! delta time: 0.839850 .
+
+[WARN] [1783691564.600267049] [laserMapping]: IMU and LiDAR not synced! delta time: 0.830571 .
+
+[WARN] [1783691564.600467855] [laserMapping]: IMU and LiDAR not synced! delta time: 0.829851 .
+
+[WARN] [1783691564.600669902] [laserMapping]: IMU and LiDAR not synced! delta time: 0.823571 .
+
+[WARN] [1783691564.600867824] [laserMapping]: IMU and LiDAR not synced! delta time: 0.820173 .
+
+[WARN] [1783691564.601070203] [laserMapping]: IMU and LiDAR not synced! delta time: 0.814350 .
+
+[WARN] [1783691564.601267459] [laserMapping]: IMU and LiDAR not synced! delta time: 0.810214 .
+
+[WARN] [1783691564.601467077] [laserMapping]: IMU and LiDAR not synced! delta time: 0.804350 .
+
+[WARN] [1783691564.601652765] [laserMapping]: IMU and LiDAR not synced! delta time: 0.799970 .
+
+[WARN] [1783691564.632802227] [laserMapping]: IMU and LiDAR not synced! delta time: 0.794362 .
+
+[WARN] [1783691564.632934649] [laserMapping]: IMU and LiDAR not synced! delta time: 0.790236 .
+
+[WARN] [1783691564.633289812] [laserMapping]: IMU and LiDAR not synced! delta time: 0.783891 .
+
+[WARN] [1783691564.633653029] [laserMapping]: IMU and LiDAR not synced! delta time: 0.780043 .
+
+[WARN] [1783691564.633841509] [laserMapping]: IMU and LiDAR not synced! delta time: 0.774342 .
+
+[WARN] [1783691564.634006446] [laserMapping]: IMU and LiDAR not synced! delta time: 0.769975 .
+
+[WARN] [1783691564.634130462] [laserMapping]: IMU and LiDAR not synced! delta time: 0.764335 .
+
+[WARN] [1783691564.634379346] [laserMapping]: IMU and LiDAR not synced! delta time: 0.760241 .
+
+[WARN] [1783691564.634582037] [laserMapping]: IMU and LiDAR not synced! delta time: 0.754315 .
+
+[WARN] [1783691564.634827814] [laserMapping]: IMU and LiDAR not synced! delta time: 0.750270 .
+
+[WARN] [1783691564.634970762] [laserMapping]: IMU and LiDAR not synced! delta time: 0.744323 .
+
+[WARN] [1783691564.635215067] [laserMapping]: IMU and LiDAR not synced! delta time: 0.739960 .
+
+[WARN] [1783691564.635435595] [laserMapping]: IMU and LiDAR not synced! delta time: 0.734310 .
+
+[WARN] [1783691564.635651603] [laserMapping]: IMU and LiDAR not synced! delta time: 0.728276 .
+
+[WARN] [1783691564.635850156] [laserMapping]: IMU and LiDAR not synced! delta time: 0.724355 .
+
+[WARN] [1783691564.636041345] [laserMapping]: IMU and LiDAR not synced! delta time: 0.720116 .
+
+[WARN] [1783691564.636209960] [laserMapping]: IMU and LiDAR not synced! delta time: 0.714337 .
+
+[WARN] [1783691564.636381236] [laserMapping]: IMU and LiDAR not synced! delta time: 0.709867 .
+
+[WARN] [1783691564.668709836] [laserMapping]: IMU and LiDAR not synced! delta time: 0.701175 .
+
+[WARN] [1783691564.668842711] [laserMapping]: IMU and LiDAR not synced! delta time: 0.700283 .
+
+[WARN] [1783691564.669256559] [laserMapping]: IMU and LiDAR not synced! delta time: 0.694250 .
+
+[WARN] [1783691564.669550278] [laserMapping]: IMU and LiDAR not synced! delta time: 0.689250 .
+
+[WARN] [1783691564.669739605] [laserMapping]: IMU and LiDAR not synced! delta time: 0.681753 .
+
+[WARN] [1783691564.669914992] [laserMapping]: IMU and LiDAR not synced! delta time: 0.679618 .
+
+[WARN] [1783691564.670144479] [laserMapping]: IMU and LiDAR not synced! delta time: 0.674180 .
+
+[WARN] [1783691564.670260763] [laserMapping]: IMU and LiDAR not synced! delta time: 0.670103 .
+
+[WARN] [1783691564.670542131] [laserMapping]: IMU and LiDAR not synced! delta time: 0.664362 .
+
+[WARN] [1783691564.670656984] [laserMapping]: IMU and LiDAR not synced! delta time: 0.659951 .
+
+[WARN] [1783691564.670956965] [laserMapping]: IMU and LiDAR not synced! delta time: 0.654482 .
+
+[WARN] [1783691564.671043498] [laserMapping]: IMU and LiDAR not synced! delta time: 0.650261 .
+
+[WARN] [1783691564.671308082] [laserMapping]: IMU and LiDAR not synced! delta time: 0.644303 .
+
+[WARN] [1783691564.671488520] [laserMapping]: IMU and LiDAR not synced! delta time: 0.640064 .
+
+[WARN] [1783691564.671688814] [laserMapping]: IMU and LiDAR not synced! delta time: 0.634341 .
+
+[WARN] [1783691564.671903372] [laserMapping]: IMU and LiDAR not synced! delta time: 0.628552 .
+
+[WARN] [1783691564.672151052] [laserMapping]: IMU and LiDAR not synced! delta time: 0.624323 .
+
+[WARN] [1783691564.672323771] [laserMapping]: IMU and LiDAR not synced! delta time: 0.620147 .
+
+[WARN] [1783691564.672488050] [laserMapping]: IMU and LiDAR not synced! delta time: 0.614365 .
+
+[WARN] [1783691564.672744819] [laserMapping]: IMU and LiDAR not synced! delta time: 0.610134 .
+
+[WARN] [1783691564.672915653] [laserMapping]: IMU and LiDAR not synced! delta time: 0.604332 .
+
+[WARN] [1783691564.673119508] [laserMapping]: IMU and LiDAR not synced! delta time: 0.599887 .
+
+[WARN] [1783691564.709017256] [laserMapping]: IMU and LiDAR not synced! delta time: 0.697258 .
+
+[WARN] [1783691564.709183273] [laserMapping]: IMU and LiDAR not synced! delta time: 0.686111 .
+
+[WARN] [1783691564.709535399] [laserMapping]: IMU and LiDAR not synced! delta time: 0.685521 .
+
+[WARN] [1783691564.709869955] [laserMapping]: IMU and LiDAR not synced! delta time: 0.682358 .
+
+[WARN] [1783691564.710049564] [laserMapping]: IMU and LiDAR not synced! delta time: 0.675796 .
+
+[WARN] [1783691564.710198890] [laserMapping]: IMU and LiDAR not synced! delta time: 0.671893 .
+
+[WARN] [1783691564.710433487] [laserMapping]: IMU and LiDAR not synced! delta time: 0.667320 .
+
+[WARN] [1783691564.710635025] [laserMapping]: IMU and LiDAR not synced! delta time: 0.662801 .
+
+[WARN] [1783691564.710805921] [laserMapping]: IMU and LiDAR not synced! delta time: 0.657169 .
+
+[WARN] [1783691564.711034369] [laserMapping]: IMU and LiDAR not synced! delta time: 0.653162 .
+
+[WARN] [1783691564.711202762] [laserMapping]: IMU and LiDAR not synced! delta time: 0.647269 .
+
+[WARN] [1783691564.711353812] [laserMapping]: IMU and LiDAR not synced! delta time: 0.642727 .
+
+[WARN] [1783691564.711606333] [laserMapping]: IMU and LiDAR not synced! delta time: 0.637207 .
+
+[WARN] [1783691564.711807093] [laserMapping]: IMU and LiDAR not synced! delta time: 0.630936 .
+
+[WARN] [1783691564.712003681] [laserMapping]: IMU and LiDAR not synced! delta time: 0.625528 .
+
+[WARN] [1783691564.712215435] [laserMapping]: IMU and LiDAR not synced! delta time: 0.622909 .
+
+[WARN] [1783691564.712428608] [laserMapping]: IMU and LiDAR not synced! delta time: 0.617214 .
+
+[WARN] [1783691564.745790857] [laserMapping]: IMU and LiDAR not synced! delta time: 0.613153 .
+
+[WARN] [1783691564.745923383] [laserMapping]: IMU and LiDAR not synced! delta time: 0.607025 .
+
+[WARN] [1783691564.746274416] [laserMapping]: IMU and LiDAR not synced! delta time: 0.603053 .
+
+[WARN] [1783691564.746569796] [laserMapping]: IMU and LiDAR not synced! delta time: 0.595581 .
+
+[WARN] [1783691564.746901020] [laserMapping]: IMU and LiDAR not synced! delta time: 0.592809 .
+
+[WARN] [1783691564.747014750] [laserMapping]: IMU and LiDAR not synced! delta time: 0.587304 .
+
+[WARN] [1783691564.747168118] [laserMapping]: IMU and LiDAR not synced! delta time: 0.583059 .
+
+[WARN] [1783691564.747368005] [laserMapping]: IMU and LiDAR not synced! delta time: 0.577322 .
+
+[WARN] [1783691564.747566677] [laserMapping]: IMU and LiDAR not synced! delta time: 0.573135 .
+
+[WARN] [1783691564.747766778] [laserMapping]: IMU and LiDAR not synced! delta time: 0.567290 .
+
+[WARN] [1783691564.747966980] [laserMapping]: IMU and LiDAR not synced! delta time: 0.563001 .
+
+[WARN] [1783691564.748166756] [laserMapping]: IMU and LiDAR not synced! delta time: 0.557311 .
+
+[WARN] [1783691564.748366846] [laserMapping]: IMU and LiDAR not synced! delta time: 0.552754 .
+
+[WARN] [1783691564.748567277] [laserMapping]: IMU and LiDAR not synced! delta time: 0.547083 .
+
+[WARN] [1783691564.748768836] [laserMapping]: IMU and LiDAR not synced! delta time: 0.543189 .
+
+[WARN] [1783691564.748966427] [laserMapping]: IMU and LiDAR not synced! delta time: 0.537179 .
+
+[WARN] [1783691564.749166528] [laserMapping]: IMU and LiDAR not synced! delta time: 0.532395 .
+
+[WARN] [1783691564.749367123] [laserMapping]: IMU and LiDAR not synced! delta time: 0.527309 .
+
+[WARN] [1783691564.749521400] [laserMapping]: IMU and LiDAR not synced! delta time: 0.522995 .
+
+[WARN] [1783691564.749769207] [laserMapping]: IMU and LiDAR not synced! delta time: 0.514366 .
+
+[WARN] [1783691564.783494531] [laserMapping]: IMU and LiDAR not synced! delta time: 0.512980 .
+
+[WARN] [1783691564.783621080] [laserMapping]: IMU and LiDAR not synced! delta time: 0.505391 .
+
+[WARN] [1783691564.783986101] [laserMapping]: IMU and LiDAR not synced! delta time: 0.503179 .
+
+[WARN] [1783691564.786403214] [laserMapping]: IMU and LiDAR not synced! delta time: 0.574050 .
+
+[WARN] [1783691564.786535655] [laserMapping]: IMU and LiDAR not synced! delta time: 0.568386 .
+
+[WARN] [1783691564.786882771] [laserMapping]: IMU and LiDAR not synced! delta time: 0.564030 .
+
+[WARN] [1783691564.787173139] [laserMapping]: IMU and LiDAR not synced! delta time: 0.559763 .
+
+[WARN] [1783691564.787369590] [laserMapping]: IMU and LiDAR not synced! delta time: 0.554046 .
+
+[WARN] [1783691564.787593930] [laserMapping]: IMU and LiDAR not synced! delta time: 0.549848 .
+
+[WARN] [1783691564.787770934] [laserMapping]: IMU and LiDAR not synced! delta time: 0.544002 .
+
+[WARN] [1783691564.787968200] [laserMapping]: IMU and LiDAR not synced! delta time: 0.539817 .
+
+[WARN] [1783691564.788169193] [laserMapping]: IMU and LiDAR not synced! delta time: 0.533993 .
+
+[WARN] [1783691564.788370558] [laserMapping]: IMU and LiDAR not synced! delta time: 0.529736 .
+
+[WARN] [1783691564.788568356] [laserMapping]: IMU and LiDAR not synced! delta time: 0.524104 .
+
+[WARN] [1783691564.788768158] [laserMapping]: IMU and LiDAR not synced! delta time: 0.519906 .
+
+[WARN] [1783691564.788969135] [laserMapping]: IMU and LiDAR not synced! delta time: 0.514011 .
+
+[WARN] [1783691564.789173572] [laserMapping]: IMU and LiDAR not synced! delta time: 0.509726 .
+
+[WARN] [1783691564.789368117] [laserMapping]: IMU and LiDAR not synced! delta time: 0.504025 .
+
+[INFO] [1783691564.832707395] [VoxelMap]: [LIO] rot=0.321deg trans=0.681cm
+[WARN] [1783691565.327636606] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0267  cnt=6676
+[INFO] [1783691565.414702669] [VoxelMap]: [LIO] rot=0.128deg trans=0.474cm
+[WARN] [1783691565.454053247] [laserMapping]: [L3_LIO_RES] res=0.0269  eff=6705
+[INFO] [1783691565.920169506] [VoxelMap]: [LIO] rot=0.020deg trans=0.047cm
+[WARN] [1783691566.398193095] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0269  cnt=6334
+[INFO] [1783691566.425668113] [VoxelMap]: [LIO] rot=0.000deg trans=0.010cm
+[WARN] [1783691566.523871257] [laserMapping]: [L3_LIO_RES] res=0.0262  eff=5931
+[INFO] [1783691566.927260606] [VoxelMap]: [LIO] rot=0.001deg trans=0.008cm
+[WARN] [1783691567.401687247] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0257  cnt=5913
+[INFO] [1783691567.497780710] [VoxelMap]: [LIO] rot=0.103deg trans=0.487cm
+[WARN] [1783691567.530393637] [laserMapping]: [L3_LIO_RES] res=0.0255  eff=5692
+[INFO] [1783691567.999940722] [VoxelMap]: [LIO] rot=0.134deg trans=0.347cm
+[WARN] [1783691568.408388785] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0267  cnt=5439
+[INFO] [1783691568.500968592] [VoxelMap]: [LIO] rot=0.014deg trans=0.064cm
+[WARN] [1783691568.630779488] [laserMapping]: [L3_LIO_RES] res=0.0254  eff=5753
+[INFO] [1783691569.005643420] [VoxelMap]: [LIO] rot=0.025deg trans=0.109cm
+[WARN] [1783691569.411224882] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0243  cnt=5181
+[INFO] [1783691569.507758277] [VoxelMap]: [LIO] rot=0.021deg trans=0.120cm
+[WARN] [1783691569.724285698] [laserMapping]: [L3_LIO_RES] res=0.0254  eff=5225
+[INFO] [1783691570.009025312] [VoxelMap]: [LIO] rot=0.025deg trans=0.036cm
+[WARN] [1783691570.412275300] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0249  cnt=4956
+[INFO] [1783691570.509410084] [VoxelMap]: [LIO] rot=0.003deg trans=0.015cm
+[WARN] [1783691570.741536213] [laserMapping]: [L3_LIO_RES] res=0.0249  eff=5187
+[INFO] [1783691571.012992463] [VoxelMap]: [LIO] rot=0.008deg trans=0.022cm
+[WARN] [1783691571.414515766] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0249  cnt=5444
+[INFO] [1783691571.515432018] [VoxelMap]: [LIO] rot=0.009deg trans=0.029cm
+[WARN] [1783691571.729084685] [laserMapping]: [L3_LIO_RES] res=0.0243  eff=5732
+[INFO] [1783691572.017389074] [VoxelMap]: [LIO] rot=0.015deg trans=0.038cm
+[WARN] [1783691572.417720482] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0257  cnt=5644
+[INFO] [1783691572.603377134] [VoxelMap]: [LIO] rot=0.138deg trans=0.768cm
+[WARN] [1783691572.727918865] [laserMapping]: [L3_LIO_RES] res=0.0274  eff=5552
+[INFO] [1783691573.105114249] [VoxelMap]: [LIO] rot=0.082deg trans=0.090cm
+[WARN] [1783691573.418932431] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0266  cnt=5221
+[INFO] [1783691573.610359657] [VoxelMap]: [LIO] rot=0.017deg trans=0.051cm
+[WARN] [1783691573.833529953] [laserMapping]: [L3_LIO_RES] res=0.0265  eff=5095
+[INFO] [1783691574.115133751] [VoxelMap]: [LIO] rot=0.008deg trans=0.022cm
+[WARN] [1783691574.423081437] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0286  cnt=4515
+[INFO] [1783691574.617126649] [VoxelMap]: [LIO] rot=0.004deg trans=0.024cm
+[WARN] [1783691574.924415075] [laserMapping]: [L3_LIO_RES] res=0.0282  eff=4220
+[INFO] [1783691575.118278660] [VoxelMap]: [LIO] rot=0.010deg trans=0.014cm
+[WARN] [1783691575.495401495] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0293  cnt=3243
+[INFO] [1783691575.687926340] [VoxelMap]: [LIO] rot=0.099deg trans=0.808cm
+[WARN] [1783691575.916777159] [laserMapping]: [L3_LIO_RES] res=0.0297  eff=2912
+[INFO] [1783691576.195305817] [VoxelMap]: [LIO] rot=0.072deg trans=0.280cm
+[WARN] [1783691576.496099804] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0315  cnt=2341
+[INFO] [1783691576.695972542] [VoxelMap]: [LIO] rot=0.047deg trans=0.099cm
+[WARN] [1783691576.909789921] [laserMapping]: [L3_LIO_RES] res=0.0312  eff=2038
+[INFO] [1783691577.197731427] [VoxelMap]: [LIO] rot=0.289deg trans=0.765cm
+[WARN] [1783691577.498718145] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0318  cnt=2888
+[INFO] [1783691577.698703980] [VoxelMap]: [LIO] rot=0.016deg trans=0.038cm
+[WARN] [1783691577.927523589] [laserMapping]: [L3_LIO_RES] res=0.0338  eff=3429
+[INFO] [1783691578.200664120] [VoxelMap]: [LIO] rot=0.034deg trans=0.175cm
+[WARN] [1783691578.500367240] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0338  cnt=3517
+[INFO] [1783691578.705231339] [VoxelMap]: [LIO] rot=0.015deg trans=0.051cm
+[WARN] [1783691579.020625862] [laserMapping]: [L3_LIO_RES] res=0.0324  eff=3622
+[INFO] [1783691579.210502745] [VoxelMap]: [LIO] rot=0.002deg trans=0.027cm
+[WARN] [1783691579.504526584] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0324  cnt=3891
+[INFO] [1783691579.715010508] [VoxelMap]: [LIO] rot=0.016deg trans=0.047cm
+[WARN] [1783691580.035746222] [laserMapping]: [L3_LIO_RES] res=0.0341  eff=4298
+[INFO] [1783691580.219115436] [VoxelMap]: [LIO] rot=0.001deg trans=0.015cm
+[WARN] [1783691580.510846995] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0328  cnt=4317
+[INFO] [1783691580.719203059] [VoxelMap]: [LIO] rot=0.001deg trans=0.022cm
+[WARN] [1783691581.128740743] [laserMapping]: [L3_LIO_RES] res=0.0382  eff=5101
+[INFO] [1783691581.221639507] [VoxelMap]: [LIO] rot=0.014deg trans=0.046cm
+[WARN] [1783691581.511123786] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=5638
+[INFO] [1783691581.724203922] [VoxelMap]: [LIO] rot=0.005deg trans=0.021cm
+[WARN] [1783691582.147010803] [laserMapping]: [L3_LIO_RES] res=0.0334  eff=6925
+[INFO] [1783691582.227328786] [VoxelMap]: [LIO] rot=0.010deg trans=0.026cm
+[WARN] [1783691582.511858663] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0331  cnt=6779
+[INFO] [1783691582.734912752] [VoxelMap]: [LIO] rot=0.007deg trans=0.052cm
+[WARN] [1783691583.144887259] [laserMapping]: [L3_LIO_RES] res=0.0328  eff=7256
+[INFO] [1783691583.235317796] [VoxelMap]: [LIO] rot=0.002deg trans=0.011cm
+[WARN] [1783691583.516106019] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0457  cnt=6793
+[INFO] [1783691583.743207853] [VoxelMap]: [LIO] rot=0.012deg trans=0.074cm
+[WARN] [1783691584.148090860] [laserMapping]: [L3_LIO_RES] res=0.0326  eff=7302
+[INFO] [1783691584.303607349] [VoxelMap]: [LIO] rot=0.130deg trans=0.403cm
+[WARN] [1783691584.520365447] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0315  cnt=7609
+[INFO] [1783691584.813368655] [VoxelMap]: [LIO] rot=0.121deg trans=0.262cm
+[WARN] [1783691585.152773351] [laserMapping]: [L3_LIO_RES] res=0.0331  eff=7979
+[INFO] [1783691585.320767606] [VoxelMap]: [LIO] rot=0.007deg trans=0.069cm
+[WARN] [1783691585.524627013] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0316  cnt=7109
+[INFO] [1783691585.827774377] [VoxelMap]: [LIO] rot=0.004deg trans=0.029cm
+[WARN] [1783691586.231187524] [laserMapping]: [L3_LIO_RES] res=0.0310  eff=6787
+[INFO] [1783691586.401871367] [VoxelMap]: [LIO] rot=0.230deg trans=0.320cm
+[WARN] [1783691586.598987625] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0319  cnt=6357
+[INFO] [1783691586.902454458] [VoxelMap]: [LIO] rot=0.260deg trans=0.415cm
+[WARN] [1783691587.238713218] [laserMapping]: [L3_LIO_RES] res=0.0322  eff=5661
+[INFO] [1783691587.407941073] [VoxelMap]: [LIO] rot=0.038deg trans=0.068cm
+[WARN] [1783691587.600919173] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=5240
+[INFO] [1783691587.909961378] [VoxelMap]: [LIO] rot=0.080deg trans=0.147cm
+[WARN] [1783691588.319182362] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=5016
+[INFO] [1783691588.410892128] [VoxelMap]: [LIO] rot=0.001deg trans=0.006cm
+[WARN] [1783691588.602741432] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0345  cnt=5074
+[INFO] [1783691589.007809676] [VoxelMap]: [LIO] rot=0.513deg trans=1.164cm
+[WARN] [1783691589.328778165] [laserMapping]: [L3_LIO_RES] res=0.0317  eff=6036
+[INFO] [1783691589.512540693] [VoxelMap]: [LIO] rot=0.021deg trans=0.020cm
+[WARN] [1783691589.612674994] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0381  cnt=5930
+[INFO] [1783691590.017164359] [VoxelMap]: [LIO] rot=0.031deg trans=0.061cm
+[WARN] [1783691590.328884024] [laserMapping]: [L3_LIO_RES] res=0.0317  eff=6009
+[INFO] [1783691590.521561503] [VoxelMap]: [LIO] rot=0.004deg trans=0.051cm
+[WARN] [1783691590.612717860] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0311  cnt=5518
+[INFO] [1783691591.097526089] [VoxelMap]: [LIO] rot=0.365deg trans=0.706cm
+[WARN] [1783691591.419604504] [laserMapping]: [L3_LIO_RES] res=0.0340  eff=4176
+[INFO] [1783691591.598078151] [VoxelMap]: [LIO] rot=0.447deg trans=0.997cm
+[WARN] [1783691591.614419064] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0317  cnt=3866
+[INFO] [1783691592.098626379] [VoxelMap]: [LIO] rot=0.022deg trans=0.028cm
+[WARN] [1783691592.517979149] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=2330
+[INFO] [1783691592.601732807] [VoxelMap]: [LIO] rot=0.075deg trans=0.287cm
+[WARN] [1783691592.693202307] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0331  cnt=2078
+[INFO] [1783691593.102796916] [VoxelMap]: [LIO] rot=0.005deg trans=0.018cm
+[INFO] [1783691593.604203055] [VoxelMap]: [LIO] rot=0.003deg trans=0.035cm
+[WARN] [1783691593.609012224] [laserMapping]: [L3_LIO_RES] res=0.0326  eff=2056
+[WARN] [1783691593.695581645] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0344  cnt=1992
+[INFO] [1783691594.192277786] [VoxelMap]: [LIO] rot=0.317deg trans=0.354cm
+[INFO] [1783691594.693251572] [VoxelMap]: [LIO] rot=0.018deg trans=0.286cm
+[WARN] [1783691594.696629276] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0352  cnt=2233
+[WARN] [1783691594.707194548] [laserMapping]: [L3_LIO_RES] res=0.0351  eff=2234
+[INFO] [1783691595.193582334] [VoxelMap]: [LIO] rot=0.060deg trans=0.381cm
+[INFO] [1783691595.696010134] [VoxelMap]: [LIO] rot=0.005deg trans=0.063cm
+[WARN] [1783691595.697989773] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0363  cnt=2216
+[WARN] [1783691595.704916122] [laserMapping]: [L3_LIO_RES] res=0.0363  eff=2214
+[INFO] [1783691596.196622770] [VoxelMap]: [LIO] rot=0.017deg trans=0.135cm
+[WARN] [1783691596.698388384] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=2437
+[INFO] [1783691596.699063160] [VoxelMap]: [LIO] rot=0.014deg trans=0.058cm
+[WARN] [1783691596.714500610] [laserMapping]: [L3_LIO_RES] res=0.0334  eff=2436
+[INFO] [1783691597.202485789] [VoxelMap]: [LIO] rot=0.003deg trans=0.034cm
+[WARN] [1783691597.699389051] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0352  cnt=2492
+[INFO] [1783691597.702875975] [VoxelMap]: [LIO] rot=0.008deg trans=0.027cm
+[WARN] [1783691597.709739149] [laserMapping]: [L3_LIO_RES] res=0.0354  eff=2496
+[INFO] [1783691598.203178248] [VoxelMap]: [LIO] rot=0.002deg trans=0.031cm
+[WARN] [1783691598.701428774] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0332  cnt=2631
+[INFO] [1783691598.704736785] [VoxelMap]: [LIO] rot=0.001deg trans=0.010cm
+[WARN] [1783691598.812296248] [laserMapping]: [L3_LIO_RES] res=0.0353  eff=2627
+[INFO] [1783691599.205941499] [VoxelMap]: [LIO] rot=0.001deg trans=0.005cm
+[WARN] [1783691599.701562846] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0340  cnt=2760
+[INFO] [1783691599.708583683] [VoxelMap]: [LIO] rot=0.000deg trans=0.014cm
+[WARN] [1783691599.804409656] [laserMapping]: [L3_LIO_RES] res=0.0332  eff=2714
+[INFO] [1783691600.289060732] [VoxelMap]: [LIO] rot=0.016deg trans=0.362cm
+[WARN] [1783691600.703038384] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0346  cnt=2936
+[INFO] [1783691600.792328784] [VoxelMap]: [LIO] rot=0.070deg trans=0.317cm
+[WARN] [1783691600.815133157] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2694
+[INFO] [1783691601.293510545] [VoxelMap]: [LIO] rot=0.022deg trans=0.345cm
+[WARN] [1783691601.706325461] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0343  cnt=2969
+[INFO] [1783691601.795658933] [VoxelMap]: [LIO] rot=0.047deg trans=0.620cm
+[WARN] [1783691601.812584390] [laserMapping]: [L3_LIO_RES] res=0.0327  eff=2340
+[INFO] [1783691602.296568853] [VoxelMap]: [LIO] rot=0.001deg trans=0.006cm
+[WARN] [1783691602.707657863] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=2605
+[INFO] [1783691602.796800103] [VoxelMap]: [LIO] rot=0.005deg trans=0.036cm
+[WARN] [1783691602.809921639] [laserMapping]: [L3_LIO_RES] res=0.0324  eff=2426
+[INFO] [1783691603.300955709] [VoxelMap]: [LIO] rot=0.010deg trans=0.026cm
+[WARN] [1783691603.793521823] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0339  cnt=2714
+[INFO] [1783691603.802413381] [VoxelMap]: [LIO] rot=0.002deg trans=0.046cm
+[WARN] [1783691603.813193074] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2721
+[INFO] [1783691604.306179557] [VoxelMap]: [LIO] rot=0.000deg trans=0.001cm
+[WARN] [1783691604.795341320] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=2721
+[WARN] [1783691604.808542117] [laserMapping]: [L3_LIO_RES] res=0.0344  eff=2718
+[INFO] [1783691604.890646025] [VoxelMap]: [LIO] rot=0.038deg trans=0.179cm
+[INFO] [1783691605.391122612] [VoxelMap]: [LIO] rot=0.019deg trans=0.178cm
+[WARN] [1783691605.796929588] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0348  cnt=2694
+[WARN] [1783691605.804584848] [laserMapping]: [L3_LIO_RES] res=0.0348  eff=2694
+[INFO] [1783691605.891679885] [VoxelMap]: [LIO] rot=0.022deg trans=0.230cm
+[INFO] [1783691606.400789829] [VoxelMap]: [LIO] rot=0.033deg trans=0.251cm
+[WARN] [1783691606.797999591] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0335  cnt=2635
+[WARN] [1783691606.817151572] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=2635
+[INFO] [1783691606.903252923] [VoxelMap]: [LIO] rot=0.001deg trans=0.009cm
+[INFO] [1783691607.493257495] [VoxelMap]: [LIO] rot=0.012deg trans=0.584cm
+[WARN] [1783691607.800522041] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0337  cnt=2720
+[WARN] [1783691607.811289602] [laserMapping]: [L3_LIO_RES] res=0.0337  eff=2717
+[INFO] [1783691607.993816183] [VoxelMap]: [LIO] rot=0.024deg trans=0.136cm
+[INFO] [1783691608.496894192] [VoxelMap]: [LIO] rot=0.010deg trans=0.062cm
+[WARN] [1783691608.802518903] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2706
+[WARN] [1783691608.904510423] [laserMapping]: [L3_LIO_RES] res=0.0351  eff=2726
+[INFO] [1783691608.997400993] [VoxelMap]: [LIO] rot=0.013deg trans=0.031cm
+[INFO] [1783691609.499517915] [VoxelMap]: [LIO] rot=0.005deg trans=0.045cm
+[WARN] [1783691609.802713161] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0326  cnt=2725
+[INFO] [1783691610.001399962] [VoxelMap]: [LIO] rot=0.001deg trans=0.003cm
+[WARN] [1783691610.008747500] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2673
+[INFO] [1783691610.503623400] [VoxelMap]: [LIO] rot=0.002deg trans=0.018cm
+[WARN] [1783691610.804519319] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=2685
+[INFO] [1783691611.005744973] [VoxelMap]: [LIO] rot=0.007deg trans=0.040cm
+[WARN] [1783691611.017302249] [laserMapping]: [L3_LIO_RES] res=0.0325  eff=2776
+[INFO] [1783691611.600964802] [VoxelMap]: [LIO] rot=0.066deg trans=0.190cm
+[WARN] [1783691611.890282080] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0350  cnt=2871
+[WARN] [1783691612.004248509] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2676
+[INFO] [1783691612.103559687] [VoxelMap]: [LIO] rot=0.001deg trans=0.017cm
+[INFO] [1783691612.693534431] [VoxelMap]: [LIO] rot=0.037deg trans=0.275cm
+[WARN] [1783691612.890371763] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0345  cnt=2659
+[WARN] [1783691613.008025162] [laserMapping]: [L3_LIO_RES] res=0.0331  eff=2584
+[INFO] [1783691613.194840598] [VoxelMap]: [LIO] rot=0.021deg trans=0.293cm
+[INFO] [1783691613.698619742] [VoxelMap]: [LIO] rot=0.034deg trans=0.363cm
+[WARN] [1783691613.893622660] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0335  cnt=2739
+[WARN] [1783691614.006174998] [laserMapping]: [L3_LIO_RES] res=0.0340  eff=2713
+[INFO] [1783691614.198691930] [VoxelMap]: [LIO] rot=0.008deg trans=0.056cm
+[INFO] [1783691614.700398646] [VoxelMap]: [LIO] rot=0.005deg trans=0.009cm
+[WARN] [1783691614.894385197] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=2756
+[WARN] [1783691615.009337071] [laserMapping]: [L3_LIO_RES] res=0.0344  eff=2718
+[INFO] [1783691615.300170478] [VoxelMap]: [LIO] rot=0.021deg trans=0.176cm
+[INFO] [1783691615.802859541] [VoxelMap]: [LIO] rot=0.005deg trans=0.018cm
+[WARN] [1783691615.895263276] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0345  cnt=2672
+[WARN] [1783691616.014439666] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2711
+[INFO] [1783691616.304250310] [VoxelMap]: [LIO] rot=0.002deg trans=0.024cm
+[INFO] [1783691616.804689996] [VoxelMap]: [LIO] rot=0.001deg trans=0.008cm
+[WARN] [1783691616.896998026] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0346  cnt=2708
+[WARN] [1783691617.007529902] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2740
+[INFO] [1783691617.306447987] [VoxelMap]: [LIO] rot=0.002deg trans=0.024cm
+[INFO] [1783691617.890781557] [VoxelMap]: [LIO] rot=0.018deg trans=0.060cm
+[WARN] [1783691617.899223113] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=2740
+[WARN] [1783691618.009588411] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=2576
+[INFO] [1783691618.395717615] [VoxelMap]: [LIO] rot=0.033deg trans=0.532cm
+[INFO] [1783691618.896310852] [VoxelMap]: [LIO] rot=0.006deg trans=0.112cm
+[WARN] [1783691618.902851330] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0343  cnt=2656
+[WARN] [1783691619.009227461] [laserMapping]: [L3_LIO_RES] res=0.0338  eff=2738
+[INFO] [1783691619.399413512] [VoxelMap]: [LIO] rot=0.011deg trans=0.047cm
+[INFO] [1783691619.901024080] [VoxelMap]: [LIO] rot=0.008deg trans=0.041cm
+[WARN] [1783691619.903698751] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0327  cnt=2699
+[WARN] [1783691620.007002660] [laserMapping]: [L3_LIO_RES] res=0.0328  eff=2657
+[INFO] [1783691620.402494551] [VoxelMap]: [LIO] rot=0.001deg trans=0.015cm
+[WARN] [1783691620.903816260] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0346  cnt=2718
+[INFO] [1783691620.904424582] [VoxelMap]: [LIO] rot=0.002deg trans=0.016cm
+[WARN] [1783691621.013163216] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2641
+[INFO] [1783691621.404497788] [VoxelMap]: [LIO] rot=0.002deg trans=0.027cm
+[WARN] [1783691621.992528353] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0337  cnt=2643
+[INFO] [1783691621.993169832] [VoxelMap]: [LIO] rot=0.028deg trans=0.205cm
+[WARN] [1783691622.008191882] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=2644
+[INFO] [1783691622.495811436] [VoxelMap]: [LIO] rot=0.038deg trans=0.119cm
+[WARN] [1783691622.993915763] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0337  cnt=2727
+[INFO] [1783691622.997308482] [VoxelMap]: [LIO] rot=0.011deg trans=0.042cm
+[WARN] [1783691623.107643815] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2697
+[INFO] [1783691623.500043265] [VoxelMap]: [LIO] rot=0.004deg trans=0.049cm
+[WARN] [1783691623.996362696] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0325  cnt=2626
+[INFO] [1783691624.001208630] [VoxelMap]: [LIO] rot=0.006deg trans=0.038cm
+[WARN] [1783691624.103160809] [laserMapping]: [L3_LIO_RES] res=0.0334  eff=2786
+[INFO] [1783691624.504555309] [VoxelMap]: [LIO] rot=0.002deg trans=0.011cm
+[WARN] [1783691624.999275727] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0345  cnt=2723
+[INFO] [1783691625.005047014] [VoxelMap]: [LIO] rot=0.008deg trans=0.085cm
+[WARN] [1783691625.215705104] [laserMapping]: [L3_LIO_RES] res=0.0342  eff=2711
+[INFO] [1783691625.507967779] [VoxelMap]: [LIO] rot=0.001deg trans=0.017cm
+[WARN] [1783691626.003545023] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=2715
+[INFO] [1783691626.009823380] [VoxelMap]: [LIO] rot=0.003deg trans=0.052cm
+[WARN] [1783691626.206682853] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2785
+[INFO] [1783691626.592629786] [VoxelMap]: [LIO] rot=0.017deg trans=0.276cm
+[WARN] [1783691627.006995575] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0343  cnt=2674
+[INFO] [1783691627.092810526] [VoxelMap]: [LIO] rot=0.017deg trans=0.380cm
+[WARN] [1783691627.208573753] [laserMapping]: [L3_LIO_RES] res=0.0332  eff=2692
+[INFO] [1783691627.593580967] [VoxelMap]: [LIO] rot=0.035deg trans=0.268cm
+[WARN] [1783691628.089725046] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0341  cnt=2675
+[INFO] [1783691628.094213825] [VoxelMap]: [LIO] rot=0.002deg trans=0.039cm
+[WARN] [1783691628.308371905] [laserMapping]: [L3_LIO_RES] res=0.0344  eff=2714
+[INFO] [1783691628.595987630] [VoxelMap]: [LIO] rot=0.012deg trans=0.086cm
+[WARN] [1783691629.090768484] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=2730
+[INFO] [1783691629.099561043] [VoxelMap]: [LIO] rot=0.002deg trans=0.026cm
+[WARN] [1783691629.415311198] [laserMapping]: [L3_LIO_RES] res=0.0336  eff=2673
+[INFO] [1783691629.603445052] [VoxelMap]: [LIO] rot=0.001deg trans=0.012cm
+[WARN] [1783691630.094116916] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0347  cnt=2702
+[INFO] [1783691630.105819585] [VoxelMap]: [LIO] rot=0.006deg trans=0.124cm
+[WARN] [1783691630.411681682] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2661
+[INFO] [1783691630.608312556] [VoxelMap]: [LIO] rot=0.016deg trans=0.060cm
+[WARN] [1783691631.097178037] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2688
+[INFO] [1783691631.109563502] [VoxelMap]: [LIO] rot=0.000deg trans=0.005cm
+[WARN] [1783691631.405481391] [laserMapping]: [L3_LIO_RES] res=0.0326  eff=2412
+[INFO] [1783691631.690826724] [VoxelMap]: [LIO] rot=0.018deg trans=0.091cm
+[WARN] [1783691632.097347805] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2658
+[INFO] [1783691632.198854273] [VoxelMap]: [LIO] rot=0.015deg trans=0.500cm
+[WARN] [1783691632.413667821] [laserMapping]: [L3_LIO_RES] res=0.0332  eff=2408
+[INFO] [1783691632.701601749] [VoxelMap]: [LIO] rot=0.001deg trans=0.017cm
+[WARN] [1783691633.100318164] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0332  cnt=2941
+[INFO] [1783691633.204620618] [VoxelMap]: [LIO] rot=0.001deg trans=0.021cm
+[WARN] [1783691633.415710232] [laserMapping]: [L3_LIO_RES] res=0.0337  eff=2733
+[INFO] [1783691633.707993306] [VoxelMap]: [LIO] rot=0.003deg trans=0.023cm
+[WARN] [1783691634.102069610] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0329  cnt=2720
+[INFO] [1783691634.293564988] [VoxelMap]: [LIO] rot=0.023deg trans=0.084cm
+[WARN] [1783691634.407504016] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=2668
+[INFO] [1783691634.797491521] [VoxelMap]: [LIO] rot=0.013deg trans=0.421cm
+[WARN] [1783691635.102385536] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0341  cnt=2653
+[INFO] [1783691635.298398277] [VoxelMap]: [LIO] rot=0.024deg trans=0.306cm
+[WARN] [1783691635.411855581] [laserMapping]: [L3_LIO_RES] res=0.0336  eff=2791
+[INFO] [1783691635.800660553] [VoxelMap]: [LIO] rot=0.008deg trans=0.062cm
+[WARN] [1783691636.105285274] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2681
+[INFO] [1783691636.303550454] [VoxelMap]: [LIO] rot=0.000deg trans=0.006cm
+[WARN] [1783691636.405177931] [laserMapping]: [L3_LIO_RES] res=0.0321  eff=2710
+[INFO] [1783691636.804589646] [VoxelMap]: [LIO] rot=0.000deg trans=0.000cm
+[WARN] [1783691637.105838969] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=2681
+[INFO] [1783691637.307798842] [VoxelMap]: [LIO] rot=0.000deg trans=0.006cm
+[WARN] [1783691637.420238755] [laserMapping]: [L3_LIO_RES] res=0.0338  eff=2722
+[INFO] [1783691637.815807109] [VoxelMap]: [LIO] rot=0.041deg trans=0.466cm
+[WARN] [1783691638.110483289] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0325  cnt=2707
+[INFO] [1783691638.318053095] [VoxelMap]: [LIO] rot=0.003deg trans=0.022cm
+[WARN] [1783691638.412143499] [laserMapping]: [L3_LIO_RES] res=0.0342  eff=2644
+[INFO] [1783691638.891806398] [VoxelMap]: [LIO] rot=0.009deg trans=0.513cm
+[WARN] [1783691639.197797569] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=2759
+[INFO] [1783691639.393327886] [VoxelMap]: [LIO] rot=0.005deg trans=0.042cm
+[WARN] [1783691639.407667333] [laserMapping]: [L3_LIO_RES] res=0.0318  eff=2710
+[INFO] [1783691639.894417732] [VoxelMap]: [LIO] rot=0.006deg trans=0.022cm
+[WARN] [1783691640.198376035] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0327  cnt=2647
+[INFO] [1783691640.395511017] [VoxelMap]: [LIO] rot=0.025deg trans=0.389cm
+[WARN] [1783691640.413861631] [laserMapping]: [L3_LIO_RES] res=0.0337  eff=2648
+[INFO] [1783691640.898395987] [VoxelMap]: [LIO] rot=0.006deg trans=0.125cm
+[WARN] [1783691641.201244356] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0340  cnt=2766
+[INFO] [1783691641.400988889] [VoxelMap]: [LIO] rot=0.004deg trans=0.036cm
+[WARN] [1783691641.412937858] [laserMapping]: [L3_LIO_RES] res=0.0327  eff=2501
+[INFO] [1783691641.902381970] [VoxelMap]: [LIO] rot=0.004deg trans=0.031cm
+[WARN] [1783691642.201554545] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0325  cnt=2736
+[INFO] [1783691642.402614487] [VoxelMap]: [LIO] rot=0.001deg trans=0.023cm
+[WARN] [1783691642.414774180] [laserMapping]: [L3_LIO_RES] res=0.0333  eff=2752
+[INFO] [1783691642.995169291] [VoxelMap]: [LIO] rot=0.050deg trans=0.493cm
+[WARN] [1783691643.203805291] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0329  cnt=2746
+[WARN] [1783691643.421332997] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2634
+[INFO] [1783691643.495843876] [VoxelMap]: [LIO] rot=0.019deg trans=0.107cm
+[INFO] [1783691643.998444351] [VoxelMap]: [LIO] rot=0.020deg trans=0.240cm
+[WARN] [1783691644.205811558] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0330  cnt=2762
+[WARN] [1783691644.411955389] [laserMapping]: [L3_LIO_RES] res=0.0338  eff=2752
+[INFO] [1783691644.500593662] [VoxelMap]: [LIO] rot=0.006deg trans=0.034cm
+[INFO] [1783691645.003500597] [VoxelMap]: [LIO] rot=0.004deg trans=0.041cm
+[WARN] [1783691645.292855657] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0322  cnt=2697
+[WARN] [1783691645.417282885] [laserMapping]: [L3_LIO_RES] res=0.0340  eff=2712
+[INFO] [1783691645.505188279] [VoxelMap]: [LIO] rot=0.003deg trans=0.039cm
+[INFO] [1783691646.005992186] [VoxelMap]: [LIO] rot=0.002deg trans=0.011cm
+[WARN] [1783691646.296372458] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=2811
+[WARN] [1783691646.420268621] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=2734
+[INFO] [1783691646.506365868] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[INFO] [1783691647.006803116] [VoxelMap]: [LIO] rot=0.000deg trans=0.007cm
+[WARN] [1783691647.432637588] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0322  cnt=2641
+[WARN] [1783691647.439239861] [laserMapping]: [L3_LIO_RES] res=0.0322  eff=2641
+[INFO] [1783691647.511198743] [VoxelMap]: [LIO] rot=0.036deg trans=0.462cm
+[INFO] [1783691648.013083242] [VoxelMap]: [LIO] rot=0.001deg trans=0.018cm
+[WARN] [1783691648.491355475] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0351  cnt=2772
+[WARN] [1783691648.510887337] [laserMapping]: [L3_LIO_RES] res=0.0352  eff=2774
+[INFO] [1783691648.599616574] [VoxelMap]: [LIO] rot=0.028deg trans=0.347cm
+[INFO] [1783691649.102974229] [VoxelMap]: [LIO] rot=0.001deg trans=0.033cm
+[WARN] [1783691649.492670595] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2694
+[WARN] [1783691649.510194435] [laserMapping]: [L3_LIO_RES] res=0.0334  eff=2692
+[INFO] [1783691649.697086242] [VoxelMap]: [LIO] rot=0.015deg trans=0.263cm
+[INFO] [1783691650.198288254] [VoxelMap]: [LIO] rot=0.009deg trans=0.027cm
+[WARN] [1783691650.495773278] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0338  cnt=2784
+[WARN] [1783691650.506450245] [laserMapping]: [L3_LIO_RES] res=0.0338  eff=2785
+[INFO] [1783691650.700448397] [VoxelMap]: [LIO] rot=0.000deg trans=0.006cm
+[INFO] [1783691651.202704272] [VoxelMap]: [LIO] rot=0.004deg trans=0.043cm
+[WARN] [1783691651.497831306] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2731
+[WARN] [1783691651.507404712] [laserMapping]: [L3_LIO_RES] res=0.0334  eff=2731
+[INFO] [1783691651.703375869] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[INFO] [1783691652.203739862] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[WARN] [1783691652.499840953] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0329  cnt=2794
+[WARN] [1783691652.518148785] [laserMapping]: [L3_LIO_RES] res=0.0330  eff=2792
+[INFO] [1783691652.705691126] [VoxelMap]: [LIO] rot=0.001deg trans=0.027cm
+[INFO] [1783691653.294463163] [VoxelMap]: [LIO] rot=0.011deg trans=0.475cm
+[WARN] [1783691653.502927745] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0316  cnt=2800
+[WARN] [1783691653.508510034] [laserMapping]: [L3_LIO_RES] res=0.0316  eff=2800
+[INFO] [1783691653.798110121] [VoxelMap]: [LIO] rot=0.009deg trans=0.049cm
+[INFO] [1783691654.300013647] [VoxelMap]: [LIO] rot=0.009deg trans=0.106cm
+[WARN] [1783691654.505027326] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0344  cnt=2685
+[WARN] [1783691654.607882564] [laserMapping]: [L3_LIO_RES] res=0.0342  eff=2755
+[INFO] [1783691654.801714856] [VoxelMap]: [LIO] rot=0.007deg trans=0.057cm
+[INFO] [1783691655.302091117] [VoxelMap]: [LIO] rot=0.003deg trans=0.029cm
+[WARN] [1783691655.589252506] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=2666
+[WARN] [1783691655.604850821] [laserMapping]: [L3_LIO_RES] res=0.0342  eff=2660
+[INFO] [1783691655.806955719] [VoxelMap]: [LIO] rot=0.003deg trans=0.011cm
+[INFO] [1783691656.308867390] [VoxelMap]: [LIO] rot=0.004deg trans=0.028cm
+[WARN] [1783691656.592637658] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0328  cnt=2696
+[WARN] [1783691656.715418957] [laserMapping]: [L3_LIO_RES] res=0.0326  eff=2734
+[INFO] [1783691656.892295088] [VoxelMap]: [LIO] rot=0.027deg trans=0.162cm
+[INFO] [1783691657.396770479] [VoxelMap]: [LIO] rot=0.014deg trans=0.233cm
+[WARN] [1783691657.595366171] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0315  cnt=2638
+[WARN] [1783691657.712443307] [laserMapping]: [L3_LIO_RES] res=0.0331  eff=2770
+[INFO] [1783691657.897134785] [VoxelMap]: [LIO] rot=0.001deg trans=0.013cm
+[INFO] [1783691658.400706011] [VoxelMap]: [LIO] rot=0.019deg trans=0.080cm
+[WARN] [1783691658.598118137] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0318  cnt=2728
+[WARN] [1783691658.819127625] [laserMapping]: [L3_LIO_RES] res=0.0341  eff=2767
+[INFO] [1783691658.902550273] [VoxelMap]: [LIO] rot=0.031deg trans=0.251cm
+[INFO] [1783691659.404493314] [VoxelMap]: [LIO] rot=0.001deg trans=0.005cm
+[WARN] [1783691659.598844082] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=2627
+[WARN] [1783691659.860339675] [laserMapping]: [L3_LIO_RES] res=0.0333  eff=2630
+[INFO] [1783691659.941958879] [VoxelMap]: [LIO] rot=0.033deg trans=0.085cm
+[INFO] [1783691660.495188317] [VoxelMap]: [LIO] rot=0.026deg trans=0.189cm
+[WARN] [1783691660.599447815] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0339  cnt=2548
+[WARN] [1783691660.883851851] [laserMapping]: [L3_LIO_RES] res=0.0255  eff=896
+[INFO] [1783691661.014512762] [VoxelMap]: [LIO] rot=0.075deg trans=0.341cm
+[INFO] [1783691661.597160332] [VoxelMap]: [LIO] rot=0.051deg trans=0.178cm
+[WARN] [1783691661.600983800] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0338  cnt=2747
+[WARN] [1783691661.903243264] [laserMapping]: [L3_LIO_RES] res=0.0330  eff=2697
+[INFO] [1783691662.099931061] [VoxelMap]: [LIO] rot=0.004deg trans=0.044cm
+[WARN] [1783691662.603785085] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=2597
+[INFO] [1783691662.604476384] [VoxelMap]: [LIO] rot=0.013deg trans=0.216cm
+[WARN] [1783691662.920992421] [laserMapping]: [L3_LIO_RES] res=0.0309  eff=2489
+[INFO] [1783691663.105315664] [VoxelMap]: [LIO] rot=0.001deg trans=0.016cm
+[WARN] [1783691663.695788675] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0343  cnt=2731
+[INFO] [1783691663.696635622] [VoxelMap]: [LIO] rot=0.035deg trans=0.434cm
+[WARN] [1783691664.012620877] [laserMapping]: [L3_LIO_RES] res=0.0342  eff=2772
+[INFO] [1783691664.200634767] [VoxelMap]: [LIO] rot=0.011deg trans=0.091cm
+[WARN] [1783691664.699099670] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0344  cnt=2647
+[INFO] [1783691664.703573983] [VoxelMap]: [LIO] rot=0.001deg trans=0.024cm
+[WARN] [1783691665.011419968] [laserMapping]: [L3_LIO_RES] res=0.0332  eff=2644
+[INFO] [1783691665.206252593] [VoxelMap]: [LIO] rot=0.002deg trans=0.041cm
+[WARN] [1783691665.701828854] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0332  cnt=2344
+[INFO] [1783691665.796636027] [VoxelMap]: [LIO] rot=0.053deg trans=0.401cm
+[WARN] [1783691666.008708240] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2467
+[INFO] [1783691666.310292974] [VoxelMap]: [LIO] rot=0.019deg trans=0.214cm
+[WARN] [1783691666.702836165] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0313  cnt=2188
+[INFO] [1783691666.887846109] [VoxelMap]: [LIO] rot=0.037deg trans=0.465cm
+[WARN] [1783691667.111010990] [laserMapping]: [L3_LIO_RES] res=0.0315  eff=2313
+[INFO] [1783691667.391184702] [VoxelMap]: [LIO] rot=0.032deg trans=0.317cm
+[WARN] [1783691667.790679769] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0337  cnt=2164
+[INFO] [1783691667.894196729] [VoxelMap]: [LIO] rot=0.026deg trans=0.209cm
+[WARN] [1783691668.210940886] [laserMapping]: [L3_LIO_RES] res=0.0360  eff=2008
+[INFO] [1783691668.394932463] [VoxelMap]: [LIO] rot=0.019deg trans=0.058cm
+[WARN] [1783691668.792530077] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0339  cnt=2092
+[INFO] [1783691668.896060759] [VoxelMap]: [LIO] rot=0.035deg trans=0.183cm
+[WARN] [1783691669.210887011] [laserMapping]: [L3_LIO_RES] res=0.0328  eff=2332
+[INFO] [1783691669.397199561] [VoxelMap]: [LIO] rot=0.058deg trans=0.240cm
+[WARN] [1783691669.794071165] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0299  cnt=2573
+[INFO] [1783691669.900763800] [VoxelMap]: [LIO] rot=0.175deg trans=0.228cm
+[WARN] [1783691670.219968225] [laserMapping]: [L3_LIO_RES] res=0.0317  eff=3223
+[INFO] [1783691670.401313844] [VoxelMap]: [LIO] rot=0.115deg trans=0.182cm
+[WARN] [1783691670.799323519] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0290  cnt=3482
+[INFO] [1783691670.903486580] [VoxelMap]: [LIO] rot=0.013deg trans=0.092cm
+[WARN] [1783691671.218561548] [laserMapping]: [L3_LIO_RES] res=0.0294  eff=3398
+[INFO] [1783691671.403941648] [VoxelMap]: [LIO] rot=0.024deg trans=0.055cm
+[WARN] [1783691671.803623752] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0395  cnt=3811
+[INFO] [1783691671.906343980] [VoxelMap]: [LIO] rot=0.025deg trans=0.044cm
+[WARN] [1783691672.216191854] [laserMapping]: [L3_LIO_RES] res=0.0310  eff=3343
+[INFO] [1783691672.408067425] [VoxelMap]: [LIO] rot=0.019deg trans=0.021cm
+[WARN] [1783691672.806309575] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0294  cnt=3176
+[INFO] [1783691672.995150519] [VoxelMap]: [LIO] rot=0.080deg trans=0.131cm
+[WARN] [1783691673.214591386] [laserMapping]: [L3_LIO_RES] res=0.0295  eff=3176
+[INFO] [1783691673.498620389] [VoxelMap]: [LIO] rot=0.030deg trans=0.072cm
+[WARN] [1783691673.809286470] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0290  cnt=3587
+[INFO] [1783691674.000868299] [VoxelMap]: [LIO] rot=0.065deg trans=0.116cm
+[WARN] [1783691674.216161716] [laserMapping]: [L3_LIO_RES] res=0.0288  eff=3457
+[INFO] [1783691674.504692325] [VoxelMap]: [LIO] rot=0.014deg trans=0.036cm
+[WARN] [1783691674.809951722] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0283  cnt=3403
+[INFO] [1783691675.006817308] [VoxelMap]: [LIO] rot=0.016deg trans=0.036cm
+[WARN] [1783691675.314144567] [laserMapping]: [L3_LIO_RES] res=0.0296  eff=3512
+[INFO] [1783691675.507185444] [VoxelMap]: [LIO] rot=0.002deg trans=0.044cm
+[WARN] [1783691675.811965756] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0290  cnt=3435
+[INFO] [1783691676.009395233] [VoxelMap]: [LIO] rot=0.029deg trans=0.037cm
+[WARN] [1783691676.312551101] [laserMapping]: [L3_LIO_RES] res=0.0318  eff=3146
+[INFO] [1783691676.509981892] [VoxelMap]: [LIO] rot=0.013deg trans=0.031cm
+[WARN] [1783691676.894741844] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0372  cnt=2936
+[INFO] [1783691677.010680085] [VoxelMap]: [LIO] rot=0.005deg trans=0.052cm
+[WARN] [1783691677.310631317] [laserMapping]: [L3_LIO_RES] res=0.0285  eff=2556
+[INFO] [1783691677.598451422] [VoxelMap]: [LIO] rot=0.092deg trans=0.523cm
+[WARN] [1783691677.895386163] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=1851
+[INFO] [1783691678.100055451] [VoxelMap]: [LIO] rot=0.009deg trans=0.102cm
+[WARN] [1783691678.403388923] [laserMapping]: [L3_LIO_RES] res=0.0326  eff=1507
+[INFO] [1783691678.602206377] [VoxelMap]: [LIO] rot=0.054deg trans=0.164cm
+[WARN] [1783691678.989898074] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0348  cnt=1210
+[INFO] [1783691679.102937178] [VoxelMap]: [LIO] rot=0.020deg trans=0.049cm
+[WARN] [1783691679.402479245] [laserMapping]: [L3_LIO_RES] res=0.0312  eff=1220
+[INFO] [1783691679.604488492] [VoxelMap]: [LIO] rot=0.006deg trans=0.052cm
+[WARN] [1783691679.992142272] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0335  cnt=1404
+[INFO] [1783691680.192496225] [VoxelMap]: [LIO] rot=0.169deg trans=0.330cm
+[WARN] [1783691680.406142783] [laserMapping]: [L3_LIO_RES] res=0.0305  eff=1461
+[INFO] [1783691680.693882356] [VoxelMap]: [LIO] rot=0.017deg trans=0.056cm
+[WARN] [1783691680.993348713] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=1977
+[INFO] [1783691681.196378706] [VoxelMap]: [LIO] rot=0.013deg trans=0.042cm
+[WARN] [1783691681.407042446] [laserMapping]: [L3_LIO_RES] res=0.0310  eff=2071
+[INFO] [1783691681.697608434] [VoxelMap]: [LIO] rot=0.014deg trans=0.033cm
+[WARN] [1783691681.994729142] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0273  cnt=2247
+[INFO] [1783691682.199918418] [VoxelMap]: [LIO] rot=0.008deg trans=0.065cm
+[WARN] [1783691682.504622859] [laserMapping]: [L3_LIO_RES] res=0.0276  eff=2379
+[INFO] [1783691682.702958120] [VoxelMap]: [LIO] rot=0.013deg trans=0.034cm
+[WARN] [1783691682.997410064] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0283  cnt=2675
+[INFO] [1783691683.204197586] [VoxelMap]: [LIO] rot=0.016deg trans=0.068cm
+[WARN] [1783691683.517066161] [laserMapping]: [L3_LIO_RES] res=0.0286  eff=3346
+[INFO] [1783691683.709486325] [VoxelMap]: [LIO] rot=0.054deg trans=0.205cm
+[WARN] [1783691684.000634333] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0296  cnt=3685
+[INFO] [1783691684.212053518] [VoxelMap]: [LIO] rot=0.013deg trans=0.022cm
+[WARN] [1783691684.512248211] [laserMapping]: [L3_LIO_RES] res=0.0290  eff=3698
+[INFO] [1783691684.713074035] [VoxelMap]: [LIO] rot=0.005deg trans=0.025cm
+[WARN] [1783691685.002186278] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0287  cnt=3792
+[INFO] [1783691685.217132855] [VoxelMap]: [LIO] rot=0.010deg trans=0.014cm
+[WARN] [1783691685.521208815] [laserMapping]: [L3_LIO_RES] res=0.0279  eff=3851
+[INFO] [1783691685.798495229] [VoxelMap]: [LIO] rot=0.114deg trans=0.238cm
+[WARN] [1783691686.007704937] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0284  cnt=3723
+[INFO] [1783691686.298820903] [VoxelMap]: [LIO] rot=0.268deg trans=0.503cm
+[WARN] [1783691686.522435776] [laserMapping]: [L3_LIO_RES] res=0.0287  eff=3855
+[INFO] [1783691686.801358584] [VoxelMap]: [LIO] rot=0.004deg trans=0.028cm
+[WARN] [1783691687.007809287] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0278  cnt=3826
+[INFO] [1783691687.302578777] [VoxelMap]: [LIO] rot=0.047deg trans=0.241cm
+[WARN] [1783691687.619633367] [laserMapping]: [L3_LIO_RES] res=0.0291  eff=3969
+[INFO] [1783691687.803544245] [VoxelMap]: [LIO] rot=0.012deg trans=0.039cm
+[WARN] [1783691688.009263360] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0286  cnt=3901
+[INFO] [1783691688.304945930] [VoxelMap]: [LIO] rot=0.004deg trans=0.014cm
+[WARN] [1783691688.626999010] [laserMapping]: [L3_LIO_RES] res=0.0285  eff=4195
+[INFO] [1783691688.807451968] [VoxelMap]: [LIO] rot=0.002deg trans=0.012cm
+[WARN] [1783691689.012870580] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0299  cnt=3976
+[INFO] [1783691689.312206226] [VoxelMap]: [LIO] rot=0.003deg trans=0.031cm
+[WARN] [1783691689.617608538] [laserMapping]: [L3_LIO_RES] res=0.0299  eff=4002
+[INFO] [1783691689.816936611] [VoxelMap]: [LIO] rot=0.042deg trans=0.077cm
+[WARN] [1783691690.094684765] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0322  cnt=3629
+[INFO] [1783691690.321952342] [VoxelMap]: [LIO] rot=0.201deg trans=0.170cm
+[WARN] [1783691690.714106517] [laserMapping]: [L3_LIO_RES] res=0.0300  eff=3362
+[INFO] [1783691690.899931856] [VoxelMap]: [LIO] rot=0.147deg trans=0.287cm
+[WARN] [1783691691.096663551] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0319  cnt=3397
+[INFO] [1783691691.403111114] [VoxelMap]: [LIO] rot=0.062deg trans=0.125cm
+[WARN] [1783691691.713286546] [laserMapping]: [L3_LIO_RES] res=0.0300  eff=3386
+[INFO] [1783691691.906647477] [VoxelMap]: [LIO] rot=0.014deg trans=0.120cm
+[WARN] [1783691692.098016022] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0294  cnt=3425
+[INFO] [1783691692.409863535] [VoxelMap]: [LIO] rot=0.010deg trans=0.020cm
+[WARN] [1783691692.713075221] [laserMapping]: [L3_LIO_RES] res=0.0305  eff=3258
+[INFO] [1783691692.910972528] [VoxelMap]: [LIO] rot=0.011deg trans=0.040cm
+[WARN] [1783691693.103105546] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0317  cnt=3517
+[INFO] [1783691693.498550523] [VoxelMap]: [LIO] rot=0.056deg trans=0.188cm
+[WARN] [1783691693.822066029] [laserMapping]: [L3_LIO_RES] res=0.0302  eff=3544
+[INFO] [1783691693.999189107] [VoxelMap]: [LIO] rot=0.256deg trans=0.451cm
+[WARN] [1783691694.107642707] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0312  cnt=3900
+[INFO] [1783691694.502263959] [VoxelMap]: [LIO] rot=0.199deg trans=0.225cm
+[WARN] [1783691694.832000300] [laserMapping]: [L3_LIO_RES] res=0.0324  eff=5236
+[INFO] [1783691695.008139582] [VoxelMap]: [LIO] rot=0.193deg trans=0.492cm
+[WARN] [1783691695.110262460] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0366  cnt=5765
+[INFO] [1783691695.515016695] [VoxelMap]: [LIO] rot=0.023deg trans=0.075cm
+[WARN] [1783691695.831647802] [laserMapping]: [L3_LIO_RES] res=0.0318  eff=6618
+[INFO] [1783691696.019504609] [VoxelMap]: [LIO] rot=0.021deg trans=0.107cm
+[WARN] [1783691696.116207536] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0318  cnt=7275
+[INFO] [1783691696.519995883] [VoxelMap]: [LIO] rot=0.066deg trans=0.115cm
+[WARN] [1783691696.846763818] [laserMapping]: [L3_LIO_RES] res=0.0332  eff=7452
+[INFO] [1783691697.023331016] [VoxelMap]: [LIO] rot=0.010deg trans=0.058cm
+[WARN] [1783691697.119503797] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0310  cnt=7016
+[INFO] [1783691697.526543550] [VoxelMap]: [LIO] rot=0.001deg trans=0.014cm
+[WARN] [1783691697.830101581] [laserMapping]: [L3_LIO_RES] res=0.0311  eff=6130
+[INFO] [1783691698.109307794] [VoxelMap]: [LIO] rot=0.047deg trans=0.649cm
+[WARN] [1783691698.124977231] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0306  cnt=5807
+[INFO] [1783691698.610108008] [VoxelMap]: [LIO] rot=0.069deg trans=0.149cm
+[WARN] [1783691698.833197044] [laserMapping]: [L3_LIO_RES] res=0.0301  eff=5739
+[INFO] [1783691699.113908408] [VoxelMap]: [LIO] rot=0.040deg trans=0.363cm
+[WARN] [1783691699.125857224] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0301  cnt=5815
+[INFO] [1783691699.618289370] [VoxelMap]: [LIO] rot=0.003deg trans=0.011cm
+[WARN] [1783691699.924389005] [laserMapping]: [L3_LIO_RES] res=0.0303  eff=5546
+[INFO] [1783691700.122428416] [VoxelMap]: [LIO] rot=0.032deg trans=0.173cm
+[WARN] [1783691700.126871941] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0300  cnt=5430
+[INFO] [1783691700.699160250] [VoxelMap]: [LIO] rot=0.211deg trans=0.852cm
+[WARN] [1783691700.922507236] [laserMapping]: [L3_LIO_RES] res=0.0308  eff=4838
+[WARN] [1783691701.193505649] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0316  cnt=4614
+[INFO] [1783691701.200094717] [VoxelMap]: [LIO] rot=0.021deg trans=0.130cm
+[INFO] [1783691701.701482869] [VoxelMap]: [LIO] rot=0.068deg trans=0.181cm
+[WARN] [1783691701.929883752] [laserMapping]: [L3_LIO_RES] res=0.0317  eff=4376
+[WARN] [1783691702.201708202] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=4295
+[INFO] [1783691702.202896382] [VoxelMap]: [LIO] rot=0.096deg trans=0.160cm
+[INFO] [1783691702.703705436] [VoxelMap]: [LIO] rot=0.091deg trans=0.439cm
+[WARN] [1783691702.923396506] [laserMapping]: [L3_LIO_RES] res=0.0315  eff=5440
+[WARN] [1783691703.206878888] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0297  cnt=6161
+[INFO] [1783691703.207888602] [VoxelMap]: [LIO] rot=0.078deg trans=0.232cm
+[INFO] [1783691703.709960342] [VoxelMap]: [LIO] rot=0.065deg trans=0.178cm
+[WARN] [1783691703.938830844] [laserMapping]: [L3_LIO_RES] res=0.0291  eff=7547
+[WARN] [1783691704.211866339] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0437  cnt=7171
+[INFO] [1783691704.213168960] [VoxelMap]: [LIO] rot=0.337deg trans=0.568cm
+[INFO] [1783691704.714643041] [VoxelMap]: [LIO] rot=0.011deg trans=0.102cm
+[WARN] [1783691704.943131128] [laserMapping]: [L3_LIO_RES] res=0.0291  eff=8227
+[WARN] [1783691705.218796169] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0303  cnt=8007
+[INFO] [1783691705.221186321] [VoxelMap]: [LIO] rot=0.020deg trans=0.184cm
+[INFO] [1783691705.724433190] [VoxelMap]: [LIO] rot=0.049deg trans=0.174cm
+[WARN] [1783691705.936227890] [laserMapping]: [L3_LIO_RES] res=0.0274  eff=8730
+[WARN] [1783691706.224137232] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=8699
+[INFO] [1783691706.225106344] [VoxelMap]: [LIO] rot=0.184deg trans=0.565cm
+[INFO] [1783691706.732231372] [VoxelMap]: [LIO] rot=0.003deg trans=0.031cm
+[WARN] [1783691706.945752469] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=8902
+[WARN] [1783691707.228939278] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0278  cnt=8799
+[INFO] [1783691707.237770931] [VoxelMap]: [LIO] rot=0.002deg trans=0.045cm
+[INFO] [1783691707.739164828] [VoxelMap]: [LIO] rot=0.004deg trans=0.027cm
+[WARN] [1783691707.944782700] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=8465
+[WARN] [1783691708.232084209] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0285  cnt=8498
+[INFO] [1783691708.250891522] [VoxelMap]: [LIO] rot=0.001deg trans=0.010cm
+[INFO] [1783691708.804271897] [VoxelMap]: [LIO] rot=0.140deg trans=0.569cm
+[WARN] [1783691708.946857166] [laserMapping]: [L3_LIO_RES] res=0.0267  eff=8468
+[WARN] [1783691709.238078351] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0267  cnt=8665
+[INFO] [1783691709.306348436] [VoxelMap]: [LIO] rot=0.113deg trans=0.915cm
+[INFO] [1783691709.809861643] [VoxelMap]: [LIO] rot=0.036deg trans=0.182cm
+[WARN] [1783691709.940475272] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=8321
+[WARN] [1783691710.301584437] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0275  cnt=8197
+[INFO] [1783691710.313268471] [VoxelMap]: [LIO] rot=0.013deg trans=0.090cm
+[INFO] [1783691710.817495148] [VoxelMap]: [LIO] rot=0.018deg trans=0.077cm
+[WARN] [1783691710.939066971] [laserMapping]: [L3_LIO_RES] res=0.0274  eff=7787
+[WARN] [1783691711.312664669] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0265  cnt=7488
+[INFO] [1783691711.322566730] [VoxelMap]: [LIO] rot=0.023deg trans=0.266cm
+[INFO] [1783691711.825372358] [VoxelMap]: [LIO] rot=0.012deg trans=0.075cm
+[WARN] [1783691712.033129558] [laserMapping]: [L3_LIO_RES] res=0.0265  eff=7364
+[WARN] [1783691712.318574623] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0276  cnt=7524
+[INFO] [1783691712.325660993] [VoxelMap]: [LIO] rot=0.007deg trans=0.039cm
+[INFO] [1783691712.828463371] [VoxelMap]: [LIO] rot=0.004deg trans=0.034cm
+[WARN] [1783691713.049271860] [laserMapping]: [L3_LIO_RES] res=0.0272  eff=7325
+[WARN] [1783691713.318669517] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0304  cnt=6935
+[INFO] [1783691713.329989751] [VoxelMap]: [LIO] rot=0.002deg trans=0.029cm
+[INFO] [1783691713.902012064] [VoxelMap]: [LIO] rot=0.118deg trans=1.201cm
+[WARN] [1783691714.035804437] [laserMapping]: [L3_LIO_RES] res=0.0313  eff=5821
+[WARN] [1783691714.321527528] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0323  cnt=5465
+[INFO] [1783691714.407276350] [VoxelMap]: [LIO] rot=0.048deg trans=0.135cm
+[INFO] [1783691714.911378949] [VoxelMap]: [LIO] rot=0.004deg trans=0.023cm
+[WARN] [1783691715.121078798] [laserMapping]: [L3_LIO_RES] res=0.0312  eff=4669
+[WARN] [1783691715.401093210] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=5227
+[INFO] [1783691715.415198402] [VoxelMap]: [LIO] rot=0.009deg trans=0.021cm
+[INFO] [1783691716.003080309] [VoxelMap]: [LIO] rot=0.041deg trans=0.406cm
+[WARN] [1783691716.121698847] [laserMapping]: [L3_LIO_RES] res=0.0332  eff=5668
+[WARN] [1783691716.407082559] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0319  cnt=5606
+[INFO] [1783691716.505617682] [VoxelMap]: [LIO] rot=0.020deg trans=0.098cm
+[INFO] [1783691717.011653538] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[WARN] [1783691717.129745223] [laserMapping]: [L3_LIO_RES] res=0.0317  eff=5627
+[WARN] [1783691717.409372668] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0314  cnt=5900
+[INFO] [1783691717.513496871] [VoxelMap]: [LIO] rot=0.002deg trans=0.052cm
+[INFO] [1783691718.019193252] [VoxelMap]: [LIO] rot=0.001deg trans=0.012cm
+[WARN] [1783691718.130171636] [laserMapping]: [L3_LIO_RES] res=0.0323  eff=6383
+[WARN] [1783691718.414674069] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0317  cnt=6441
+[INFO] [1783691718.520582540] [VoxelMap]: [LIO] rot=0.001deg trans=0.014cm
+[INFO] [1783691719.021683177] [VoxelMap]: [LIO] rot=0.000deg trans=0.010cm
+[WARN] [1783691719.129549244] [laserMapping]: [L3_LIO_RES] res=0.0311  eff=6958
+[WARN] [1783691719.417371129] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0314  cnt=7034
+[INFO] [1783691719.525448743] [VoxelMap]: [LIO] rot=0.000deg trans=0.011cm
+[INFO] [1783691720.026484721] [VoxelMap]: [LIO] rot=0.002deg trans=0.017cm
+[WARN] [1783691720.133104391] [laserMapping]: [L3_LIO_RES] res=0.0312  eff=7116
+[WARN] [1783691720.420003845] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0322  cnt=7198
+[INFO] [1783691720.527102403] [VoxelMap]: [LIO] rot=0.000deg trans=0.007cm
+[INFO] [1783691721.027155659] [VoxelMap]: [LIO] rot=0.001deg trans=0.002cm
+[WARN] [1783691721.137481770] [laserMapping]: [L3_LIO_RES] res=0.0311  eff=7146
+[WARN] [1783691721.420853326] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0309  cnt=7203
+[INFO] [1783691721.528840643] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[INFO] [1783691722.029044095] [VoxelMap]: [LIO] rot=0.001deg trans=0.018cm
+[WARN] [1783691722.236170894] [laserMapping]: [L3_LIO_RES] res=0.0306  eff=7147
+[WARN] [1783691722.421665393] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0307  cnt=7039
+[INFO] [1783691722.533024298] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[INFO] [1783691723.037104760] [VoxelMap]: [LIO] rot=0.001deg trans=0.033cm
+[WARN] [1783691723.238337559] [laserMapping]: [L3_LIO_RES] res=0.0314  eff=7188
+[WARN] [1783691723.423203397] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0304  cnt=6665
+[INFO] [1783691723.607587556] [VoxelMap]: [LIO] rot=0.023deg trans=0.285cm
+[INFO] [1783691724.110200804] [VoxelMap]: [LIO] rot=0.031deg trans=0.455cm
+[WARN] [1783691724.339957604] [laserMapping]: [L3_LIO_RES] res=0.0301  eff=7245
+[WARN] [1783691724.426245877] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0314  cnt=7510
+[INFO] [1783691724.613548188] [VoxelMap]: [LIO] rot=0.001deg trans=0.022cm
+[INFO] [1783691725.117801074] [VoxelMap]: [LIO] rot=0.004deg trans=0.012cm
+[WARN] [1783691725.358632868] [laserMapping]: [L3_LIO_RES] res=0.0309  eff=7789
+[WARN] [1783691725.496758509] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0309  cnt=7202
+[INFO] [1783691725.622752662] [VoxelMap]: [LIO] rot=0.003deg trans=0.038cm
+[INFO] [1783691726.123112484] [VoxelMap]: [LIO] rot=0.000deg trans=0.002cm
+[WARN] [1783691726.433020271] [laserMapping]: [L3_LIO_RES] res=0.0307  eff=7362
+[WARN] [1783691726.500262091] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0307  cnt=7336
+[INFO] [1783691726.627685386] [VoxelMap]: [LIO] rot=0.000deg trans=0.014cm
+[INFO] [1783691727.130721865] [VoxelMap]: [LIO] rot=0.001deg trans=0.008cm
+[WARN] [1783691727.436487141] [laserMapping]: [L3_LIO_RES] res=0.0310  eff=7293
+[WARN] [1783691727.508694740] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0308  cnt=7343
+[INFO] [1783691727.713199725] [VoxelMap]: [LIO] rot=0.021deg trans=0.201cm
+[INFO] [1783691728.215883860] [VoxelMap]: [LIO] rot=0.002deg trans=0.036cm
+[WARN] [1783691728.513045692] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0295  cnt=7081
+[WARN] [1783691728.538229393] [laserMapping]: [L3_LIO_RES] res=0.0295  eff=7080
+[INFO] [1783691728.721163901] [VoxelMap]: [LIO] rot=0.001deg trans=0.007cm
+[INFO] [1783691729.306601794] [VoxelMap]: [LIO] rot=0.006deg trans=0.259cm
+[WARN] [1783691729.516766989] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0307  cnt=7257
+[WARN] [1783691729.558932682] [laserMapping]: [L3_LIO_RES] res=0.0306  eff=7263
+[INFO] [1783691729.806679555] [VoxelMap]: [LIO] rot=0.002deg trans=0.051cm
+[INFO] [1783691730.308000549] [VoxelMap]: [LIO] rot=0.007deg trans=0.240cm
+[WARN] [1783691730.519533605] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0302  cnt=7216
+[WARN] [1783691730.638310438] [laserMapping]: [L3_LIO_RES] res=0.0312  eff=7303
+[INFO] [1783691730.808484223] [VoxelMap]: [LIO] rot=0.010deg trans=0.325cm
+[INFO] [1783691731.315063592] [VoxelMap]: [LIO] rot=0.003deg trans=0.112cm
+[WARN] [1783691731.524056148] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0302  cnt=7502
+[WARN] [1783691731.635766932] [laserMapping]: [L3_LIO_RES] res=0.0301  eff=7443
+[INFO] [1783691731.815880739] [VoxelMap]: [LIO] rot=0.002deg trans=0.032cm
+[INFO] [1783691732.320420054] [VoxelMap]: [LIO] rot=0.002deg trans=0.023cm
+[WARN] [1783691732.529021909] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0300  cnt=7302
+[WARN] [1783691732.732204457] [laserMapping]: [L3_LIO_RES] res=0.0296  eff=7412
+[INFO] [1783691732.820845314] [VoxelMap]: [LIO] rot=0.001deg trans=0.045cm
+[INFO] [1783691733.322304973] [VoxelMap]: [LIO] rot=0.001deg trans=0.047cm
+[WARN] [1783691733.529868809] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0306  cnt=7379
+[WARN] [1783691733.736207737] [laserMapping]: [L3_LIO_RES] res=0.0297  eff=7366
+[INFO] [1783691733.824120994] [VoxelMap]: [LIO] rot=0.001deg trans=0.016cm
+[INFO] [1783691734.326542979] [VoxelMap]: [LIO] rot=0.001deg trans=0.019cm
+[WARN] [1783691734.606449609] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0300  cnt=7196
+[WARN] [1783691734.748234629] [laserMapping]: [L3_LIO_RES] res=0.0305  eff=7265
+[INFO] [1783691734.828970800] [VoxelMap]: [LIO] rot=0.001deg trans=0.014cm
+[INFO] [1783691735.331985691] [VoxelMap]: [LIO] rot=0.001deg trans=0.019cm
+[WARN] [1783691735.611361409] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0307  cnt=7236
+[WARN] [1783691735.742244680] [laserMapping]: [L3_LIO_RES] res=0.0299  eff=7274
+[INFO] [1783691735.832335354] [VoxelMap]: [LIO] rot=0.001deg trans=0.000cm
+[INFO] [1783691736.404520416] [VoxelMap]: [LIO] rot=0.014deg trans=0.313cm
+[WARN] [1783691736.618973329] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0292  cnt=7408
+[WARN] [1783691736.747034422] [laserMapping]: [L3_LIO_RES] res=0.0304  eff=7341
+[INFO] [1783691736.913044548] [VoxelMap]: [LIO] rot=0.006deg trans=0.146cm
+[INFO] [1783691737.417763214] [VoxelMap]: [LIO] rot=0.004deg trans=0.112cm
+[WARN] [1783691737.621164454] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0297  cnt=7256
+[WARN] [1783691737.750235641] [laserMapping]: [L3_LIO_RES] res=0.0306  eff=7329
+[INFO] [1783691737.923724565] [VoxelMap]: [LIO] rot=0.000deg trans=0.010cm
+[INFO] [1783691738.425128248] [VoxelMap]: [LIO] rot=0.000deg trans=0.013cm
+[WARN] [1783691738.625064822] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0305  cnt=7189
+[WARN] [1783691738.754472542] [laserMapping]: [L3_LIO_RES] res=0.0302  eff=7387
+[INFO] [1783691738.930896371] [VoxelMap]: [LIO] rot=0.000deg trans=0.000cm
+[INFO] [1783691739.434664910] [VoxelMap]: [LIO] rot=0.000deg trans=0.000cm
+[WARN] [1783691739.626751070] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0301  cnt=7342
+[WARN] [1783691739.737677414] [laserMapping]: [L3_LIO_RES] res=0.0301  eff=7406
+[INFO] [1783691739.937068125] [VoxelMap]: [LIO] rot=0.001deg trans=0.010cm
+[INFO] [1783691740.438803868] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[WARN] [1783691740.701732072] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0301  cnt=7244
+[WARN] [1783691740.746198941] [laserMapping]: [L3_LIO_RES] res=0.0299  eff=7247
+[INFO] [1783691741.001976841] [VoxelMap]: [LIO] rot=0.020deg trans=0.126cm
+[INFO] [1783691741.510403277] [VoxelMap]: [LIO] rot=0.006deg trans=0.031cm
+[WARN] [1783691741.705654179] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0303  cnt=7425
+[WARN] [1783691741.746243422] [laserMapping]: [L3_LIO_RES] res=0.0299  eff=7426
+[INFO] [1783691742.011733749] [VoxelMap]: [LIO] rot=0.008deg trans=0.100cm
+[INFO] [1783691742.516740001] [VoxelMap]: [LIO] rot=0.005deg trans=0.024cm
+[WARN] [1783691742.713322512] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0297  cnt=7412
+[WARN] [1783691742.753411148] [laserMapping]: [L3_LIO_RES] res=0.0297  eff=7409
+[INFO] [1783691743.024172734] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[INFO] [1783691743.533383779] [VoxelMap]: [LIO] rot=0.003deg trans=0.034cm
+[WARN] [1783691743.717389855] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0297  cnt=7337
+[WARN] [1783691743.752497640] [laserMapping]: [L3_LIO_RES] res=0.0297  eff=7336
+[INFO] [1783691744.034390097] [VoxelMap]: [LIO] rot=0.000deg trans=0.011cm
+[INFO] [1783691744.602108387] [VoxelMap]: [LIO] rot=0.013deg trans=0.228cm
+[WARN] [1783691744.720872786] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0306  cnt=7324
+[WARN] [1783691744.739805580] [laserMapping]: [L3_LIO_RES] res=0.0306  eff=7326
+[INFO] [1783691745.102958002] [VoxelMap]: [LIO] rot=0.013deg trans=0.243cm
+[INFO] [1783691745.606232636] [VoxelMap]: [LIO] rot=0.018deg trans=0.222cm
+[WARN] [1783691745.721530702] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0301  cnt=7370
+[WARN] [1783691745.747502464] [laserMapping]: [L3_LIO_RES] res=0.0301  eff=7370
+[INFO] [1783691746.116330894] [VoxelMap]: [LIO] rot=0.006deg trans=0.038cm
+[INFO] [1783691746.617671752] [VoxelMap]: [LIO] rot=0.001deg trans=0.022cm
+[WARN] [1783691746.722900447] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0308  cnt=7391
+[WARN] [1783691746.748444252] [laserMapping]: [L3_LIO_RES] res=0.0308  eff=7391
+[INFO] [1783691747.122543992] [VoxelMap]: [LIO] rot=0.002deg trans=0.027cm
+[INFO] [1783691747.627380640] [VoxelMap]: [LIO] rot=0.005deg trans=0.027cm
+[WARN] [1783691747.729931236] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0303  cnt=7557
+[WARN] [1783691747.756621692] [laserMapping]: [L3_LIO_RES] res=0.0303  eff=7557
+[INFO] [1783691748.127676923] [VoxelMap]: [LIO] rot=0.000deg trans=0.006cm
+[INFO] [1783691748.629498416] [VoxelMap]: [LIO] rot=0.000deg trans=0.012cm
+[WARN] [1783691748.730248592] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0310  cnt=7193
+[WARN] [1783691748.855628709] [laserMapping]: [L3_LIO_RES] res=0.0309  eff=7239
+[INFO] [1783691749.202191190] [VoxelMap]: [LIO] rot=0.013deg trans=0.252cm
+[INFO] [1783691749.702740806] [VoxelMap]: [LIO] rot=0.016deg trans=0.236cm
+[WARN] [1783691749.798817427] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0304  cnt=6476
+[WARN] [1783691749.839882509] [laserMapping]: [L3_LIO_RES] res=0.0302  eff=6482
+[INFO] [1783691750.211179351] [VoxelMap]: [LIO] rot=0.006deg trans=0.062cm
+[INFO] [1783691750.716567032] [VoxelMap]: [LIO] rot=0.002deg trans=0.079cm
+[WARN] [1783691750.815483380] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0310  cnt=6302
+[WARN] [1783691750.861328758] [laserMapping]: [L3_LIO_RES] res=0.0308  eff=6304
+[INFO] [1783691751.218557566] [VoxelMap]: [LIO] rot=0.002deg trans=0.016cm
+[INFO] [1783691751.724018671] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[WARN] [1783691751.818461391] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0306  cnt=6080
+[WARN] [1783691751.939928285] [laserMapping]: [L3_LIO_RES] res=0.0316  eff=6118
+[INFO] [1783691752.230561986] [VoxelMap]: [LIO] rot=0.002deg trans=0.007cm
+[INFO] [1783691752.798797553] [VoxelMap]: [LIO] rot=0.268deg trans=0.573cm
+[WARN] [1783691752.819019377] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0296  cnt=5047
+[WARN] [1783691753.028395608] [laserMapping]: [L3_LIO_RES] res=0.0302  eff=5476
+[INFO] [1783691753.307571217] [VoxelMap]: [LIO] rot=0.200deg trans=0.188cm
+[INFO] [1783691753.810280253] [VoxelMap]: [LIO] rot=0.049deg trans=0.256cm
+[WARN] [1783691753.823866107] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0284  cnt=6883
+[WARN] [1783691754.041556572] [laserMapping]: [L3_LIO_RES] res=0.0255  eff=7002
+[INFO] [1783691754.314000859] [VoxelMap]: [LIO] rot=0.018deg trans=0.069cm
+[INFO] [1783691754.821033384] [VoxelMap]: [LIO] rot=0.030deg trans=0.288cm
+[WARN] [1783691754.826841704] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0251  cnt=6980
+[WARN] [1783691755.043732570] [laserMapping]: [L3_LIO_RES] res=0.0252  eff=7532
+[INFO] [1783691755.327919144] [VoxelMap]: [LIO] rot=0.012deg trans=0.118cm
+[WARN] [1783691755.830657148] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0256  cnt=8337
+[INFO] [1783691755.831765885] [VoxelMap]: [LIO] rot=0.008deg trans=0.110cm
+[WARN] [1783691756.047413955] [laserMapping]: [L3_LIO_RES] res=0.0246  eff=8800
+[INFO] [1783691756.417714427] [VoxelMap]: [LIO] rot=0.179deg trans=0.381cm
+[WARN] [1783691756.832449179] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0240  cnt=8907
+[INFO] [1783691756.924850024] [VoxelMap]: [LIO] rot=0.002deg trans=0.013cm
+[WARN] [1783691757.059914286] [laserMapping]: [L3_LIO_RES] res=0.0267  eff=9257
+[INFO] [1783691757.433980614] [VoxelMap]: [LIO] rot=0.023deg trans=0.047cm
+[WARN] [1783691757.837201006] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0239  cnt=8468
+[INFO] [1783691757.940674799] [VoxelMap]: [LIO] rot=0.025deg trans=0.156cm
+[WARN] [1783691758.159145498] [laserMapping]: [L3_LIO_RES] res=0.0280  eff=9542
+[INFO] [1783691758.444127566] [VoxelMap]: [LIO] rot=0.007deg trans=0.010cm
+[WARN] [1783691758.838926002] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0247  cnt=8907
+[INFO] [1783691759.004533904] [VoxelMap]: [LIO] rot=0.255deg trans=0.864cm
+[WARN] [1783691759.244448626] [laserMapping]: [L3_LIO_RES] res=0.0246  eff=8181
+[INFO] [1783691759.513797266] [VoxelMap]: [LIO] rot=0.070deg trans=0.197cm
+[WARN] [1783691759.846568105] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0272  cnt=9099
+[INFO] [1783691760.015073402] [VoxelMap]: [LIO] rot=0.041deg trans=0.069cm
+[WARN] [1783691760.264505812] [laserMapping]: [L3_LIO_RES] res=0.0257  eff=9491
+[INFO] [1783691760.517213315] [VoxelMap]: [LIO] rot=0.187deg trans=0.349cm
+[WARN] [1783691760.909807794] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0370  cnt=9378
+[INFO] [1783691761.020790227] [VoxelMap]: [LIO] rot=0.028deg trans=0.108cm
+[WARN] [1783691761.363749278] [laserMapping]: [L3_LIO_RES] res=0.0237  eff=8955
+[INFO] [1783691761.525139430] [VoxelMap]: [LIO] rot=0.013deg trans=0.065cm
+[WARN] [1783691761.919386781] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0256  cnt=9190
+[INFO] [1783691762.025574435] [VoxelMap]: [LIO] rot=0.047deg trans=0.136cm
+[WARN] [1783691762.356982233] [laserMapping]: [L3_LIO_RES] res=0.0249  eff=9540
+[INFO] [1783691762.532556647] [VoxelMap]: [LIO] rot=0.009deg trans=0.083cm
+[WARN] [1783691762.930655291] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0259  cnt=9979
+[INFO] [1783691763.032605876] [VoxelMap]: [LIO] rot=0.037deg trans=0.092cm
+[WARN] [1783691763.361530350] [laserMapping]: [L3_LIO_RES] res=0.0251  eff=9955
+[INFO] [1783691763.535941588] [VoxelMap]: [LIO] rot=0.006deg trans=0.011cm
+[WARN] [1783691763.935056995] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0253  cnt=9309
+[INFO] [1783691764.040110795] [VoxelMap]: [LIO] rot=0.002deg trans=0.027cm
+[WARN] [1783691764.364326819] [laserMapping]: [L3_LIO_RES] res=0.0257  eff=9140
+[INFO] [1783691764.547630513] [VoxelMap]: [LIO] rot=0.002deg trans=0.019cm
+[WARN] [1783691764.936139577] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0255  cnt=8440
+[INFO] [1783691765.115537289] [VoxelMap]: [LIO] rot=0.070deg trans=0.286cm
+[WARN] [1783691765.439296971] [laserMapping]: [L3_LIO_RES] res=0.0245  eff=8190
+[INFO] [1783691765.627532628] [VoxelMap]: [LIO] rot=0.041deg trans=0.172cm
+[WARN] [1783691766.001447793] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0400  cnt=8196
+[INFO] [1783691766.131590742] [VoxelMap]: [LIO] rot=0.013deg trans=0.046cm
+[WARN] [1783691766.452326120] [laserMapping]: [L3_LIO_RES] res=0.0271  eff=8350
+[INFO] [1783691766.635161475] [VoxelMap]: [LIO] rot=0.005deg trans=0.027cm
+[WARN] [1783691767.005199181] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0352  cnt=7786
+[INFO] [1783691767.142724540] [VoxelMap]: [LIO] rot=0.002deg trans=0.012cm
+[WARN] [1783691767.463690230] [laserMapping]: [L3_LIO_RES] res=0.0295  eff=8032
+[INFO] [1783691767.649311158] [VoxelMap]: [LIO] rot=0.001deg trans=0.015cm
+[WARN] [1783691768.011100600] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0465  cnt=9610
+[INFO] [1783691768.156097156] [VoxelMap]: [LIO] rot=0.001deg trans=0.008cm
+[WARN] [1783691768.476239189] [laserMapping]: [L3_LIO_RES] res=0.0268  eff=8868
+[INFO] [1783691768.721604679] [VoxelMap]: [LIO] rot=0.079deg trans=0.612cm
+[WARN] [1783691769.021557937] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0284  cnt=9872
+[INFO] [1783691769.224352554] [VoxelMap]: [LIO] rot=0.017deg trans=0.058cm
+[WARN] [1783691769.558340179] [laserMapping]: [L3_LIO_RES] res=0.0253  eff=9767
+[INFO] [1783691769.731676358] [VoxelMap]: [LIO] rot=0.020deg trans=0.088cm
+[WARN] [1783691770.027148722] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0278  cnt=9701
+[INFO] [1783691770.236426725] [VoxelMap]: [LIO] rot=0.009deg trans=0.057cm
+[WARN] [1783691770.559297111] [laserMapping]: [L3_LIO_RES] res=0.0273  eff=9769
+[INFO] [1783691770.737132083] [VoxelMap]: [LIO] rot=0.021deg trans=0.091cm
+[WARN] [1783691771.031159038] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0257  cnt=9533
+[INFO] [1783691771.244397226] [VoxelMap]: [LIO] rot=0.002deg trans=0.028cm
+[WARN] [1783691771.570337276] [laserMapping]: [L3_LIO_RES] res=0.0268  eff=9619
+[INFO] [1783691771.752327163] [VoxelMap]: [LIO] rot=0.003deg trans=0.027cm
+[WARN] [1783691772.039914850] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0250  cnt=9671
+[INFO] [1783691772.309630102] [VoxelMap]: [LIO] rot=0.113deg trans=0.325cm
+[WARN] [1783691772.560646300] [laserMapping]: [L3_LIO_RES] res=0.0265  eff=9226
+[INFO] [1783691772.819349156] [VoxelMap]: [LIO] rot=0.157deg trans=0.340cm
+[WARN] [1783691773.050786772] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0318  cnt=9288
+[INFO] [1783691773.319686843] [VoxelMap]: [LIO] rot=0.239deg trans=0.381cm
+[WARN] [1783691773.568991707] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=9434
+[INFO] [1783691773.825094373] [VoxelMap]: [LIO] rot=0.056deg trans=0.184cm
+[WARN] [1783691774.100574582] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0426  cnt=8567
+[INFO] [1783691774.328582755] [VoxelMap]: [LIO] rot=0.006deg trans=0.049cm
+[WARN] [1783691774.572543912] [laserMapping]: [L3_LIO_RES] res=0.0270  eff=8730
+[INFO] [1783691774.836705428] [VoxelMap]: [LIO] rot=0.044deg trans=0.242cm
+[WARN] [1783691775.104448465] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0557  cnt=8048
+[INFO] [1783691775.337252475] [VoxelMap]: [LIO] rot=0.324deg trans=1.244cm
+[WARN] [1783691775.662728478] [laserMapping]: [L3_LIO_RES] res=0.0273  eff=7460
+[INFO] [1783691775.898764028] [VoxelMap]: [LIO] rot=0.188deg trans=0.725cm
+[WARN] [1783691776.104704395] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0287  cnt=7074
+[INFO] [1783691776.411845390] [VoxelMap]: [LIO] rot=0.114deg trans=0.812cm
+[WARN] [1783691776.731662216] [laserMapping]: [L3_LIO_RES] res=0.0287  eff=5839
+[INFO] [1783691776.914750887] [VoxelMap]: [LIO] rot=0.021deg trans=0.063cm
+[WARN] [1783691777.105215516] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0300  cnt=5012
+[INFO] [1783691777.416790997] [VoxelMap]: [LIO] rot=0.011deg trans=0.035cm
+[WARN] [1783691777.723360958] [laserMapping]: [L3_LIO_RES] res=0.0298  eff=5011
+[INFO] [1783691777.996965627] [VoxelMap]: [LIO] rot=0.100deg trans=0.209cm
+[WARN] [1783691778.109897939] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0298  cnt=5015
+[INFO] [1783691778.498799551] [VoxelMap]: [LIO] rot=0.163deg trans=0.336cm
+[WARN] [1783691778.726212696] [laserMapping]: [L3_LIO_RES] res=0.0286  eff=5323
+[INFO] [1783691779.002822599] [VoxelMap]: [LIO] rot=0.007deg trans=0.047cm
+[WARN] [1783691779.114299672] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0294  cnt=4926
+[INFO] [1783691779.504160028] [VoxelMap]: [LIO] rot=0.053deg trans=0.152cm
+[WARN] [1783691779.723243459] [laserMapping]: [L3_LIO_RES] res=0.0296  eff=4401
+[INFO] [1783691780.095221287] [VoxelMap]: [LIO] rot=0.256deg trans=0.778cm
+[WARN] [1783691780.193709495] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0418  cnt=4051
+[INFO] [1783691780.595480968] [VoxelMap]: [LIO] rot=0.009deg trans=0.035cm
+[WARN] [1783691780.730569064] [laserMapping]: [L3_LIO_RES] res=0.0289  eff=4194
+[INFO] [1783691781.101011508] [VoxelMap]: [LIO] rot=0.033deg trans=0.357cm
+[WARN] [1783691781.196307830] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0354  cnt=3873
+[INFO] [1783691781.606779791] [VoxelMap]: [LIO] rot=0.016deg trans=0.046cm
+[WARN] [1783691781.819267883] [laserMapping]: [L3_LIO_RES] res=0.0318  eff=3642
+[INFO] [1783691782.107790022] [VoxelMap]: [LIO] rot=0.007deg trans=0.043cm
+[WARN] [1783691782.202022549] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0383  cnt=3337
+[INFO] [1783691782.609071041] [VoxelMap]: [LIO] rot=0.025deg trans=0.090cm
+[WARN] [1783691782.814298867] [laserMapping]: [L3_LIO_RES] res=0.0350  eff=2537
+[INFO] [1783691783.109937355] [VoxelMap]: [LIO] rot=0.006deg trans=0.078cm
+[WARN] [1783691783.203524301] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0325  cnt=2136
+[INFO] [1783691783.692172457] [VoxelMap]: [LIO] rot=0.231deg trans=0.725cm
+[WARN] [1783691783.809222933] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=1946
+[INFO] [1783691784.194148319] [VoxelMap]: [LIO] rot=0.011deg trans=0.021cm
+[WARN] [1783691784.290938747] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0349  cnt=1905
+[INFO] [1783691784.694880219] [VoxelMap]: [LIO] rot=0.015deg trans=0.109cm
+[WARN] [1783691784.906999495] [laserMapping]: [L3_LIO_RES] res=0.0324  eff=1870
+[INFO] [1783691785.197505331] [VoxelMap]: [LIO] rot=0.040deg trans=0.124cm
+[WARN] [1783691785.292492209] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0344  cnt=2025
+[INFO] [1783691785.698227706] [VoxelMap]: [LIO] rot=0.004deg trans=0.045cm
+[WARN] [1783691785.927125358] [laserMapping]: [L3_LIO_RES] res=0.0351  eff=2167
+[INFO] [1783691786.199145590] [VoxelMap]: [LIO] rot=0.021deg trans=0.072cm
+[WARN] [1783691786.293916137] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0369  cnt=2101
+[INFO] [1783691786.700247172] [VoxelMap]: [LIO] rot=0.007deg trans=0.008cm
+[WARN] [1783691787.007866921] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=2078
+[INFO] [1783691787.291528410] [VoxelMap]: [LIO] rot=0.034deg trans=0.433cm
+[WARN] [1783691787.294531928] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=2238
+[INFO] [1783691787.792907791] [VoxelMap]: [LIO] rot=0.019deg trans=0.414cm
+[WARN] [1783691788.011308776] [laserMapping]: [L3_LIO_RES] res=0.0362  eff=2569
+[WARN] [1783691788.295102542] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0349  cnt=2571
+[INFO] [1783691788.295656823] [VoxelMap]: [LIO] rot=0.013deg trans=0.072cm
+[INFO] [1783691788.798520556] [VoxelMap]: [LIO] rot=0.008deg trans=0.073cm
+[WARN] [1783691789.009018003] [laserMapping]: [L3_LIO_RES] res=0.0359  eff=2712
+[WARN] [1783691789.298533691] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0353  cnt=2781
+[INFO] [1783691789.299320380] [VoxelMap]: [LIO] rot=0.003deg trans=0.057cm
+[INFO] [1783691789.804259964] [VoxelMap]: [LIO] rot=0.004deg trans=0.053cm
+[WARN] [1783691790.014710477] [laserMapping]: [L3_LIO_RES] res=0.0358  eff=2735
+[WARN] [1783691790.302546406] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0353  cnt=2714
+[INFO] [1783691790.307867689] [VoxelMap]: [LIO] rot=0.012deg trans=0.107cm
+[INFO] [1783691790.808110449] [VoxelMap]: [LIO] rot=0.003deg trans=0.038cm
+[WARN] [1783691791.017265235] [laserMapping]: [L3_LIO_RES] res=0.0359  eff=2646
+[WARN] [1783691791.304048778] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0354  cnt=2773
+[INFO] [1783691791.398543881] [VoxelMap]: [LIO] rot=0.021deg trans=0.394cm
+[INFO] [1783691791.898900017] [VoxelMap]: [LIO] rot=0.007deg trans=0.076cm
+[WARN] [1783691792.008547137] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=2120
+[WARN] [1783691792.305257985] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0357  cnt=2729
+[INFO] [1783691792.401587824] [VoxelMap]: [LIO] rot=0.007deg trans=0.043cm
+[INFO] [1783691792.994138207] [VoxelMap]: [LIO] rot=0.019deg trans=0.568cm
+[WARN] [1783691793.012791897] [laserMapping]: [L3_LIO_RES] res=0.0349  eff=2722
+[WARN] [1783691793.306870646] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0347  cnt=2979
+[INFO] [1783691793.495445841] [VoxelMap]: [LIO] rot=0.028deg trans=0.317cm
+[INFO] [1783691793.998573055] [VoxelMap]: [LIO] rot=0.010deg trans=0.069cm
+[WARN] [1783691794.012706836] [laserMapping]: [L3_LIO_RES] res=0.0340  eff=2758
+[WARN] [1783691794.309012596] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0339  cnt=2844
+[INFO] [1783691794.500452638] [VoxelMap]: [LIO] rot=0.005deg trans=0.027cm
+[INFO] [1783691795.001695277] [VoxelMap]: [LIO] rot=0.004deg trans=0.032cm
+[WARN] [1783691795.008716057] [laserMapping]: [L3_LIO_RES] res=0.0345  eff=2817
+[WARN] [1783691795.310890113] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0346  cnt=2816
+[INFO] [1783691795.505431654] [VoxelMap]: [LIO] rot=0.022deg trans=0.331cm
+[INFO] [1783691796.007672113] [VoxelMap]: [LIO] rot=0.001deg trans=0.014cm
+[WARN] [1783691796.013007605] [laserMapping]: [L3_LIO_RES] res=0.0353  eff=2781
+[WARN] [1783691796.394257046] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0348  cnt=2782
+[INFO] [1783691796.592467537] [VoxelMap]: [LIO] rot=0.008deg trans=0.439cm
+[WARN] [1783691797.012935320] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=2748
+[INFO] [1783691797.095369021] [VoxelMap]: [LIO] rot=0.026deg trans=0.139cm
+[WARN] [1783691797.394953918] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0359  cnt=2754
+[INFO] [1783691797.597469735] [VoxelMap]: [LIO] rot=0.007deg trans=0.169cm
+[WARN] [1783691798.013066613] [laserMapping]: [L3_LIO_RES] res=0.0350  eff=2783
+[INFO] [1783691798.100465906] [VoxelMap]: [LIO] rot=0.017deg trans=0.072cm
+[WARN] [1783691798.575905013] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0347  cnt=2812
+[INFO] [1783691798.611868309] [VoxelMap]: [LIO] rot=0.018deg trans=0.367cm
+[WARN] [1783691799.012305379] [laserMapping]: [L3_LIO_RES] res=0.0360  eff=2753
+[INFO] [1783691799.193010746] [VoxelMap]: [LIO] rot=0.018deg trans=0.473cm
+[WARN] [1783691799.590269190] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=2809
+[INFO] [1783691799.696536770] [VoxelMap]: [LIO] rot=0.008deg trans=0.094cm
+[WARN] [1783691800.115856931] [laserMapping]: [L3_LIO_RES] res=0.0355  eff=2843
+[INFO] [1783691800.198161111] [VoxelMap]: [LIO] rot=0.024deg trans=0.105cm
+[WARN] [1783691800.591731400] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0347  cnt=2851
+[INFO] [1783691800.700931267] [VoxelMap]: [LIO] rot=0.001deg trans=0.024cm
+[WARN] [1783691801.123291888] [laserMapping]: [L3_LIO_RES] res=0.0346  eff=2854
+[INFO] [1783691801.203835016] [VoxelMap]: [LIO] rot=0.002deg trans=0.012cm
+[WARN] [1783691801.594996817] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0353  cnt=2825
+[INFO] [1783691801.704344705] [VoxelMap]: [LIO] rot=0.003deg trans=0.030cm
+[WARN] [1783691802.113024711] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2815
+[INFO] [1783691802.205457655] [VoxelMap]: [LIO] rot=0.001deg trans=0.007cm
+[WARN] [1783691802.595040527] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0376  cnt=1767
+[INFO] [1783691802.714721313] [VoxelMap]: [LIO] rot=0.063deg trans=0.455cm
+[INFO] [1783691803.215444204] [VoxelMap]: [LIO] rot=0.001deg trans=0.042cm
+[WARN] [1783691803.219655437] [laserMapping]: [L3_LIO_RES] res=0.0355  eff=2987
+[WARN] [1783691803.598261562] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0342  cnt=2557
+[INFO] [1783691803.786890760] [VoxelMap]: [LIO] rot=0.034deg trans=0.320cm
+[INFO] [1783691804.292643669] [VoxelMap]: [LIO] rot=0.038deg trans=0.412cm
+[WARN] [1783691804.310966610] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2791
+[WARN] [1783691804.601176550] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0352  cnt=2811
+[INFO] [1783691804.794376710] [VoxelMap]: [LIO] rot=0.009deg trans=0.102cm
+[INFO] [1783691805.301663200] [VoxelMap]: [LIO] rot=0.047deg trans=0.558cm
+[WARN] [1783691805.319847728] [laserMapping]: [L3_LIO_RES] res=0.0360  eff=2853
+[WARN] [1783691805.604663804] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0363  cnt=2772
+[INFO] [1783691805.805316761] [VoxelMap]: [LIO] rot=0.001deg trans=0.011cm
+[INFO] [1783691806.305575110] [VoxelMap]: [LIO] rot=0.002deg trans=0.017cm
+[WARN] [1783691806.404917381] [laserMapping]: [L3_LIO_RES] res=0.0357  eff=2793
+[WARN] [1783691806.605977170] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0354  cnt=2739
+[INFO] [1783691806.807283453] [VoxelMap]: [LIO] rot=0.003deg trans=0.043cm
+[INFO] [1783691807.310585372] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[WARN] [1783691807.416152901] [laserMapping]: [L3_LIO_RES] res=0.0341  eff=2836
+[WARN] [1783691807.607087859] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0346  cnt=2780
+[INFO] [1783691807.891283440] [VoxelMap]: [LIO] rot=0.022deg trans=0.271cm
+[INFO] [1783691808.395312918] [VoxelMap]: [LIO] rot=0.005deg trans=0.084cm
+[WARN] [1783691808.508216465] [laserMapping]: [L3_LIO_RES] res=0.0352  eff=2601
+[WARN] [1783691808.690878233] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0331  cnt=2508
+[INFO] [1783691809.449614555] [VoxelMap]: [LIO] rot=0.038deg trans=0.275cm
+[WARN] [1783691809.492779065] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=2478
+[WARN] [1783691809.494355177] [laserMapping]: IMU and LiDAR not synced! delta time: 0.505253 .
+
+[WARN] [1783691809.494510170] [laserMapping]: IMU and LiDAR not synced! delta time: 0.501245 .
+
+[WARN] [1783691809.691655239] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0340  cnt=2232
+[INFO] [1783691809.992277226] [VoxelMap]: [LIO] rot=0.039deg trans=0.390cm
+[INFO] [1783691810.493936371] [VoxelMap]: [LIO] rot=0.018deg trans=0.176cm
+[WARN] [1783691810.510188963] [laserMapping]: [L3_LIO_RES] res=0.0323  eff=2124
+[WARN] [1783691810.693686355] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0339  cnt=2109
+[INFO] [1783691810.995100312] [VoxelMap]: [LIO] rot=0.011deg trans=0.049cm
+[INFO] [1783691811.496996605] [VoxelMap]: [LIO] rot=0.009deg trans=0.072cm
+[WARN] [1783691811.608193594] [laserMapping]: [L3_LIO_RES] res=0.0333  eff=2246
+[WARN] [1783691811.697448297] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0321  cnt=2270
+[INFO] [1783691811.999081826] [VoxelMap]: [LIO] rot=0.007deg trans=0.032cm
+[INFO] [1783691812.500445717] [VoxelMap]: [LIO] rot=0.172deg trans=0.314cm
+[WARN] [1783691812.615910483] [laserMapping]: [L3_LIO_RES] res=0.0319  eff=2142
+[WARN] [1783691812.700263768] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0458  cnt=2128
+[INFO] [1783691813.002424986] [VoxelMap]: [LIO] rot=0.021deg trans=0.157cm
+[INFO] [1783691813.504059772] [VoxelMap]: [LIO] rot=0.043deg trans=0.019cm
+[WARN] [1783691813.615673163] [laserMapping]: [L3_LIO_RES] res=0.0339  eff=2938
+[WARN] [1783691813.700511900] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0317  cnt=2817
+[INFO] [1783691814.005646228] [VoxelMap]: [LIO] rot=0.014deg trans=0.066cm
+[INFO] [1783691814.508540920] [VoxelMap]: [LIO] rot=0.010deg trans=0.038cm
+[WARN] [1783691814.611432496] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=2563
+[WARN] [1783691814.702490665] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0349  cnt=2450
+[INFO] [1783691815.091533348] [VoxelMap]: [LIO] rot=0.070deg trans=0.704cm
+[INFO] [1783691815.593476381] [VoxelMap]: [LIO] rot=0.169deg trans=0.283cm
+[WARN] [1783691815.616001436] [laserMapping]: [L3_LIO_RES] res=0.0353  eff=2145
+[WARN] [1783691815.705467138] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0348  cnt=2242
+[INFO] [1783691816.094077580] [VoxelMap]: [LIO] rot=0.327deg trans=0.419cm
+[INFO] [1783691816.594978136] [VoxelMap]: [LIO] rot=0.326deg trans=0.444cm
+[WARN] [1783691816.705644182] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0386  cnt=3556
+[WARN] [1783691816.723399462] [laserMapping]: [L3_LIO_RES] res=0.0353  eff=3586
+[INFO] [1783691817.102440534] [VoxelMap]: [LIO] rot=0.314deg trans=0.628cm
+[INFO] [1783691817.609689254] [VoxelMap]: [LIO] rot=0.237deg trans=0.411cm
+[WARN] [1783691817.706766132] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0267  cnt=5769
+[WARN] [1783691817.731847972] [laserMapping]: [L3_LIO_RES] res=0.0266  eff=5767
+[INFO] [1783691818.111866266] [VoxelMap]: [LIO] rot=0.052deg trans=0.175cm
+[INFO] [1783691818.616797406] [VoxelMap]: [LIO] rot=0.035deg trans=0.087cm
+[WARN] [1783691818.710025905] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0289  cnt=6052
+[WARN] [1783691818.740094675] [laserMapping]: [L3_LIO_RES] res=0.0283  eff=6065
+[INFO] [1783691819.116963355] [VoxelMap]: [LIO] rot=0.108deg trans=0.278cm
+[INFO] [1783691819.618777721] [VoxelMap]: [LIO] rot=0.053deg trans=0.025cm
+[WARN] [1783691819.713920465] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0294  cnt=5635
+[WARN] [1783691819.831021251] [laserMapping]: [L3_LIO_RES] res=0.0267  eff=5580
+[INFO] [1783691820.119501173] [VoxelMap]: [LIO] rot=0.068deg trans=0.136cm
+[INFO] [1783691820.695077612] [VoxelMap]: [LIO] rot=0.347deg trans=0.840cm
+[WARN] [1783691820.714082404] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0258  cnt=4549
+[WARN] [1783691820.823391318] [laserMapping]: [L3_LIO_RES] res=0.0269  eff=4559
+[INFO] [1783691821.202184574] [VoxelMap]: [LIO] rot=0.356deg trans=1.521cm
+[INFO] [1783691821.706816894] [VoxelMap]: [LIO] rot=0.223deg trans=0.469cm
+[WARN] [1783691821.718584789] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0281  cnt=5665
+[WARN] [1783691821.848258682] [laserMapping]: [L3_LIO_RES] res=0.0264  eff=5889
+[INFO] [1783691822.211209523] [VoxelMap]: [LIO] rot=0.016deg trans=0.035cm
+[INFO] [1783691822.718746248] [VoxelMap]: [LIO] rot=0.130deg trans=0.163cm
+[WARN] [1783691822.725515503] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0292  cnt=6682
+[WARN] [1783691822.846687234] [laserMapping]: [L3_LIO_RES] res=0.0282  eff=6212
+[INFO] [1783691823.219247446] [VoxelMap]: [LIO] rot=0.008deg trans=0.039cm
+[INFO] [1783691823.720166263] [VoxelMap]: [LIO] rot=0.010deg trans=0.034cm
+[WARN] [1783691823.798073638] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0353  cnt=4490
+[WARN] [1783691823.926719684] [laserMapping]: [L3_LIO_RES] res=0.0263  eff=4640
+[INFO] [1783691824.298391494] [VoxelMap]: [LIO] rot=0.176deg trans=0.567cm
+[WARN] [1783691824.806402240] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0359  cnt=4083
+[INFO] [1783691824.807495026] [VoxelMap]: [LIO] rot=0.158deg trans=0.455cm
+[WARN] [1783691824.925372009] [laserMapping]: [L3_LIO_RES] res=0.0303  eff=3915
+[INFO] [1783691825.310320046] [VoxelMap]: [LIO] rot=0.007deg trans=0.012cm
+[WARN] [1783691825.806892905] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0282  cnt=2836
+[INFO] [1783691825.893083112] [VoxelMap]: [LIO] rot=0.149deg trans=0.798cm
+[WARN] [1783691825.914996243] [laserMapping]: [L3_LIO_RES] res=0.0292  eff=2981
+[INFO] [1783691826.393346323] [VoxelMap]: [LIO] rot=0.145deg trans=0.405cm
+[WARN] [1783691826.808696019] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0285  cnt=2044
+[INFO] [1783691826.895888547] [VoxelMap]: [LIO] rot=0.070deg trans=0.132cm
+[WARN] [1783691827.003032851] [laserMapping]: [L3_LIO_RES] res=0.0296  eff=1696
+[INFO] [1783691827.395909092] [VoxelMap]: [LIO] rot=0.006deg trans=0.073cm
+[WARN] [1783691827.891993755] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0394  cnt=874
+[INFO] [1783691827.896948677] [VoxelMap]: [LIO] rot=0.015deg trans=0.102cm
+[WARN] [1783691827.995657884] [laserMapping]: [L3_LIO_RES] res=0.0391  eff=877
+[INFO] [1783691828.397093937] [VoxelMap]: [LIO] rot=0.243deg trans=0.699cm
+[WARN] [1783691828.986010713] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0412  cnt=1106
+[INFO] [1783691828.986395298] [VoxelMap]: [LIO] rot=0.060deg trans=0.490cm
+[WARN] [1783691828.995068928] [laserMapping]: [L3_LIO_RES] res=0.0401  eff=1110
+[INFO] [1783691829.495713512] [VoxelMap]: [LIO] rot=0.069deg trans=0.228cm
+[WARN] [1783691829.997343002] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0393  cnt=1089
+[INFO] [1783691829.997908981] [VoxelMap]: [LIO] rot=0.024deg trans=0.348cm
+[WARN] [1783691830.011703572] [laserMapping]: [L3_LIO_RES] res=0.0379  eff=1092
+[INFO] [1783691830.499716230] [VoxelMap]: [LIO] rot=0.024deg trans=0.175cm
+[WARN] [1783691830.998044883] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0395  cnt=1403
+[INFO] [1783691831.001356503] [VoxelMap]: [LIO] rot=0.002deg trans=0.023cm
+[WARN] [1783691831.107479254] [laserMapping]: [L3_LIO_RES] res=0.0407  eff=1386
+[INFO] [1783691831.586082738] [VoxelMap]: [LIO] rot=0.055deg trans=0.385cm
+[WARN] [1783691832.316585053] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0415  cnt=1507
+[INFO] [1783691832.317241533] [VoxelMap]: [LIO] rot=0.040deg trans=0.454cm
+[WARN] [1783691832.331714428] [laserMapping]: [L3_LIO_RES] res=0.0409  eff=1499
+[INFO] [1783691832.891594026] [VoxelMap]: [LIO] rot=0.036deg trans=0.767cm
+[WARN] [1783691833.312936338] [laserMapping]: [L3_LIO_RES] res=0.0404  eff=1639
+[WARN] [1783691833.390507422] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0413  cnt=2096
+[INFO] [1783691833.394356285] [VoxelMap]: [LIO] rot=0.007deg trans=0.066cm
+[INFO] [1783691833.894446444] [VoxelMap]: [LIO] rot=0.036deg trans=0.580cm
+[WARN] [1783691834.392297590] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0400  cnt=1865
+[INFO] [1783691834.397184680] [VoxelMap]: [LIO] rot=0.015deg trans=0.126cm
+[WARN] [1783691834.409823540] [laserMapping]: [L3_LIO_RES] res=0.0387  eff=1860
+[INFO] [1783691834.898648136] [VoxelMap]: [LIO] rot=0.009deg trans=0.144cm
+[WARN] [1783691835.395400937] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0395  cnt=1884
+[INFO] [1783691835.401034035] [VoxelMap]: [LIO] rot=0.000deg trans=0.000cm
+[WARN] [1783691835.505422145] [laserMapping]: [L3_LIO_RES] res=0.0394  eff=1882
+[INFO] [1783691835.902110637] [VoxelMap]: [LIO] rot=0.002deg trans=0.015cm
+[WARN] [1783691836.397185165] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0387  cnt=1850
+[INFO] [1783691836.490421190] [VoxelMap]: [LIO] rot=0.043deg trans=0.308cm
+[WARN] [1783691836.503544462] [laserMapping]: [L3_LIO_RES] res=0.0417  eff=1931
+[INFO] [1783691836.992966423] [VoxelMap]: [LIO] rot=0.002deg trans=0.044cm
+[WARN] [1783691837.397926902] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0411  cnt=1925
+[INFO] [1783691837.500024744] [VoxelMap]: [LIO] rot=0.048deg trans=0.255cm
+[WARN] [1783691837.516269704] [laserMapping]: [L3_LIO_RES] res=0.0418  eff=1911
+[INFO] [1783691838.001028302] [VoxelMap]: [LIO] rot=0.009deg trans=0.029cm
+[WARN] [1783691838.399962132] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0411  cnt=1900
+[INFO] [1783691838.588400383] [VoxelMap]: [LIO] rot=0.018deg trans=0.263cm
+[WARN] [1783691838.603959281] [laserMapping]: [L3_LIO_RES] res=0.0414  eff=1907
+[INFO] [1783691839.094309980] [VoxelMap]: [LIO] rot=0.038deg trans=0.419cm
+[WARN] [1783691839.401318267] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0419  cnt=1910
+[INFO] [1783691839.594397613] [VoxelMap]: [LIO] rot=0.007deg trans=0.152cm
+[WARN] [1783691839.616320505] [laserMapping]: [L3_LIO_RES] res=0.0417  eff=1856
+[INFO] [1783691840.897844365] [VoxelMap]: [LIO] rot=0.005deg trans=0.014cm
+[WARN] [1783691840.902151626] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0407  cnt=1899
+[WARN] [1783691840.909319978] [laserMapping]: [L3_LIO_RES] res=0.0407  eff=1899
+[WARN] [1783691840.927586111] [laserMapping]: IMU and LiDAR not synced! delta time: 0.555439 .
+
+[WARN] [1783691840.929504784] [laserMapping]: IMU and LiDAR not synced! delta time: 0.651158 .
+
+[WARN] [1783691840.931358753] [laserMapping]: IMU and LiDAR not synced! delta time: 0.744843 .
+
+[WARN] [1783691840.933166692] [laserMapping]: IMU and LiDAR not synced! delta time: 0.841302 .
+
+[WARN] [1783691840.934664434] [laserMapping]: IMU and LiDAR not synced! delta time: 0.935430 .
+
+[WARN] [1783691840.936052590] [laserMapping]: IMU and LiDAR not synced! delta time: 1.029556 .
+
+[WARN] [1783691840.936200562] [laserMapping]: IMU and LiDAR not synced! delta time: 1.023391 .
+
+[WARN] [1783691840.936559582] [laserMapping]: IMU and LiDAR not synced! delta time: 1.020881 .
+
+[WARN] [1783691840.936826436] [laserMapping]: IMU and LiDAR not synced! delta time: 1.010944 .
+
+[WARN] [1783691840.937031394] [laserMapping]: IMU and LiDAR not synced! delta time: 1.005867 .
+
+[WARN] [1783691840.955720430] [laserMapping]: IMU and LiDAR not synced! delta time: 1.005169 .
+
+[WARN] [1783691840.955902982] [laserMapping]: IMU and LiDAR not synced! delta time: 0.999788 .
+
+[WARN] [1783691840.956289768] [laserMapping]: IMU and LiDAR not synced! delta time: 0.994423 .
+
+[WARN] [1783691840.956547908] [laserMapping]: IMU and LiDAR not synced! delta time: 0.991217 .
+
+[WARN] [1783691840.956702962] [laserMapping]: IMU and LiDAR not synced! delta time: 0.983665 .
+
+[WARN] [1783691840.956947099] [laserMapping]: IMU and LiDAR not synced! delta time: 0.981130 .
+
+[WARN] [1783691840.957144032] [laserMapping]: IMU and LiDAR not synced! delta time: 0.975393 .
+
+[WARN] [1783691840.957343876] [laserMapping]: IMU and LiDAR not synced! delta time: 0.971348 .
+
+[WARN] [1783691840.957546294] [laserMapping]: IMU and LiDAR not synced! delta time: 0.965466 .
+
+[WARN] [1783691840.957703437] [laserMapping]: IMU and LiDAR not synced! delta time: 0.961288 .
+
+[WARN] [1783691840.957945374] [laserMapping]: IMU and LiDAR not synced! delta time: 0.955457 .
+
+[WARN] [1783691840.958142818] [laserMapping]: IMU and LiDAR not synced! delta time: 0.951083 .
+
+[WARN] [1783691840.958342006] [laserMapping]: IMU and LiDAR not synced! delta time: 0.945308 .
+
+[WARN] [1783691840.958539740] [laserMapping]: IMU and LiDAR not synced! delta time: 0.941298 .
+
+[WARN] [1783691840.958691775] [laserMapping]: IMU and LiDAR not synced! delta time: 0.935440 .
+
+[WARN] [1783691840.958938039] [laserMapping]: IMU and LiDAR not synced! delta time: 0.930594 .
+
+[WARN] [1783691840.959083323] [laserMapping]: IMU and LiDAR not synced! delta time: 0.924950 .
+
+[WARN] [1783691840.959339659] [laserMapping]: IMU and LiDAR not synced! delta time: 0.921377 .
+
+[WARN] [1783691840.959538228] [laserMapping]: IMU and LiDAR not synced! delta time: 0.914304 .
+
+[WARN] [1783691840.959691305] [laserMapping]: IMU and LiDAR not synced! delta time: 0.911307 .
+
+[WARN] [1783691840.959937808] [laserMapping]: IMU and LiDAR not synced! delta time: 0.905458 .
+
+[WARN] [1783691840.960197818] [laserMapping]: IMU and LiDAR not synced! delta time: 0.901267 .
+
+[WARN] [1783691840.975467328] [laserMapping]: IMU and LiDAR not synced! delta time: 0.895466 .
+
+[WARN] [1783691840.975622057] [laserMapping]: IMU and LiDAR not synced! delta time: 0.891062 .
+
+[WARN] [1783691840.976015548] [laserMapping]: IMU and LiDAR not synced! delta time: 0.885276 .
+
+[WARN] [1783691840.976252215] [laserMapping]: IMU and LiDAR not synced! delta time: 0.881281 .
+
+[WARN] [1783691840.976449080] [laserMapping]: IMU and LiDAR not synced! delta time: 0.874110 .
+
+[WARN] [1783691840.976615518] [laserMapping]: IMU and LiDAR not synced! delta time: 0.871024 .
+
+[WARN] [1783691840.976865873] [laserMapping]: IMU and LiDAR not synced! delta time: 0.865444 .
+
+[WARN] [1783691840.977053742] [laserMapping]: IMU and LiDAR not synced! delta time: 0.860811 .
+
+[WARN] [1783691840.977250199] [laserMapping]: IMU and LiDAR not synced! delta time: 0.855440 .
+
+[WARN] [1783691840.977449242] [laserMapping]: IMU and LiDAR not synced! delta time: 0.851323 .
+
+[WARN] [1783691840.977612857] [laserMapping]: IMU and LiDAR not synced! delta time: 0.845462 .
+
+[WARN] [1783691840.977867121] [laserMapping]: IMU and LiDAR not synced! delta time: 0.841108 .
+
+[WARN] [1783691840.978057022] [laserMapping]: IMU and LiDAR not synced! delta time: 0.835337 .
+
+[WARN] [1783691840.978243402] [laserMapping]: IMU and LiDAR not synced! delta time: 0.830985 .
+
+[WARN] [1783691840.978450297] [laserMapping]: IMU and LiDAR not synced! delta time: 0.824901 .
+
+[WARN] [1783691840.978615336] [laserMapping]: IMU and LiDAR not synced! delta time: 0.821141 .
+
+[WARN] [1783691840.978869405] [laserMapping]: IMU and LiDAR not synced! delta time: 0.815398 .
+
+[WARN] [1783691840.979053133] [laserMapping]: IMU and LiDAR not synced! delta time: 0.811223 .
+
+[WARN] [1783691840.979449379] [laserMapping]: IMU and LiDAR not synced! delta time: 0.805436 .
+
+[WARN] [1783691840.981153588] [laserMapping]: IMU and LiDAR not synced! delta time: 0.901262 .
+
+[WARN] [1783691840.997429513] [laserMapping]: IMU and LiDAR not synced! delta time: 0.895474 .
+
+[WARN] [1783691840.997628626] [laserMapping]: IMU and LiDAR not synced! delta time: 0.890616 .
+
+[WARN] [1783691840.998022240] [laserMapping]: IMU and LiDAR not synced! delta time: 0.885520 .
+
+[WARN] [1783691840.998311490] [laserMapping]: IMU and LiDAR not synced! delta time: 0.881374 .
+
+[WARN] [1783691840.998459768] [laserMapping]: IMU and LiDAR not synced! delta time: 0.874641 .
+
+[WARN] [1783691840.998614351] [laserMapping]: IMU and LiDAR not synced! delta time: 0.871230 .
+
+[WARN] [1783691840.998845425] [laserMapping]: IMU and LiDAR not synced! delta time: 0.865585 .
+
+[WARN] [1783691840.999054086] [laserMapping]: IMU and LiDAR not synced! delta time: 0.858583 .
+
+[WARN] [1783691840.999255312] [laserMapping]: IMU and LiDAR not synced! delta time: 0.855543 .
+
+[WARN] [1783691840.999445930] [laserMapping]: IMU and LiDAR not synced! delta time: 0.847515 .
+
+[WARN] [1783691840.999612248] [laserMapping]: IMU and LiDAR not synced! delta time: 0.845523 .
+
+[WARN] [1783691840.999851145] [laserMapping]: IMU and LiDAR not synced! delta time: 0.841226 .
+
+[WARN] [1783691841.000045357] [laserMapping]: IMU and LiDAR not synced! delta time: 0.835537 .
+
+[WARN] [1783691841.000250343] [laserMapping]: IMU and LiDAR not synced! delta time: 0.831022 .
+
+[WARN] [1783691841.000453011] [laserMapping]: IMU and LiDAR not synced! delta time: 0.825696 .
+
+[WARN] [1783691841.000610550] [laserMapping]: IMU and LiDAR not synced! delta time: 0.821372 .
+
+[WARN] [1783691841.000842834] [laserMapping]: IMU and LiDAR not synced! delta time: 0.815564 .
+
+[WARN] [1783691841.001043437] [laserMapping]: IMU and LiDAR not synced! delta time: 0.811300 .
+
+[WARN] [1783691841.015916612] [laserMapping]: IMU and LiDAR not synced! delta time: 0.805582 .
+
+[WARN] [1783691841.016081728] [laserMapping]: IMU and LiDAR not synced! delta time: 0.801317 .
+
+[WARN] [1783691841.016439025] [laserMapping]: IMU and LiDAR not synced! delta time: 0.795516 .
+
+[WARN] [1783691841.016630810] [laserMapping]: IMU and LiDAR not synced! delta time: 0.791302 .
+
+[WARN] [1783691841.016917232] [laserMapping]: IMU and LiDAR not synced! delta time: 0.782561 .
+
+[WARN] [1783691841.017118435] [laserMapping]: IMU and LiDAR not synced! delta time: 0.781002 .
+
+[WARN] [1783691841.017314797] [laserMapping]: IMU and LiDAR not synced! delta time: 0.775567 .
+
+[WARN] [1783691841.017515869] [laserMapping]: IMU and LiDAR not synced! delta time: 0.771445 .
+
+[WARN] [1783691841.017681325] [laserMapping]: IMU and LiDAR not synced! delta time: 0.765580 .
+
+[WARN] [1783691841.017916798] [laserMapping]: IMU and LiDAR not synced! delta time: 0.761233 .
+
+[WARN] [1783691841.018117477] [laserMapping]: IMU and LiDAR not synced! delta time: 0.755572 .
+
+[WARN] [1783691841.018329255] [laserMapping]: IMU and LiDAR not synced! delta time: 0.751362 .
+
+[WARN] [1783691841.018463675] [laserMapping]: IMU and LiDAR not synced! delta time: 0.745495 .
+
+[WARN] [1783691841.018680092] [laserMapping]: IMU and LiDAR not synced! delta time: 0.741258 .
+
+[WARN] [1783691841.018915129] [laserMapping]: IMU and LiDAR not synced! delta time: 0.735465 .
+
+[WARN] [1783691841.019114542] [laserMapping]: IMU and LiDAR not synced! delta time: 0.730624 .
+
+[WARN] [1783691841.019315224] [laserMapping]: IMU and LiDAR not synced! delta time: 0.725820 .
+
+[WARN] [1783691841.019583432] [laserMapping]: IMU and LiDAR not synced! delta time: 0.721220 .
+
+[WARN] [1783691841.019779800] [laserMapping]: IMU and LiDAR not synced! delta time: 0.710695 .
+
+[WARN] [1783691841.032935631] [laserMapping]: IMU and LiDAR not synced! delta time: 0.710583 .
+
+[WARN] [1783691841.033077717] [laserMapping]: IMU and LiDAR not synced! delta time: 0.705568 .
+
+[WARN] [1783691841.033435336] [laserMapping]: IMU and LiDAR not synced! delta time: 0.701317 .
+
+[WARN] [1783691841.033682361] [laserMapping]: IMU and LiDAR not synced! delta time: 0.695565 .
+
+[WARN] [1783691841.033921100] [laserMapping]: IMU and LiDAR not synced! delta time: 0.691328 .
+
+[WARN] [1783691841.034175995] [laserMapping]: IMU and LiDAR not synced! delta time: 0.684101 .
+
+[WARN] [1783691841.034305669] [laserMapping]: IMU and LiDAR not synced! delta time: 0.681275 .
+
+[WARN] [1783691841.034540342] [laserMapping]: IMU and LiDAR not synced! delta time: 0.675130 .
+
+[WARN] [1783691841.034683039] [laserMapping]: IMU and LiDAR not synced! delta time: 0.671304 .
+
+[WARN] [1783691841.034920481] [laserMapping]: IMU and LiDAR not synced! delta time: 0.665550 .
+
+[WARN] [1783691841.035122416] [laserMapping]: IMU and LiDAR not synced! delta time: 0.660272 .
+
+[WARN] [1783691841.035332038] [laserMapping]: IMU and LiDAR not synced! delta time: 0.655567 .
+
+[WARN] [1783691841.035524471] [laserMapping]: IMU and LiDAR not synced! delta time: 0.651188 .
+
+[WARN] [1783691841.035687598] [laserMapping]: IMU and LiDAR not synced! delta time: 0.645584 .
+
+[WARN] [1783691841.035921010] [laserMapping]: IMU and LiDAR not synced! delta time: 0.641427 .
+
+[WARN] [1783691841.036120811] [laserMapping]: IMU and LiDAR not synced! delta time: 0.635509 .
+
+[WARN] [1783691841.036318940] [laserMapping]: IMU and LiDAR not synced! delta time: 0.630947 .
+
+[WARN] [1783691841.036518403] [laserMapping]: IMU and LiDAR not synced! delta time: 0.625545 .
+
+[WARN] [1783691841.036675611] [laserMapping]: IMU and LiDAR not synced! delta time: 0.621352 .
+
+[WARN] [1783691841.036919307] [laserMapping]: IMU and LiDAR not synced! delta time: 0.614713 .
+
+[WARN] [1783691841.037120364] [laserMapping]: IMU and LiDAR not synced! delta time: 0.607731 .
+
+[WARN] [1783691841.037318476] [laserMapping]: IMU and LiDAR not synced! delta time: 0.605077 .
+
+[WARN] [1783691841.037549295] [laserMapping]: IMU and LiDAR not synced! delta time: 0.601187 .
+
+[WARN] [1783691841.051627765] [laserMapping]: IMU and LiDAR not synced! delta time: 0.591306 .
+
+[WARN] [1783691841.051782630] [laserMapping]: IMU and LiDAR not synced! delta time: 0.591001 .
+
+[WARN] [1783691841.052166764] [laserMapping]: IMU and LiDAR not synced! delta time: 0.585520 .
+
+[WARN] [1783691841.052428836] [laserMapping]: IMU and LiDAR not synced! delta time: 0.580737 .
+
+[WARN] [1783691841.052613951] [laserMapping]: IMU and LiDAR not synced! delta time: 0.575584 .
+
+[WARN] [1783691841.052828084] [laserMapping]: IMU and LiDAR not synced! delta time: 0.571274 .
+
+[WARN] [1783691841.053059750] [laserMapping]: IMU and LiDAR not synced! delta time: 0.565412 .
+
+[WARN] [1783691841.053193337] [laserMapping]: IMU and LiDAR not synced! delta time: 0.561184 .
+
+[WARN] [1783691841.053589774] [laserMapping]: IMU and LiDAR not synced! delta time: 0.555568 .
+
+[WARN] [1783691841.053898361] [laserMapping]: IMU and LiDAR not synced! delta time: 0.551285 .
+
+[WARN] [1783691841.054367425] [laserMapping]: IMU and LiDAR not synced! delta time: 0.545538 .
+
+[WARN] [1783691841.054567993] [laserMapping]: IMU and LiDAR not synced! delta time: 0.541321 .
+
+[WARN] [1783691841.054838894] [laserMapping]: IMU and LiDAR not synced! delta time: 0.535552 .
+
+[WARN] [1783691841.055100715] [laserMapping]: IMU and LiDAR not synced! delta time: 0.531242 .
+
+[WARN] [1783691841.055508279] [laserMapping]: IMU and LiDAR not synced! delta time: 0.523449 .
+
+[WARN] [1783691841.055622203] [laserMapping]: IMU and LiDAR not synced! delta time: 0.520017 .
+
+[WARN] [1783691841.055853978] [laserMapping]: IMU and LiDAR not synced! delta time: 0.513701 .
+
+[WARN] [1783691841.069297861] [laserMapping]: IMU and LiDAR not synced! delta time: 0.511001 .
+
+[WARN] [1783691841.069431797] [laserMapping]: IMU and LiDAR not synced! delta time: 0.505548 .
+
+[WARN] [1783691841.069782439] [laserMapping]: IMU and LiDAR not synced! delta time: 0.501363 .
+
+[INFO] [1783691841.398348342] [VoxelMap]: [LIO] rot=0.010deg trans=0.187cm
+[INFO] [1783691841.898899078] [VoxelMap]: [LIO] rot=0.004deg trans=0.013cm
+[WARN] [1783691841.990118700] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0412  cnt=1805
+[WARN] [1783691842.007135952] [laserMapping]: [L3_LIO_RES] res=0.0410  eff=1809
+[INFO] [1783691842.412907673] [VoxelMap]: [LIO] rot=0.017deg trans=0.851cm
+[INFO] [1783691842.989821904] [VoxelMap]: [LIO] rot=0.024deg trans=0.320cm
+[WARN] [1783691842.991945627] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0394  cnt=1856
+[WARN] [1783691843.003640475] [laserMapping]: [L3_LIO_RES] res=0.0394  eff=1859
+[INFO] [1783691843.490579596] [VoxelMap]: [LIO] rot=0.030deg trans=0.291cm
+[INFO] [1783691843.991782914] [VoxelMap]: [LIO] rot=0.006deg trans=0.052cm
+[WARN] [1783691843.993974123] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0379  cnt=1902
+[WARN] [1783691844.001545134] [laserMapping]: [L3_LIO_RES] res=0.0380  eff=1900
+[INFO] [1783691844.492768724] [VoxelMap]: [LIO] rot=0.027deg trans=0.215cm
+[INFO] [1783691844.993646977] [VoxelMap]: [LIO] rot=0.027deg trans=0.410cm
+[WARN] [1783691844.996492770] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0399  cnt=1933
+[WARN] [1783691845.010345452] [laserMapping]: [L3_LIO_RES] res=0.0399  eff=1935
+[INFO] [1783691845.494312388] [VoxelMap]: [LIO] rot=0.006deg trans=0.094cm
+[INFO] [1783691845.995770855] [VoxelMap]: [LIO] rot=0.004deg trans=0.046cm
+[WARN] [1783691845.998129452] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0419  cnt=1881
+[WARN] [1783691846.102044051] [laserMapping]: [L3_LIO_RES] res=0.0409  eff=1907
+[INFO] [1783691846.497801929] [VoxelMap]: [LIO] rot=0.001deg trans=0.003cm
+[INFO] [1783691846.998748006] [VoxelMap]: [LIO] rot=0.010deg trans=0.087cm
+[WARN] [1783691847.000906368] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0388  cnt=1875
+[WARN] [1783691847.110348891] [laserMapping]: [L3_LIO_RES] res=0.0384  eff=1905
+[INFO] [1783691847.499191714] [VoxelMap]: [LIO] rot=0.002deg trans=0.022cm
+[WARN] [1783691848.088299238] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0415  cnt=1899
+[INFO] [1783691848.088875692] [VoxelMap]: [LIO] rot=0.023deg trans=0.338cm
+[WARN] [1783691848.206994295] [laserMapping]: [L3_LIO_RES] res=0.0397  eff=1902
+[INFO] [1783691848.593013675] [VoxelMap]: [LIO] rot=0.035deg trans=0.355cm
+[WARN] [1783691849.091879364] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0397  cnt=1929
+[INFO] [1783691849.096557481] [VoxelMap]: [LIO] rot=0.010deg trans=0.072cm
+[WARN] [1783691849.205810799] [laserMapping]: [L3_LIO_RES] res=0.0401  eff=1913
+[INFO] [1783691849.596828338] [VoxelMap]: [LIO] rot=0.021deg trans=0.125cm
+[WARN] [1783691850.095520847] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0412  cnt=1896
+[INFO] [1783691850.099761749] [VoxelMap]: [LIO] rot=0.007deg trans=0.115cm
+[WARN] [1783691850.209832822] [laserMapping]: [L3_LIO_RES] res=0.0382  eff=1910
+[INFO] [1783691850.601515724] [VoxelMap]: [LIO] rot=0.001deg trans=0.024cm
+[WARN] [1783691851.096458806] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0400  cnt=1930
+[INFO] [1783691851.189938851] [VoxelMap]: [LIO] rot=0.028deg trans=0.492cm
+[WARN] [1783691851.309080990] [laserMapping]: [L3_LIO_RES] res=0.0376  eff=1810
+[INFO] [1783691851.690985574] [VoxelMap]: [LIO] rot=0.034deg trans=0.342cm
+[WARN] [1783691852.098134937] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0378  cnt=1811
+[INFO] [1783691852.191211210] [VoxelMap]: [LIO] rot=0.017deg trans=0.235cm
+[WARN] [1783691852.301936303] [laserMapping]: [L3_LIO_RES] res=0.0409  eff=1843
+[INFO] [1783691852.692331454] [VoxelMap]: [LIO] rot=0.009deg trans=0.060cm
+[WARN] [1783691853.098667910] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0395  cnt=1964
+[INFO] [1783691853.192786713] [VoxelMap]: [LIO] rot=0.010deg trans=0.108cm
+[WARN] [1783691853.316851317] [laserMapping]: [L3_LIO_RES] res=0.0381  eff=1891
+[INFO] [1783691853.694494432] [VoxelMap]: [LIO] rot=0.022deg trans=0.489cm
+[WARN] [1783691854.100319779] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0396  cnt=1880
+[INFO] [1783691854.196438341] [VoxelMap]: [LIO] rot=0.008deg trans=0.034cm
+[WARN] [1783691854.402576965] [laserMapping]: [L3_LIO_RES] res=0.0414  eff=1899
+[INFO] [1783691854.702925616] [VoxelMap]: [LIO] rot=0.026deg trans=0.564cm
+[WARN] [1783691855.100854315] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0385  cnt=1791
+[INFO] [1783691855.286574572] [VoxelMap]: [LIO] rot=0.015deg trans=0.306cm
+[WARN] [1783691855.400997746] [laserMapping]: [L3_LIO_RES] res=0.0382  eff=1722
+[INFO] [1783691855.791447187] [VoxelMap]: [LIO] rot=0.016deg trans=0.258cm
+[WARN] [1783691856.104897051] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0388  cnt=1633
+[INFO] [1783691856.292390306] [VoxelMap]: [LIO] rot=0.006deg trans=0.119cm
+[WARN] [1783691856.408340089] [laserMapping]: [L3_LIO_RES] res=0.0388  eff=1368
+[INFO] [1783691856.794701205] [VoxelMap]: [LIO] rot=0.052deg trans=0.450cm
+[WARN] [1783691857.187781161] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0387  cnt=1163
+[INFO] [1783691857.296022878] [VoxelMap]: [LIO] rot=0.014deg trans=0.080cm
+[WARN] [1783691857.496236314] [laserMapping]: [L3_LIO_RES] res=0.0389  eff=1140
+[INFO] [1783691857.797762843] [VoxelMap]: [LIO] rot=0.004deg trans=0.021cm
+[WARN] [1783691858.194615648] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0390  cnt=1123
+[INFO] [1783691858.298428705] [VoxelMap]: [LIO] rot=0.009deg trans=0.044cm
+[WARN] [1783691858.498964786] [laserMapping]: [L3_LIO_RES] res=0.0371  eff=1005
+[INFO] [1783691858.885849906] [VoxelMap]: [LIO] rot=0.142deg trans=1.126cm
+[WARN] [1783691859.289094373] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0371  cnt=1060
+[INFO] [1783691859.388949902] [VoxelMap]: [LIO] rot=0.142deg trans=0.770cm
+[WARN] [1783691859.505828507] [laserMapping]: [L3_LIO_RES] res=0.0348  eff=1514
+[INFO] [1783691859.901523112] [VoxelMap]: [LIO] rot=0.194deg trans=0.819cm
+[WARN] [1783691860.292571899] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0362  cnt=3080
+[INFO] [1783691860.403479314] [VoxelMap]: [LIO] rot=0.037deg trans=0.071cm
+[WARN] [1783691860.518617416] [laserMapping]: [L3_LIO_RES] res=0.0317  eff=3247
+[INFO] [1783691860.904208155] [VoxelMap]: [LIO] rot=0.001deg trans=0.008cm
+[WARN] [1783691861.295178223] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0414  cnt=2325
+[INFO] [1783691861.406361742] [VoxelMap]: [LIO] rot=0.010deg trans=0.050cm
+[WARN] [1783691861.514240098] [laserMapping]: [L3_LIO_RES] res=0.0393  eff=2103
+[INFO] [1783691861.991174560] [VoxelMap]: [LIO] rot=0.230deg trans=0.515cm
+[WARN] [1783691862.385954972] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0359  cnt=858
+[INFO] [1783691862.492271263] [VoxelMap]: [LIO] rot=0.047deg trans=0.053cm
+[WARN] [1783691862.596309456] [laserMapping]: [L3_LIO_RES] res=0.0291  eff=742
+[INFO] [1783691862.992412906] [VoxelMap]: [LIO] rot=0.021deg trans=0.029cm
+[WARN] [1783691863.390130329] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0381  cnt=670
+[INFO] [1783691863.594857981] [VoxelMap]: [LIO] rot=0.208deg trans=0.770cm
+[WARN] [1783691863.610209935] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=1000
+[INFO] [1783691864.098144762] [VoxelMap]: [LIO] rot=0.152deg trans=0.145cm
+[WARN] [1783691864.392884569] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0381  cnt=2401
+[INFO] [1783691864.601093048] [VoxelMap]: [LIO] rot=0.045deg trans=0.200cm
+[WARN] [1783691864.611477455] [laserMapping]: [L3_LIO_RES] res=0.0352  eff=2620
+[INFO] [1783691865.103441018] [VoxelMap]: [LIO] rot=0.083deg trans=0.072cm
+[WARN] [1783691865.396698369] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0349  cnt=4889
+[INFO] [1783691865.611239261] [VoxelMap]: [LIO] rot=0.025deg trans=0.156cm
+[WARN] [1783691865.640393489] [laserMapping]: [L3_LIO_RES] res=0.0359  eff=5309
+[INFO] [1783691866.115353346] [VoxelMap]: [LIO] rot=0.053deg trans=0.249cm
+[WARN] [1783691866.398946544] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0556  cnt=6156
+[INFO] [1783691866.619490539] [VoxelMap]: [LIO] rot=0.227deg trans=0.260cm
+[WARN] [1783691866.666558366] [laserMapping]: [L3_LIO_RES] res=0.0300  eff=7011
+[INFO] [1783691867.125139410] [VoxelMap]: [LIO] rot=0.052deg trans=0.201cm
+[WARN] [1783691867.402476994] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0354  cnt=6462
+[INFO] [1783691867.632684090] [VoxelMap]: [LIO] rot=0.025deg trans=0.100cm
+[WARN] [1783691867.752761516] [laserMapping]: [L3_LIO_RES] res=0.0279  eff=6328
+[INFO] [1783691868.135775402] [VoxelMap]: [LIO] rot=0.002deg trans=0.035cm
+[WARN] [1783691868.408490672] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0269  cnt=6872
+[INFO] [1783691868.705963024] [VoxelMap]: [LIO] rot=0.159deg trans=0.456cm
+[WARN] [1783691868.743605234] [laserMapping]: [L3_LIO_RES] res=0.0261  eff=6941
+[INFO] [1783691869.211642825] [VoxelMap]: [LIO] rot=0.083deg trans=0.214cm
+[WARN] [1783691869.412679754] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0297  cnt=7039
+[INFO] [1783691869.715235496] [VoxelMap]: [LIO] rot=0.016deg trans=0.063cm
+[WARN] [1783691869.862746659] [laserMapping]: [L3_LIO_RES] res=0.0271  eff=7416
+[INFO] [1783691870.215491201] [VoxelMap]: [LIO] rot=0.060deg trans=0.277cm
+[WARN] [1783691870.425127051] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0294  cnt=8087
+[INFO] [1783691870.719088501] [VoxelMap]: [LIO] rot=0.015deg trans=0.077cm
+[WARN] [1783691870.950704605] [laserMapping]: [L3_LIO_RES] res=0.0284  eff=7841
+[INFO] [1783691871.225965666] [VoxelMap]: [LIO] rot=0.025deg trans=0.133cm
+[WARN] [1783691871.426693029] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0287  cnt=7633
+[INFO] [1783691871.732361822] [VoxelMap]: [LIO] rot=0.011deg trans=0.030cm
+[WARN] [1783691871.945122286] [laserMapping]: [L3_LIO_RES] res=0.0278  eff=7343
+[INFO] [1783691872.232408404] [VoxelMap]: [LIO] rot=0.009deg trans=0.047cm
+[WARN] [1783691872.431559798] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0281  cnt=7218
+[INFO] [1783691872.739164056] [VoxelMap]: [LIO] rot=0.001deg trans=0.007cm
+[WARN] [1783691872.950547705] [laserMapping]: [L3_LIO_RES] res=0.0293  eff=6931
+[INFO] [1783691873.245733365] [VoxelMap]: [LIO] rot=0.003deg trans=0.011cm
+[WARN] [1783691873.503978088] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0288  cnt=6310
+[INFO] [1783691873.803506339] [VoxelMap]: [LIO] rot=0.113deg trans=0.365cm
+[WARN] [1783691874.041338347] [laserMapping]: [L3_LIO_RES] res=0.0279  eff=6777
+[INFO] [1783691874.312759844] [VoxelMap]: [LIO] rot=0.074deg trans=0.112cm
+[WARN] [1783691874.513907809] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0304  cnt=6927
+[INFO] [1783691874.814988971] [VoxelMap]: [LIO] rot=0.092deg trans=0.298cm
+[WARN] [1783691875.136501607] [laserMapping]: [L3_LIO_RES] res=0.0283  eff=6018
+[INFO] [1783691875.318100622] [VoxelMap]: [LIO] rot=0.112deg trans=0.187cm
+[WARN] [1783691875.518751458] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0298  cnt=5809
+[INFO] [1783691875.819519690] [VoxelMap]: [LIO] rot=0.009deg trans=0.039cm
+[WARN] [1783691876.234763628] [laserMapping]: [L3_LIO_RES] res=0.0315  eff=5239
+[INFO] [1783691876.321763580] [VoxelMap]: [LIO] rot=0.004deg trans=0.022cm
+[WARN] [1783691876.522810623] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0303  cnt=5283
+[INFO] [1783691876.823049578] [VoxelMap]: [LIO] rot=0.004deg trans=0.021cm
+[WARN] [1783691877.229779551] [laserMapping]: [L3_LIO_RES] res=0.0295  eff=5280
+[INFO] [1783691877.323703815] [VoxelMap]: [LIO] rot=0.002deg trans=0.014cm
+[WARN] [1783691877.524333073] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0309  cnt=5392
+[INFO] [1783691877.898184793] [VoxelMap]: [LIO] rot=0.049deg trans=0.533cm
+[WARN] [1783691878.218580391] [laserMapping]: [L3_LIO_RES] res=0.0312  eff=4656
+[INFO] [1783691878.401066218] [VoxelMap]: [LIO] rot=0.023deg trans=0.079cm
+[WARN] [1783691878.595877641] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0308  cnt=4230
+[INFO] [1783691878.901103881] [VoxelMap]: [LIO] rot=0.043deg trans=0.132cm
+[WARN] [1783691879.217874276] [laserMapping]: [L3_LIO_RES] res=0.0326  eff=3545
+[INFO] [1783691879.404238823] [VoxelMap]: [LIO] rot=0.008deg trans=0.055cm
+[WARN] [1783691879.599683157] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0319  cnt=3489
+[INFO] [1783691879.907638268] [VoxelMap]: [LIO] rot=0.022deg trans=0.038cm
+[WARN] [1783691880.239477939] [laserMapping]: [L3_LIO_RES] res=0.0311  eff=4090
+[INFO] [1783691880.410659930] [VoxelMap]: [LIO] rot=0.016deg trans=0.062cm
+[WARN] [1783691880.606453109] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0333  cnt=4791
+[INFO] [1783691880.911813697] [VoxelMap]: [LIO] rot=0.035deg trans=0.196cm
+[WARN] [1783691881.333999225] [laserMapping]: [L3_LIO_RES] res=0.0296  eff=5397
+[INFO] [1783691881.415703552] [VoxelMap]: [LIO] rot=0.052deg trans=0.170cm
+[WARN] [1783691881.608157768] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0281  cnt=5647
+[INFO] [1783691881.917908137] [VoxelMap]: [LIO] rot=0.027deg trans=0.079cm
+[WARN] [1783691882.342524105] [laserMapping]: [L3_LIO_RES] res=0.0288  eff=6183
+[INFO] [1783691882.425922672] [VoxelMap]: [LIO] rot=0.014deg trans=0.072cm
+[WARN] [1783691882.608370460] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0289  cnt=6414
+[INFO] [1783691882.927255643] [VoxelMap]: [LIO] rot=0.002deg trans=0.013cm
+[WARN] [1783691883.345749866] [laserMapping]: [L3_LIO_RES] res=0.0301  eff=6386
+[INFO] [1783691883.429314997] [VoxelMap]: [LIO] rot=0.003deg trans=0.017cm
+[WARN] [1783691883.614180510] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0300  cnt=6503
+[INFO] [1783691883.934711365] [VoxelMap]: [LIO] rot=0.001deg trans=0.010cm
+[WARN] [1783691884.348311111] [laserMapping]: [L3_LIO_RES] res=0.0287  eff=6561
+[INFO] [1783691884.440583921] [VoxelMap]: [LIO] rot=0.006deg trans=0.030cm
+[WARN] [1783691884.620805310] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0276  cnt=6531
+[INFO] [1783691884.946589078] [VoxelMap]: [LIO] rot=0.004deg trans=0.006cm
+[WARN] [1783691885.443739828] [laserMapping]: [L3_LIO_RES] res=0.0261  eff=7423
+[INFO] [1783691885.503154219] [VoxelMap]: [LIO] rot=0.343deg trans=1.252cm
+[WARN] [1783691885.628296515] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0262  cnt=7621
+[INFO] [1783691886.007865027] [VoxelMap]: [LIO] rot=0.207deg trans=0.936cm
+[WARN] [1783691886.458609285] [laserMapping]: [L3_LIO_RES] res=0.0290  eff=8352
+[INFO] [1783691886.515488325] [VoxelMap]: [LIO] rot=0.157deg trans=0.599cm
+[WARN] [1783691886.629246865] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0275  cnt=8013
+[INFO] [1783691887.017857714] [VoxelMap]: [LIO] rot=0.019deg trans=0.111cm
+[WARN] [1783691887.458414796] [laserMapping]: [L3_LIO_RES] res=0.0288  eff=8294
+[INFO] [1783691887.517875696] [VoxelMap]: [LIO] rot=0.076deg trans=0.172cm
+[WARN] [1783691887.634054564] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0285  cnt=8372
+[INFO] [1783691888.025890648] [VoxelMap]: [LIO] rot=0.021deg trans=0.075cm
+[WARN] [1783691888.464142896] [laserMapping]: [L3_LIO_RES] res=0.0294  eff=8564
+[INFO] [1783691888.533221396] [VoxelMap]: [LIO] rot=0.012deg trans=0.069cm
+[WARN] [1783691888.637444906] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0283  cnt=8628
+[INFO] [1783691889.045926207] [VoxelMap]: [LIO] rot=0.000deg trans=0.010cm
+[WARN] [1783691889.463076984] [laserMapping]: [L3_LIO_RES] res=0.0284  eff=8710
+[INFO] [1783691889.552936632] [VoxelMap]: [LIO] rot=0.007deg trans=0.045cm
+[WARN] [1783691889.641681576] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0290  cnt=8578
+[INFO] [1783691890.102235575] [VoxelMap]: [LIO] rot=0.150deg trans=0.464cm
+[WARN] [1783691890.465336629] [laserMapping]: [L3_LIO_RES] res=0.0280  eff=8919
+[INFO] [1783691890.612488498] [VoxelMap]: [LIO] rot=0.055deg trans=0.089cm
+[WARN] [1783691890.700029696] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0393  cnt=8414
+[INFO] [1783691891.112523201] [VoxelMap]: [LIO] rot=0.042deg trans=0.044cm
+[WARN] [1783691891.558809166] [laserMapping]: [L3_LIO_RES] res=0.0281  eff=8696
+[INFO] [1783691891.618757451] [VoxelMap]: [LIO] rot=0.012deg trans=0.018cm
+[WARN] [1783691891.708637088] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0291  cnt=8730
+[INFO] [1783691892.123946558] [VoxelMap]: [LIO] rot=0.001deg trans=0.007cm
+[WARN] [1783691892.558805359] [laserMapping]: [L3_LIO_RES] res=0.0277  eff=8486
+[INFO] [1783691892.630757060] [VoxelMap]: [LIO] rot=0.005deg trans=0.014cm
+[WARN] [1783691892.714601858] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0289  cnt=8345
+[INFO] [1783691893.139088728] [VoxelMap]: [LIO] rot=0.001deg trans=0.004cm
+[WARN] [1783691893.551607195] [laserMapping]: [L3_LIO_RES] res=0.0287  eff=7708
+[INFO] [1783691893.644920654] [VoxelMap]: [LIO] rot=0.002deg trans=0.004cm
+[WARN] [1783691893.722146657] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0271  cnt=7641
+[INFO] [1783691894.201886860] [VoxelMap]: [LIO] rot=0.103deg trans=0.241cm
+[INFO] [1783691894.715989173] [VoxelMap]: [LIO] rot=0.017deg trans=0.078cm
+[WARN] [1783691894.726438083] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0280  cnt=7165
+[WARN] [1783691894.746779437] [laserMapping]: [L3_LIO_RES] res=0.0280  eff=7166
+[INFO] [1783691895.217608005] [VoxelMap]: [LIO] rot=0.081deg trans=0.258cm
+[INFO] [1783691895.722815854] [VoxelMap]: [LIO] rot=0.011deg trans=0.105cm
+[WARN] [1783691895.729728800] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0291  cnt=6913
+[WARN] [1783691895.746782951] [laserMapping]: [L3_LIO_RES] res=0.0290  eff=6912
+[INFO] [1783691896.226586642] [VoxelMap]: [LIO] rot=0.007deg trans=0.046cm
+[INFO] [1783691896.728819818] [VoxelMap]: [LIO] rot=0.023deg trans=0.108cm
+[WARN] [1783691896.734620978] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0290  cnt=6764
+[WARN] [1783691896.750426052] [laserMapping]: [L3_LIO_RES] res=0.0290  eff=6763
+[INFO] [1783691897.231576433] [VoxelMap]: [LIO] rot=0.001deg trans=0.018cm
+[INFO] [1783691897.734584746] [VoxelMap]: [LIO] rot=0.003deg trans=0.045cm
+[WARN] [1783691897.742364888] [laserMapping]: [L3_LIO_RES] res=0.0343  eff=6029
+[WARN] [1783691897.799954118] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0419  cnt=5812
+[INFO] [1783691898.307484294] [VoxelMap]: [LIO] rot=0.166deg trans=0.209cm
+[WARN] [1783691898.806864943] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0383  cnt=5725
+[INFO] [1783691898.807796637] [VoxelMap]: [LIO] rot=0.055deg trans=0.145cm
+[WARN] [1783691898.832721364] [laserMapping]: [L3_LIO_RES] res=0.0378  eff=5726
+[INFO] [1783691899.313794401] [VoxelMap]: [LIO] rot=0.004deg trans=0.126cm
+[WARN] [1783691899.807570676] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0351  cnt=7035
+[INFO] [1783691899.816156769] [VoxelMap]: [LIO] rot=0.005deg trans=0.041cm
+[WARN] [1783691899.838641661] [laserMapping]: [L3_LIO_RES] res=0.0347  eff=7030
+[INFO] [1783691900.323434697] [VoxelMap]: [LIO] rot=0.004deg trans=0.022cm
+[WARN] [1783691900.813691078] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0336  cnt=7702
+[INFO] [1783691900.824272763] [VoxelMap]: [LIO] rot=0.003deg trans=0.020cm
+[WARN] [1783691900.849617413] [laserMapping]: [L3_LIO_RES] res=0.0337  eff=7703
+[INFO] [1783691901.327698132] [VoxelMap]: [LIO] rot=0.001deg trans=0.079cm
+[WARN] [1783691901.822175574] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0328  cnt=7887
+[INFO] [1783691901.830922948] [VoxelMap]: [LIO] rot=0.000deg trans=0.010cm
+[WARN] [1783691901.950202027] [laserMapping]: [L3_LIO_RES] res=0.0344  eff=7910
+[INFO] [1783691902.337609555] [VoxelMap]: [LIO] rot=0.000deg trans=0.005cm
+[WARN] [1783691902.826518159] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0319  cnt=8015
+[INFO] [1783691902.901668632] [VoxelMap]: [LIO] rot=0.018deg trans=0.247cm
+[WARN] [1783691902.947224306] [laserMapping]: [L3_LIO_RES] res=0.0331  eff=7886
+[INFO] [1783691903.404451641] [VoxelMap]: [LIO] rot=0.010deg trans=0.248cm
+[WARN] [1783691903.828971598] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0321  cnt=7946
+[INFO] [1783691903.905419960] [VoxelMap]: [LIO] rot=0.003deg trans=0.047cm
+[WARN] [1783691904.053143454] [laserMapping]: [L3_LIO_RES] res=0.0320  eff=7928
+[INFO] [1783691904.412297108] [VoxelMap]: [LIO] rot=0.011deg trans=0.075cm
+[WARN] [1783691904.833140141] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0323  cnt=8004
+[INFO] [1783691904.918541413] [VoxelMap]: [LIO] rot=0.001deg trans=0.015cm
+[WARN] [1783691905.150172703] [laserMapping]: [L3_LIO_RES] res=0.0319  eff=7865
+[INFO] [1783691905.425248426] [VoxelMap]: [LIO] rot=0.001deg trans=0.020cm
+[WARN] [1783691905.902696513] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0319  cnt=7947
+[INFO] [1783691905.926033549] [VoxelMap]: [LIO] rot=0.004deg trans=0.045cm
+[WARN] [1783691906.150127627] [laserMapping]: [L3_LIO_RES] res=0.0321  eff=7821
+[INFO] [1783691906.432125882] [VoxelMap]: [LIO] rot=0.004deg trans=0.057cm
+[WARN] [1783691906.911646034] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0325  cnt=7849
+[INFO] [1783691906.939391624] [VoxelMap]: [LIO] rot=0.002deg trans=0.035cm
+[WARN] [1783691907.170188061] [laserMapping]: [L3_LIO_RES] res=0.0320  eff=7694
+[INFO] [1783691907.442909895] [VoxelMap]: [LIO] rot=0.000deg trans=0.015cm
+[WARN] [1783691907.918527751] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0320  cnt=7804
+[INFO] [1783691907.950641375] [VoxelMap]: [LIO] rot=0.000deg trans=0.004cm
+[WARN] [1783691908.258149705] [laserMapping]: [L3_LIO_RES] res=0.0322  eff=8113
+[INFO] [1783691908.500177982] [VoxelMap]: [LIO] rot=0.013deg trans=0.246cm
+[WARN] [1783691908.922977562] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0320  cnt=8195
+[INFO] [1783691909.009324752] [VoxelMap]: [LIO] rot=0.024deg trans=0.130cm
+[WARN] [1783691909.341620409] [laserMapping]: [L3_LIO_RES] res=0.0323  eff=7780
+[INFO] [1783691909.514753004] [VoxelMap]: [LIO] rot=0.006deg trans=0.022cm
+[WARN] [1783691909.928556144] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0329  cnt=7956
+[INFO] [1783691910.021198980] [VoxelMap]: [LIO] rot=0.001deg trans=0.005cm
+[WARN] [1783691910.339619851] [laserMapping]: [L3_LIO_RES] res=0.0322  eff=7837
+[INFO] [1783691910.524818339] [VoxelMap]: [LIO] rot=0.006deg trans=0.011cm
+[WARN] [1783691910.994815594] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0324  cnt=7770
+[INFO] [1783691911.027816193] [VoxelMap]: [LIO] rot=0.001deg trans=0.006cm
+[WARN] [1783691911.349901259] [laserMapping]: [L3_LIO_RES] res=0.0335  eff=7845
+[INFO] [1783691911.529261874] [VoxelMap]: [LIO] rot=0.002deg trans=0.018cm
+[WARN] [1783691912.003940775] [VoxelMap]: [L3_PLANE_RES] ptpl_res=0.0334  cnt=7826
+[INFO] [1783691912.031444438] [VoxelMap]: [LIO] rot=0.001deg trans=0.023cm
+[WARN] [1783691912.348999331] [laserMapping]: [L3_LIO_RES] res=0.0320  eff=8552

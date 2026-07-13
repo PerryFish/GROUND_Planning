@@ -1,0 +1,7 @@
+DDS_PROBE label=fastrtps_udpv4 rmw=rmw_fastrtps_cpp domain=186 localhost=1
+dds_socket_probe_result=CODEX_RESTRICTED_SANDBOX
+selected_rmw=
+ros_domain_id=186
+ros_localhost_only=1
+execution_environment=CODEX_RESTRICTED_SANDBOX
+host_execution_required=YES

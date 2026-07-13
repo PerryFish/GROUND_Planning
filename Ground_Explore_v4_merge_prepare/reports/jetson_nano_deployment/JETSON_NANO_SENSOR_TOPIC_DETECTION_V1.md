@@ -1,0 +1,23 @@
+# Jetson Nano Sensor Topic Detection V1
+
+JETSON_NANO_SENSOR_TOPIC_DETECTION_V1
+scan_topic_detected=UNKNOWN
+scan_topic=NOT_COLLECTED_BY_CODEX
+scan_type=UNKNOWN
+scan_hz=UNKNOWN
+scan_frame_id=UNKNOWN
+odom_topic_detected=UNKNOWN
+odom_topic=NOT_COLLECTED_BY_CODEX
+odom_type=UNKNOWN
+odom_hz=UNKNOWN
+odom_frame_id=UNKNOWN
+odom_child_frame_id=UNKNOWN
+imu_topic_detected=UNKNOWN
+imu_topic=NOT_COLLECTED_BY_CODEX
+stereo_left_detected=UNKNOWN
+stereo_right_detected=UNKNOWN
+pointcloud_detected=UNKNOWN
+cmd_vel_topic_detected=UNKNOWN
+cmd_vel_topic=NOT_COLLECTED_BY_CODEX
+sensor_topic_detection_result=NOT_RUN_ON_JETSON
+

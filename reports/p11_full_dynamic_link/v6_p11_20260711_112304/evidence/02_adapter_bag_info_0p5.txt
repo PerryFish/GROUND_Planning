@@ -1,0 +1,24 @@
+
+Files:             rosbag2_v6_p11_adapter_full_0p5_20260711_112304_0.db3
+Bag size:          5.9 GiB
+Storage id:        sqlite3
+Duration:          843.761976935s
+Start:             Jul 11 2026 11:42:29.676510299 (1783741349.676510299)
+End:               Jul 11 2026 11:56:33.438487234 (1783742193.438487234)
+Messages:          47793
+Topic information: Topic: /validation/fast_livo/laser_map | Type: sensor_msgs/msg/PointCloud2 | Count: 832 | Serialization Format: cdr
+                   Topic: /ground/map_2d | Type: nav_msgs/msg/OccupancyGrid | Count: 844 | Serialization Format: cdr
+                   Topic: /validation/fast_livo/laser_map_status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 833 | Serialization Format: cdr
+                   Topic: /ground/odom | Type: nav_msgs/msg/Odometry | Count: 4119 | Serialization Format: cdr
+                   Topic: /validation/fast_livo/laser_map_increment | Type: sensor_msgs/msg/PointCloud2 | Count: 4015 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/pointcloud | Type: sensor_msgs/msg/PointCloud2 | Count: 834 | Serialization Format: cdr
+                   Topic: /Laser_map | Type: sensor_msgs/msg/PointCloud2 | Count: 833 | Serialization Format: cdr
+                   Topic: /bimodal/localization/pose | Type: geometry_msgs/msg/PoseStamped | Count: 4118 | Serialization Format: cdr
+                   Topic: /ground/projection_status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 844 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/local_registered | Type: sensor_msgs/msg/PointCloud2 | Count: 4118 | Serialization Format: cdr
+                   Topic: /bimodal/map_3d/status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 844 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 4119 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 844 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 20595 | Serialization Format: cdr
+

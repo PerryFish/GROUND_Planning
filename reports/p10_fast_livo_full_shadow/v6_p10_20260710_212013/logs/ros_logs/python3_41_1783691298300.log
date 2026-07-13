@@ -1,0 +1,14 @@
+[INFO] [1783691298.310931919] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783691298.312336599] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_fast_livo_p10_short_v6_p10_20260710_212013/rosbag2_v6_fast_livo_p10_short_v6_p10_20260710_212013_0.db3' for READ_WRITE.
+[INFO] [1783691298.312889831] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783691298.312929963] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783691298.315032868] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783691298.315925997] [rosbag2_recorder]: Subscribed to topic '/path'
+[INFO] [1783691298.316881725] [rosbag2_recorder]: Subscribed to topic '/cloud_registered'
+[INFO] [1783691298.317579946] [rosbag2_recorder]: Subscribed to topic '/aft_mapped_to_init'
+[INFO] [1783691298.319215251] [rosbag2_recorder]: Subscribed to topic '/map_status'
+[INFO] [1783691298.319973080] [rosbag2_recorder]: Subscribed to topic '/Laser_map'
+[INFO] [1783691298.320079836] [rosbag2_recorder]: Recording...
+[INFO] [1783691432.096963667] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783691432.099589310] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783691432.099799768] [rosbag2_recorder]: Recording stopped

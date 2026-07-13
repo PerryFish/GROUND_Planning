@@ -1,0 +1,17 @@
+stdin is not a terminal device. Keyboard handling disabled.getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 16:41:37.990 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 16:41:37.990 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 16:41:37.990 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783672897.998819029] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+[INFO] [1783672897.998868142] [rosbag2_player]: Set rate to 1
+[WARN] [1783672898.135575374] [rosbag2_player]: Ignoring a topic '/livox/lidar', reason: package 'livox_ros_driver2' not found, searching: [/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/merge_mapping_bringup, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/p4_nav2_shadow_clients, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/p3_nav2_action_shadow, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/p2_synthetic_fast_livo_source, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/localization_status_monitor, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/ground_mapping_bridge, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/ground_3d_projection, /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/rosbag_algorithm_validation/v6_rosbag_validation_20260710_161702/colcon_install/bimodal_map_adapter, /home/nuaa/ZHY/A_DWA/install/turtlebot3_simulations, /home/nuaa/ZHY/A_DWA/install/turtlebot3_manipulation_gazebo, /home/nuaa/ZHY/A_DWA/install/turtlebot3_gazebo, /home/nuaa/ZHY/A_DWA/install/turtlebot3_fake_node, /opt/ros/humble].
+[INFO] [1783672898.144899472] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1783672898.144954188] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1783672898.144968287] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1783672898.144980461] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1783672898.144991041] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1783672898.145660537] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+[INFO] [1783672905.699419729] [rclcpp]: signal_handler(signum=15)

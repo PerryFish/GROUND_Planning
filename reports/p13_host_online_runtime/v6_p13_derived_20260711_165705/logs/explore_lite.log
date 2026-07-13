@@ -1,0 +1,2 @@
+[INFO] [1783760252.674675122] [explore_node]: Waiting for costmap to become available, topic: costmap
+[WARN] [1783764304.625947065] [tf2_buffer]: Detected jump back in time. Clearing TF buffer.

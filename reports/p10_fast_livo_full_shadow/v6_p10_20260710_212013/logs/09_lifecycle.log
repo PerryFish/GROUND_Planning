@@ -1,0 +1,15 @@
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+getifaddrs: Operation not permitted
+[37;1m2026-07-10 22:38:30.430 [31;1m[[37;1mTRANSPORT[31;1m Error] [37mAll whitelist interfaces were filtered out[34;1m -> Function [36mUDPv4Transport[m
+[37;1m2026-07-10 22:38:30.430 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+[37;1m2026-07-10 22:38:30.430 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1783694310.438871412] [lifecycle_manager_planner]: Creating
+[INFO] [1783694310.440063328] [lifecycle_manager_planner]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1783694310.471537938] [lifecycle_manager_planner]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1783694310.471586452] [lifecycle_manager_planner]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1783694310.485299869] [lifecycle_manager_planner]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1783694310.501661450] [lifecycle_manager_planner]: [34m[1mActivating map_server[0m[0m
+[INFO] [1783694310.503390626] [lifecycle_manager_planner]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1783694310.558124125] [lifecycle_manager_planner]: [34m[1mManaged nodes are active[0m[0m

@@ -1,0 +1,78 @@
+/**:
+  ros__parameters:
+    # 点云离群点过滤配置指南
+    # Outlier Filtering Configuration Guide
+
+    # 1. 基本深度范围过滤（基础过滤，总是启用）
+    # Basic depth range filtering (always enabled)
+    down_cam:
+      min_z: 0.1        # 最小深度 (米) / minimum depth (meters)
+      max_z: 5.0        # 最大深度 (米) / maximum depth (meters)
+  
+      # 2. 地面过滤（针对下视相机）
+      # Ground filtering (for downward-looking cameras)
+      ground_filter: 0.0  # 低于此高度的点视为地面并剔除 (meter)
+                          # Points below this height are considered ground and filtered out
+  
+      # 3. 离群点过滤配置（新增）
+      # Outlier filtering configuration (NEW)
+      enable_outlier_filter: true        # 启用离群点过滤 / Enable outlier filtering
+      outlier_depth_std: 0.5             # 邻域深度标准差阈值 (米)
+                                         # Neighborhood depth std-dev threshold (meters)
+                                         # 较小值 = 更严格的过滤 (smaller = stricter)
+                                         # 建议值: 0.3-1.0，默认 0.5
+                                         # Recommended: 0.3-1.0, default 0.5
+      outlier_window_size: 5             # 邻域窗口大小 (像素) / Neighborhood window size (pixels)
+                                         # 较大值 = 检查更大的邻域 (larger = check bigger neighborhood)
+                                         # 建议值: 3-7，默认 5
+                                         # Recommended: 3-7, default 5
+  
+      # 4. 边缘过滤配置（新增）
+      # Edge filtering configuration (NEW)
+      enable_edge_filter: true           # 启用边缘过滤 / Enable edge filtering
+                                         # 用于去除深度不连续的像素（深度边界）
+                                         # Used to remove pixels with depth discontinuities
+  
+      # 注：边缘过滤在代码中的阈值固定为 0.2m，如需调整需修改代码
+      # Note: Edge filter threshold is fixed at 0.2m in code, modify if needed
+  
+      # 5. 体素降采样
+      # Voxel downsampling
+      downsample_res: 0.05               # 体素大小 (米) / Voxel size (meters)
+                                         # 0 = 不降采样 / no downsampling
+
+    # ---    # 参数调整建议 / Parameter Adjustment Guide
+    # 
+    # 问题: 点云中出现远处离群点
+    # Problem: Outlier points appearing far away in point cloud
+    # 
+    # 解决方案:
+    # Solution:
+    # 1. 增加 outlier_depth_std 的严格性
+    #    - 减小值 (0.3-0.4) 以过滤更多离群点
+    #    - 但可能过滤有效点
+    #    - Reduce value (0.3-0.4) to filter more outliers, but may remove valid points
+    # 
+    # 2. 增加 outlier_window_size
+    #    - 更大的窗口 (6-7) 更好地检测离群点
+    #    - Larger window (6-7) better detects outliers
+    #
+    # 3. 启用边缘过滤
+    #    - 有效去除深度边界附近的噪点
+    #    - Effectively removes noise near depth discontinuities
+    #
+    # 4. 减小 max_z
+    #    - 直接限制最大深度范围
+    #    - Directly limit maximum depth range
+    #
+    # 推荐配置 / Recommended Settings
+    # ========================================
+    # 对于前视相机（容易出现远处离群点）:
+    # For front-facing camera (prone to distant outliers):
+    #
+    # enable_outlier_filter: true
+    # outlier_depth_std: 0.4              # 更严格
+    # outlier_window_size: 6              # 更大的窗口
+    # enable_edge_filter: true
+    # max_z: 4.0                          # 限制最大范围
+    # ========================================

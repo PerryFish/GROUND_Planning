@@ -1,0 +1,21 @@
+# V8.9 Audit V8.8 Nav2 Params And RViz Crash
+
+generated_at=2026-07-02T15:49:10+08:00
+
+V8_9_AUDIT_V8_8_NAV2_PARAMS_AND_RVIZ_CRASH_SUMMARY
+root=/home/nuaa/ZHY/Ground_Explore_v4
+v8_8_stable_lock_pass=NO
+v8_8_map_odom_pass=NO
+v8_8_nav2_background_start=UNKNOWN
+controller_server_crashed=NO
+no_critics_defined_for_followpath=NO
+v8_8_params_missing_controller_plugins=YES
+v8_8_params_missing_followpath_plugin=YES
+v8_8_params_missing_followpath_critics=YES
+v8_8_params_missing_dwb_critic_params=YES
+nav2_params_root_cause=NO
+rviz_segfault_seen=NO
+rviz_crash_should_be_nonfatal=YES
+v8_8_interrupted_in_nav2_ready_check=NO
+manual_or_explore_skipped=NO
+v8_9_required=YES

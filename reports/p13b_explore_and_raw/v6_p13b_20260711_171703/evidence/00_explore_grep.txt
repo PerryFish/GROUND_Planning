@@ -1,0 +1,175 @@
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/explore_guard_results.json:2:  "forwarded_goal_count": 0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/explore_guard_results.json:4:  "raw_distinct_goal_count": 0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/explore_guard_results.json:5:  "raw_goal_count": 0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:5:      "endpoint_error_m": 0.0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:6:      "goal_id": 0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:8:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_000_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:17:      "endpoint_error_m": 0.1414213478079398,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:18:      "goal_id": 1,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:20:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_001_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:29:      "endpoint_error_m": 0.1414213478079398,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:30:      "goal_id": 2,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:32:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_002_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:41:      "endpoint_error_m": 0.0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:42:      "goal_id": 3,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:44:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_003_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:53:      "endpoint_error_m": 0.0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:54:      "goal_id": 4,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:56:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_004_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:65:      "endpoint_error_m": 0.0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:66:      "goal_id": 5,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:68:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_005_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:77:      "endpoint_error_m": 0.1414213478079398,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:78:      "goal_id": 6,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:80:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_006_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:89:      "endpoint_error_m": 0.1414213478079398,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:90:      "goal_id": 7,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:92:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_007_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:101:      "endpoint_error_m": 0.0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:102:      "goal_id": 8,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:104:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_008_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:113:      "endpoint_error_m": 0.0,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:114:      "goal_id": 9,
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:116:      "path_file": "/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_009_path.csv",
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.json:126:  "valid_goal_count": 10
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/global_costmap_params.yaml:3:    /bond_disable_heartbeat_timeout: true
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/projector_metrics.csv:1:cloud_count,stamp_sec,sync_error_sec,ground_points,obstacle_points,ignored_points,self_filtered_points,free_updates,hit_updates,footprint_cleared_cells,map_publish_count
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:1:accepted,endpoint_error_m,goal_id,latency_sec,path_file,path_length_m,pose_count,success,x,y
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:2:True,0.0,0,0.01710820198059082,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_000_path.csv,19.145476642997924,171,True,-18.099999840557576,3.9000004872679703
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:3:True,0.1414213478079398,1,0.013159751892089844,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_001_path.csv,19.811216008802585,195,True,-4.499999637901784,17.500000689923763
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:4:True,0.1414213478079398,2,0.010967016220092773,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_002_path.csv,19.946779596851773,198,True,-3.099999617040158,17.700000692903995
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:5:True,0.0,3,0.00982213020324707,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_003_path.csv,17.60217990572117,157,True,-16.69999981969595,3.700000484287738
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:6:True,0.0,4,0.011156797409057617,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_004_path.csv,19.223808762967238,189,True,-5.09999964684248,16.100000669062137
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:7:True,0.0,5,0.009894847869873047,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_005_path.csv,18.597334809095376,183,True,-3.6999996259808547,16.30000067204237
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:8:True,0.1414213478079398,6,0.009654521942138672,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_006_path.csv,16.678553204510706,161,True,-15.899999807775021,2.10000046044588
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:9:True,0.1414213478079398,7,0.009703874588012695,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_007_path.csv,17.684994560684633,174,True,-2.299999605119229,15.700000663101672
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:10:True,0.0,8,0.009716987609863281,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_008_path.csv,17.4519990709346,171,True,-4.2999996349215515,14.900000651180743
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/planner_results.csv:11:True,0.0,9,0.011787176132202148,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/paths/goal_009_path.csv,15.783644076562792,149,True,-15.099999795854092,3.3000004783272736
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/config/p13_nav2_safe_planner_params.yaml:1:planner_server:
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/config/p13_nav2_safe_planner_params.yaml:4:    expected_planner_frequency: 1.0
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/config/p13_nav2_safe_planner_params.yaml:5:    planner_plugins: ["GridBased"]
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/config/p13_nav2_safe_planner_params.yaml:7:      plugin: "nav2_navfn_planner/NavfnPlanner"
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/explore_guard.cmd:1:python3 /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/host_runtime/p13/tools/p13_explore_goal_guard.py --navigate-action /navigate_to_pose --compute-action /compute_path_to_pose --duration 150 --hold-sec 5.0 --results-json /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/evidence/explore_guard_results.json 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/evidence_recorder.cmd:1:ros2 bag record -o /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13_online_evidence_20260711_165705 /map /p12/map /p12/projection_status /ground/odom /odom /tf /tf_static /p13/planner_paths 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/pid_manifest.csv:7:217737,1783760235,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/planner_server.cmd
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/pid_manifest.csv:8:218469,1783760252,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/explore_guard.cmd
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/pid_manifest.csv:9:218487,1783760252,/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/explore_lite.cmd
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/planner_server.cmd:1:ros2 run nav2_planner planner_server --ros-args --params-file /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/config/p13_nav2_safe_planner_params.yaml 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/pids/explore_lite.cmd:1:ros2 run explore_lite explore --ros-args -p use_sim_time:=true -p robot_base_frame:=base_link -p global_frame:=map 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:1:[INFO] [1783760235.351542263] [planner_server]: 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:2:	planner_server lifecycle node launched. 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:5:[INFO] [1783760235.354809943] [planner_server]: Creating
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:11:[INFO] [1783760236.067261837] [planner_server]: Configuring
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:19:[INFO] [1783760236.099907380] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:20:[INFO] [1783760236.099984374] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:21:[INFO] [1783760236.100420942] [planner_server]: Planner Server has GridBased  planners available.
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:22:[INFO] [1783760239.291653457] [planner_server]: Activating
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:26:[INFO] [1783760240.342323988] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/planner_server.log:27:[INFO] [1783760240.344316107] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/cmd_vel_monitor.log:7:    self._spin_once_impl(timeout_sec)
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/cmd_vel_monitor.log:9:    handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/cmd_vel_monitor.log:29:rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/evidence_recorder.log:13:[INFO] [1783760244.409996221] [rosbag2_recorder]: Subscribed to topic '/p13/planner_paths'
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/explore_lite.log:1:[INFO] [1783760252.674675122] [explore_node]: Waiting for costmap to become available, topic: costmap
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/p13_stop_owned.log:4:SIGINT pid=217291 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 bag record -o /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13_online_evidence_20260711_165705 /map /p12/map /p12/projection_status /ground/odom /odom /tf /tf_static /p13/planner_paths 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/p13_stop_owned.log:6:SIGINT pid=217737 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 run nav2_planner planner_server --ros-args --params-file /home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/config/p13_nav2_safe_planner_params.yaml 
+reports/p13_host_online_runtime/v6_p13_derived_20260711_165705/logs/p13_stop_owned.log:8:SIGINT pid=218487 cmd=/usr/bin/python3 /opt/ros/humble/bin/ros2 run explore_lite explore --ros-args -p use_sim_time:=true -p robot_base_frame:=base_link -p global_frame:=map 
+host_runtime/p13/p13_host_env.sh:9:export EXPLORE_WS=${EXPLORE_WS:-$ROOT/p10_explore_ws}
+host_runtime/p13/p13_run_raw_end_to_end.sh:16:sys.exit(0 if d.get("planner_success_count",0) >= 10 else 1)
+host_runtime/p13/README_HOST_RUN.md:13:If the derived bag online planner and guarded explore pass, run raw end-to-end only after setting the validated FAST-LIVO LIO-only command:
+host_runtime/p13/p13_run_derived_online.sh:16:cp "$ROOT/reports/p12_canonical_map_recovery/v6_p12_20260711_142810/validation_config/p12_nav2_safe_planner_params.yaml" "$CONFIG_DIR/p13_nav2_safe_planner_params.yaml"
+host_runtime/p13/p13_run_derived_online.sh:71:  /map /p12/map /p12/projection_status /ground/odom /odom /tf /tf_static /p13/planner_paths >/dev/null
+host_runtime/p13/p13_run_derived_online.sh:77:  --timeout 240 \
+host_runtime/p13/p13_run_derived_online.sh:86:start_owned planner_server ros2 run nav2_planner planner_server --ros-args --params-file "$CONFIG_DIR/p13_nav2_safe_planner_params.yaml" >/dev/null
+host_runtime/p13/p13_run_derived_online.sh:87:timeout 30 ros2 lifecycle set /planner_server configure > "$LOG_DIR/planner_lifecycle_configure.log" 2>&1 || true
+host_runtime/p13/p13_run_derived_online.sh:88:timeout 30 ros2 lifecycle set /planner_server activate > "$LOG_DIR/planner_lifecycle_activate.log" 2>&1 || true
+host_runtime/p13/p13_run_derived_online.sh:89:ros2 lifecycle get /planner_server > "$EVIDENCE_DIR/planner_lifecycle_state.txt" 2>&1 || true
+host_runtime/p13/p13_run_derived_online.sh:92:python3 "$SCRIPT_DIR/tools/p13_nav2_online_goal_client.py" \
+host_runtime/p13/p13_run_derived_online.sh:98:  --goal-count 10 \
+host_runtime/p13/p13_run_derived_online.sh:99:  --results-json "$EVIDENCE_DIR/planner_results.json" \
+host_runtime/p13/p13_run_derived_online.sh:100:  --results-csv "$EVIDENCE_DIR/planner_results.csv" \
+host_runtime/p13/p13_run_derived_online.sh:103:planner_success=$(python3 - <<PY
+host_runtime/p13/p13_run_derived_online.sh:105:d=json.load(open('$EVIDENCE_DIR/planner_results.json'))
+host_runtime/p13/p13_run_derived_online.sh:106:print(1 if d.get('valid_goal_count',0)>=10 and d.get('success_rate',0)>=0.9 else 0)
+host_runtime/p13/p13_run_derived_online.sh:110:if [ "$planner_success" = "1" ]; then
+host_runtime/p13/p13_run_derived_online.sh:111:  start_owned explore_guard python3 "$SCRIPT_DIR/tools/p13_explore_goal_guard.py" \
+host_runtime/p13/p13_run_derived_online.sh:112:    --navigate-action /navigate_to_pose \
+host_runtime/p13/p13_run_derived_online.sh:116:    --results-json "$EVIDENCE_DIR/explore_guard_results.json" >/dev/null
+host_runtime/p13/p13_run_derived_online.sh:117:  if ros2 pkg executables explore_lite >/dev/null 2>&1; then
+host_runtime/p13/p13_run_derived_online.sh:118:    start_owned explore_lite ros2 run explore_lite explore --ros-args -p use_sim_time:=true -p robot_base_frame:=base_link -p global_frame:=map >/dev/null || true
+host_runtime/p13/p13_host_preflight.sh:47:check explore_setup bash -lc "test -f '$EXPLORE_WS/install/setup.bash' || true"
+host_runtime/p13/p13_host_preflight.sh:49:check nav2_planner bash -lc "ros2 pkg executables nav2_planner | grep planner_server"
+host_runtime/p13/p13_host_preflight.sh:51:check explore_lite bash -lc "ros2 pkg executables explore_lite || true"
+host_runtime/p13/p13_dds_socket_probe.sh:26:  ROS2CLI_DISABLE_DAEMON=1 timeout 8 ros2 topic list >> "$log" 2>&1 && return 0
+host_runtime/p13/p13_dds_socket_probe.sh:43:if grep -RqiE 'Error creating socket: Operation not permitted|User transport failed to register|Operation not permitted' "$LOG_DIR"/dds_probe_*.log 2>/dev/null; then
+host_runtime/p13/tools/p13_summarize_runtime.py:29:    planner = load_json(e / "planner_results.json")
+host_runtime/p13/tools/p13_summarize_runtime.py:30:    explore = load_json(e / "explore_guard_results.json")
+host_runtime/p13/tools/p13_summarize_runtime.py:41:        "planner_success_count": planner.get("success_count", 0),
+host_runtime/p13/tools/p13_summarize_runtime.py:42:        "planner_valid_goal_count": planner.get("valid_goal_count", 0),
+host_runtime/p13/tools/p13_summarize_runtime.py:43:        "planner_success_rate": planner.get("success_rate", 0.0),
+host_runtime/p13/tools/p13_summarize_runtime.py:44:        "explore_forwarded_goal_count": explore.get("forwarded_goal_count", 0),
+host_runtime/p13/tools/p13_explore_goal_guard.py:8:from nav2_msgs.action import ComputePathToPose, NavigateToPose
+host_runtime/p13/tools/p13_explore_goal_guard.py:15:        super().__init__("p13_explore_goal_guard")
+host_runtime/p13/tools/p13_explore_goal_guard.py:18:        self.compute = ActionClient(self, ComputePathToPose, args.compute_action)
+host_runtime/p13/tools/p13_explore_goal_guard.py:19:        self.server = ActionServer(self, NavigateToPose, args.navigate_action, self.execute_cb, goal_callback=self.goal_cb, cancel_callback=self.cancel_cb)
+host_runtime/p13/tools/p13_explore_goal_guard.py:21:    def goal_cb(self, goal_request):
+host_runtime/p13/tools/p13_explore_goal_guard.py:22:        self.rows.append({"event": "raw_goal", "x": goal_request.pose.pose.position.x, "y": goal_request.pose.pose.position.y, "stamp": self.get_clock().now().nanoseconds / 1e9})
+host_runtime/p13/tools/p13_explore_goal_guard.py:25:    def cancel_cb(self, _goal_handle):
+host_runtime/p13/tools/p13_explore_goal_guard.py:28:    def execute_cb(self, goal_handle):
+host_runtime/p13/tools/p13_explore_goal_guard.py:29:        goal_pose = goal_handle.request.pose
+host_runtime/p13/tools/p13_explore_goal_guard.py:30:        compute_goal = ComputePathToPose.Goal()
+host_runtime/p13/tools/p13_explore_goal_guard.py:31:        compute_goal.goal = goal_pose
+host_runtime/p13/tools/p13_explore_goal_guard.py:32:        compute_goal.planner_id = "GridBased"
+host_runtime/p13/tools/p13_explore_goal_guard.py:33:        compute_goal.use_start = False
+host_runtime/p13/tools/p13_explore_goal_guard.py:35:        self.compute.wait_for_server(timeout_sec=self.args.planner_timeout)
+host_runtime/p13/tools/p13_explore_goal_guard.py:36:        future = self.compute.send_goal_async(compute_goal)
+host_runtime/p13/tools/p13_explore_goal_guard.py:37:        rclpy.spin_until_future_complete(self, future, timeout_sec=self.args.planner_timeout)
+host_runtime/p13/tools/p13_explore_goal_guard.py:43:            rclpy.spin_until_future_complete(self, rf, timeout_sec=self.args.planner_timeout)
+host_runtime/p13/tools/p13_explore_goal_guard.py:51:        self.rows.append({"event": "forwarded_goal", "x": goal_pose.pose.position.x, "y": goal_pose.pose.position.y, "plannable": plannable, "path_pose_count": pose_count, "hold_time_sec": hold, "latency_sec": time.time()-t0})
+host_runtime/p13/tools/p13_explore_goal_guard.py:52:        result = NavigateToPose.Result()
+host_runtime/p13/tools/p13_explore_goal_guard.py:53:        goal_handle.succeed()
+host_runtime/p13/tools/p13_explore_goal_guard.py:58:        forwarded = [r for r in self.rows if r.get("event") == "forwarded_goal"]
+host_runtime/p13/tools/p13_explore_goal_guard.py:59:        raw = [r for r in self.rows if r.get("event") == "raw_goal"]
+host_runtime/p13/tools/p13_explore_goal_guard.py:60:        out = {"raw_goal_count": len(raw), "raw_distinct_goal_count": len({(round(r["x"], 2), round(r["y"], 2)) for r in raw}), "forwarded_goal_count": len(forwarded), "forwarded_plannable_ratio": sum(1 for r in forwarded if r.get("plannable")) / len(forwarded) if forwarded else 0.0, "rows": self.rows}
+host_runtime/p13/tools/p13_explore_goal_guard.py:66:    p.add_argument("--navigate-action", default="/navigate_to_pose")
+host_runtime/p13/tools/p13_explore_goal_guard.py:68:    p.add_argument("--planner-timeout", type=float, default=30.0)
+host_runtime/p13/tools/p13_explore_goal_guard.py:78:            rclpy.spin_once(node, timeout_sec=0.2)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:12:from nav2_msgs.action import ComputePathToPose
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:22:        super().__init__("p13_nav2_online_goal_client")
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:27:        self.path_pub = self.create_publisher(PathMsg, "/p13/planner_paths", 10)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:28:        self.client = ActionClient(self, ComputePathToPose, args.action_name)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:36:        deadline = time.time() + self.args.timeout
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:38:            rclpy.spin_once(self, timeout_sec=0.2)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:39:            if self.map_msg is not None and self.client.wait_for_server(timeout_sec=0.1):
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:81:    def select_goals(self):
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:99:            if len(selected) >= self.args.goal_count:
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:103:    def send_goal(self, gid, cell):
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:106:        goal = ComputePathToPose.Goal()
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:107:        goal.goal = PoseStamped()
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:108:        goal.goal.header.frame_id = self.args.global_frame
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:109:        goal.goal.header.stamp = self.get_clock().now().to_msg()
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:110:        goal.goal.pose.position.x = float(x)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:111:        goal.goal.pose.position.y = float(y)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:112:        goal.goal.pose.orientation.w = 1.0
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:113:        goal.planner_id = "GridBased"
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:114:        goal.use_start = False
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:116:        future = self.client.send_goal_async(goal)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:117:        rclpy.spin_until_future_complete(self, future, timeout_sec=self.args.action_timeout)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:120:            return {"goal_id": gid, "x": x, "y": y, "accepted": False, "success": False}
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:122:        rclpy.spin_until_future_complete(self, result_future, timeout_sec=self.args.action_timeout)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:127:        path_file = Path(self.args.paths_dir) / f"goal_{gid:03d}_path.csv"
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:139:        endpoint_error = math.hypot((last[0]-x), (last[1]-y)) if ok and last else math.inf
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:140:        return {"goal_id": gid, "x": x, "y": y, "accepted": True, "success": ok, "pose_count": len(path.poses), "path_length_m": length, "endpoint_error_m": endpoint_error, "latency_sec": time.time()-t0, "path_file": str(path_file)}
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:150:    p.add_argument("--goal-count", type=int, default=10)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:151:    p.add_argument("--timeout", type=float, default=120.0)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:152:    p.add_argument("--action-timeout", type=float, default=30.0)
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:161:        _, goals = node.select_goals()
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:162:        for i, cell in enumerate(goals):
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:163:            results.append(node.send_goal(i, cell))
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:165:    out = {"valid_goal_count": len(results), "success_count": success, "success_rate": success / len(results) if results else 0.0, "results": results}
+host_runtime/p13/tools/p13_nav2_online_goal_client.py:169:        keys = sorted({k for r in results for k in r} or {"goal_id"})
+host_runtime/p13/tools/p13_readiness_gate.py:64:            result["tf_error"] = str(exc)
+host_runtime/p13/tools/p13_readiness_gate.py:83:    p.add_argument("--timeout", type=float, default=180.0)
+host_runtime/p13/tools/p13_readiness_gate.py:92:    deadline = time.time() + args.timeout
+host_runtime/p13/tools/p13_readiness_gate.py:96:        rclpy.spin_once(node, timeout_sec=0.2)
+host_runtime/p13/p13_show_status.sh:14:ROS2CLI_DISABLE_DAEMON=1 ros2 node list 2>/dev/null | grep -E 'p13|p12|planner|explore|ground_tf|bag' || true

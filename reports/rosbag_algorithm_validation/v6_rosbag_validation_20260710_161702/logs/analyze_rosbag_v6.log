@@ -1,0 +1,25 @@
+[INFO] [1783672283.122265229] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+[INFO] [1783672413.457453965] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/rosbag2_2026_06_26-11_03_11/rosbag2_2026_06_26-11_03_11_0.db3' for READ_ONLY.
+{
+  "bag_classification": "RAW_SENSOR_BAG",
+  "localization": {
+    "topic": "/localization/pose",
+    "message_count": 12060,
+    "duration_sec": 402.4120433330536,
+    "avg_rate_hz": 29.966796967901505,
+    "median_interval_sec": 0.03333449363708496,
+    "p95_interval_sec": 0.03390216827392578,
+    "max_interval_sec": 0.10001349449157715,
+    "timestamp_reverse_count": 0,
+    "duplicate_timestamp_count": 0,
+    "invalid_value_count": 0,
+    "quaternion_norm_anomaly_count": 0,
+    "frame_id_changes": 0,
+    "frame_id": "camera_init",
+    "total_path_length_m": 1421.2817934098914,
+    "net_displacement_m": 22.9614180241071,
+    "max_position_jump_m": 153.0640322341072,
+    "max_yaw_jump_rad": 1.606811944704278,
+    "trajectory_completely_static": false
+  }
+}

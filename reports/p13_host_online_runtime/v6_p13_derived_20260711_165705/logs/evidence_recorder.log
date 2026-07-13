@@ -1,0 +1,17 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1783760225.728611805] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1783760225.729956698] [rosbag2_storage]: Opened database '/home/nuaa/ZHY/Ground_Explore_v6_merge_Mapping/derived_rosbags/rosbag2_v6_p13_online_evidence_20260711_165705/rosbag2_v6_p13_online_evidence_20260711_165705_0.db3' for READ_WRITE.
+[INFO] [1783760225.730559253] [rosbag2_recorder]: Listening for topics...
+[INFO] [1783760225.730577808] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1783760225.730694923] [rosbag2_recorder]: Recording...
+[INFO] [1783760225.936102193] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1783760226.038901270] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1783760226.040150808] [rosbag2_recorder]: Subscribed to topic '/p12/map'
+[INFO] [1783760226.041625184] [rosbag2_recorder]: Subscribed to topic '/p12/projection_status'
+[INFO] [1783760226.145961390] [rosbag2_recorder]: Subscribed to topic '/ground/odom'
+[INFO] [1783760226.147223189] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1783760226.148418248] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1783760244.409996221] [rosbag2_recorder]: Subscribed to topic '/p13/planner_paths'
+[INFO] [1783760244.410102902] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1783761063.843321578] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1783761063.847084705] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1783761063.847248031] [rosbag2_recorder]: Recording stopped

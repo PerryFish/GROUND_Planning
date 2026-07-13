@@ -1,0 +1,14 @@
+# Jetson Nano System Info V1
+
+JETSON_NANO_SYSTEM_INFO_V1
+jetson_detected=UNKNOWN
+ubuntu_version=NOT_COLLECTED_BY_CODEX
+l4t_version=NOT_COLLECTED_BY_CODEX
+kernel=NOT_COLLECTED_BY_CODEX
+cpu_count=NOT_COLLECTED_BY_CODEX
+memory_total=NOT_COLLECTED_BY_CODEX
+disk_free=NOT_COLLECTED_BY_CODEX
+tegrastats_available=UNKNOWN
+network_interfaces_detected=UNKNOWN
+system_info_result=NOT_RUN_ON_JETSON
+

@@ -1,0 +1,5 @@
+no_real_control_topic=PASS
+forbidden_topic_detected_count=0
+forbidden_topic_list=NONE
+ros2_topic_list_exit_code=1
+note=ROS graph check ran without starting project nodes; DDS sandbox errors may appear in raw stderr.

@@ -1,0 +1,24 @@
+nav2_real_robot_todo:
+  use_sim_time: false
+  robot_geometry:
+    footprint: "MEASURE_REAL_ROBOT"
+    robot_radius: "USE_ONLY_IF_CIRCULAR_ROBOT"
+  velocity_limits:
+    max_vel_x_initial: 0.05
+    max_vel_theta_initial: 0.2
+    max_accel_x_initial: "CONSERVATIVE_CHANGE_ME"
+    max_accel_theta_initial: "CONSERVATIVE_CHANGE_ME"
+  costmaps:
+    obstacle_layer_scan_topic: "/scan"
+    inflation_radius: "CONSERVATIVE_CHANGE_ME"
+    obstacle_range: "MATCH_LIDAR_AND_ENV"
+    raytrace_range: "MATCH_LIDAR_AND_ENV"
+  controller:
+    plugin: "CONFIRM_FOR_REAL_BASE"
+    min_vel_x: 0.0
+  bt_navigator:
+    enable_recovery_behaviors: "REVIEW_FOR_LOW_SPEED_REAL_ROBOT"
+  command_output:
+    nav2_cmd_vel_topic: "/cmd_vel_nav"
+    must_pass_safety_chain: true
+

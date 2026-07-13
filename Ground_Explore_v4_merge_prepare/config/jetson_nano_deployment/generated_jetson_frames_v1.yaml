@@ -1,0 +1,13 @@
+frames:
+  map: "map"
+  odom: "odom"
+  base_link: "CHANGE_ME"
+  base_footprint: "CHANGE_ME"
+  laser: "CHANGE_ME"
+  camera_link: "CHANGE_ME"
+  imu_link: "CHANGE_ME"
+tf_status:
+  odom_to_base: "NOT_FOUND"
+  base_to_laser: "NOT_FOUND"
+  map_to_odom: "OPTIONAL_MISSING"
+
